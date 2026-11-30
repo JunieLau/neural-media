@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-20",
+    "last_updated": "2026-11-30",
     "launched": "2026-10-21",
     "timezone": "UTC+8",
     "note": {
@@ -4550,6 +4550,138 @@
         "zh": "新闻：脑机接口与 AI 的交汇（2024–2026）"
       },
       "entries": [
+        {
+          "date": "2026-11-25",
+          "date_display": {
+            "en": "25 Nov 2026",
+            "zh": "2026 年 11 月 25 日"
+          },
+          "marks": [
+            "industry"
+          ],
+          "title": {
+            "en": "Neuralink gets FDA approval to launch the LINK Pivotal Study for ALS",
+            "zh": "Neuralink 获 FDA 批准启动面向 ALS 的 LINK 关键性研究"
+          },
+          "line": {
+            "en": "On 25 November 2026 Neuralink published an official update: the U.S. Food and Drug Administration has approved launch of the LINK Pivotal Study, which Neuralink calls the first pivotal trial for an implantable brain-computer interface in the United States. The study will evaluate safety and effectiveness of the Neuralink BCI in people with severe paralysis due to amyotrophic lateral sclerosis (ALS), including thought-control of digital devices and functional outcomes for daily independence, plus long-term safety across multiple clinical sites. It builds on early feasibility studies in the United States, Canada and the United Kingdom that Neuralink says already involve over 30 implanted participants. Enrollment is open via neuralink.com/trials/device-control/. This is approval to run a pivotal trial, not market clearance of a commercial device.",
+            "zh": "Neuralink 于 2026 年 11 月 25 日发布官方更新：美国食品药品监督管理局（FDA）已批准启动 LINK 关键性研究（LINK Pivotal Study）。Neuralink 称这是美国首个针对植入式脑机接口的关键性试验。研究将评估 Neuralink 脑机接口在因肌萎缩侧索硬化症（ALS）导致严重瘫痪者身上的安全性与有效性，包括用意念控制数字设备、改善日常生活独立性等功能性结果，以及多中心的长期安全与可靠性。研究建立在美、加、英早期可行性试验之上，Neuralink 称已有逾 30 名植入参与者。报名已开放：neuralink.com/trials/device-control/。这是启动关键性试验的批准，并非商业器械上市许可。"
+          },
+          "key_points": [
+            {
+              "en": "On 25 Nov 2026 FDA approved Neuralink’s LINK Pivotal Study for ALS.",
+              "zh": "11月25日FDA批准Neuralink面向ALS的LINK关键性研究。"
+            },
+            {
+              "en": "Neuralink calls it the first US pivotal trial for an implantable BCI.",
+              "zh": "Neuralink称这是美国首个植入式BCI关键性试验。"
+            },
+            {
+              "en": "Enrollment is open; early studies already include over 30 participants.",
+              "zh": "报名已开放；早期试验已有逾30名植入参与者。"
+            }
+          ],
+          "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
+        },
+        {
+          "date": "2026-11-24",
+          "date_display": {
+            "en": "24 Nov 2026 (23 Nov, PT)",
+            "zh": "2026 年 11 月 24 日（太平洋时间 11 月 23 日）"
+          },
+          "marks": [
+            "industry"
+          ],
+          "title": {
+            "en": "Neuralink shares Billy playing GTA VI with Telepathy, no physical controller",
+            "zh": "Neuralink 公开 Billy 用意念玩《GTA VI》：无实体手柄"
+          },
+          "line": {
+            "en": "On 23 November 2026 at 22:36 UTC (06:36 on 24 November, UTC+8), Neuralink posted a recording of an internal livestream in which study participant Billy, living with tetraplegia due to spinal cord injury, played Grand Theft Auto VI with his implant. Neuralink’s post says that for games he has demonstrated 2 joysticks and 12 buttons, all with his mind, without a physical controller, and that he has been exploring telepathic control of a computer, phone and robotic arm with the company’s engineers. The company also posted a shorter clip on 20 November (“Playing GTA VI with a Neuralink”). The full package is on X and on YouTube as “Using Telepathy To Play GTA VI | Neuralink.” Thought-driven gameplay is a concrete BCI×media case even though Neuralink does not use K’s term “neural media.”",
+            "zh": "Neuralink 于世界时 2026 年 11 月 23 日 22:36（北京时间 24 日 06:36）发布一段内部直播录像：参与者 Billy 因脊髓损伤四肢瘫痪，用植入装置游玩《Grand Theft Auto VI》。官方帖文写明，就游戏而言他已演示用意念控制 2 个摇杆和 12 个按键，无需实体手柄，并与工程师探索对电脑、手机和机械臂的「心灵感应」控制。公司还在 11 月 20 日发过短视频「Playing GTA VI with a Neuralink」。完整内容见于 X 与 YouTube「Using Telepathy To Play GTA VI | Neuralink」。用意念驱动游玩是脑机接口与媒体结合的实例，尽管 Neuralink 并未使用 K 的「神经媒体」一词。"
+          },
+          "key_points": [
+            {
+              "en": "Neuralink posted Billy playing GTA VI with his implant on an internal livestream.",
+              "zh": "Neuralink发布Billy用意念玩《GTA VI》的内部直播。"
+            },
+            {
+              "en": "The company says he mapped 2 sticks and 12 buttons with his mind.",
+              "zh": "公司称他用意念映射了2个摇杆和12个按键。"
+            },
+            {
+              "en": "Billy lives with tetraplegia from spinal cord injury; a YouTube cut is public.",
+              "zh": "Billy因脊髓损伤四肢瘫痪；公开版在YouTube。"
+            }
+          ],
+          "url": "https://www.youtube.com/watch?v=05EgtB4L8x4"
+        },
+        {
+          "date": "2026-11-23",
+          "date_display": {
+            "en": "23 Nov 2026",
+            "zh": "2026 年 11 月 23 日"
+          },
+          "marks": [
+            "industry"
+          ],
+          "title": {
+            "en": "Paradromics partners with NVIDIA on Holoscan and edge AI for speech BCIs",
+            "zh": "Paradromics 与 NVIDIA 合作：Holoscan 与边缘 AI 用于言语脑机接口"
+          },
+          "line": {
+            "en": "On 23 November 2026 Paradromics announced a technical collaboration with NVIDIA to integrate NVIDIA Holoscan and NVIDIA edge computing into its BCI stack, starting with speech and communication and extending through its APEX research program. The roadmap targets under 10 ms compute latency for direct brain-to-speech and under 100 ms for multi-stage brain-to-text-to-speech, plus online fine-tuning as neural signals change. Paradromics says its Connexus Control Unit already uses a Jetson Orin Nano, and that it plans Holoscan-ready systems for APEX partners. Connexus remains investigational in the FDA-approved Connect-One Early Feasibility Study. Source: Paradromics’ official news page.",
+            "zh": "Paradromics 于 2026 年 11 月 23 日宣布与 NVIDIA 开展技术合作，把 NVIDIA Holoscan 与边缘计算接入其脑机接口技术栈，先从言语与沟通应用起步，再扩展到 APEX 研究计划。路线图目标是直接脑到语音计算时延低于 10 毫秒，多级「脑→文本→语音」低于 100 毫秒，并支持随神经信号变化做在线微调。Paradromics 称其 Connexus 控制单元已使用 Jetson Orin Nano，并计划向 APEX 合作方提供 Holoscan 就绪系统。Connexus 仍属研究器械，处于 FDA 批准的 Connect-One 早期可行性研究中。来源：Paradromics 官网新闻页。"
+          },
+          "key_points": [
+            {
+              "en": "On 23 Nov 2026 Paradromics said it will integrate NVIDIA Holoscan into its BCI stack.",
+              "zh": "11月23日Paradromics宣布接入NVIDIA Holoscan。"
+            },
+            {
+              "en": "Targets include under 10 ms for direct brain-to-speech decoding.",
+              "zh": "目标包括直接脑到语音时延低于10毫秒。"
+            },
+            {
+              "en": "Connexus stays investigational in the Connect-One early feasibility study.",
+              "zh": "Connexus仍属研究器械，处于Connect-One研究。"
+            }
+          ],
+          "url": "https://paradromics.com/news/paradromics-advances-high-performance-ai-computing-for-brain-computer-interfaces-with-nvidia/"
+        },
+        {
+          "date": "2026-11-20",
+          "date_display": {
+            "en": "20 Nov 2026 (print issue 23 Nov)",
+            "zh": "2026 年 11 月 20 日（纸刊 11 月 23 日）"
+          },
+          "marks": [
+            "industry"
+          ],
+          "title": {
+            "en": "LIFE relaunches with Ashlee Vance’s “The Merge” on Neuralink’s first patient",
+            "zh": "《LIFE》复刊：Ashlee Vance「The Merge」聚焦 Neuralink 首位患者"
+          },
+          "line": {
+            "en": "LIFE’s digital story page for “The Merge” presents Ashlee Vance’s long feature on Neuralink and Noland Arbaugh, Patient 1, photographed by Rosie Marks and Eli Durst. Vance’s Core Memory newsletter said the story arrived on 20 November 2026; coverage of the print relaunch places Issue 1 (“Where Are We Now?”) on 23 November, with Arbaugh among several covers. The piece draws on years of reporting inside Neuralink and interviews with early implant recipients. The LIFE page discloses that an owner of Bedford Media (LIFE’s publisher) founded Thrive Capital, a Neuralink investor, and states Thrive has no editorial control. Core Memory also says two Neuralink documentaries are set to premiere with LIFE in December 2026; an exact premiere date is not listed there. This is BCI×media journalism, not a trial protocol update.",
+            "zh": "《LIFE》数字版「The Merge」刊登 Ashlee Vance 关于 Neuralink 与首位患者 Noland Arbaugh 的长文，摄影为 Rosie Marks 与 Eli Durst。Vance 的 Core Memory 通讯称稿件于 2026 年 11 月 20 日上线；纸刊复刊报道将第 1 期「Where Are We Now?」定在 11 月 23 日，Arbaugh 是多封面之一。文章基于作者多年进入 Neuralink 的报道与早期植入者访谈。《LIFE》页面披露：出版方 Bedford Media 的一位所有人创办了投资 Neuralink 的 Thrive Capital，并声明 Thrive 无编辑控制权。Core Memory 还称两部 Neuralink 纪录片将于 2026 年 12 月与《LIFE》一同首映，但未写明确切首映日。这是脑机接口与媒体的新闻长文，并非试验方案更新。"
+          },
+          "key_points": [
+            {
+              "en": "LIFE published Ashlee Vance long Neuralink feature The Merge in mid-November 2026.",
+              "zh": "《LIFE》11月中刊发Vance的Neuralink长文。"
+            },
+            {
+              "en": "Noland Arbaugh, Patient 1, appears on a relaunch cover; photos by Marks and Durst.",
+              "zh": "首位患者Arbaugh登上复刊封面；Marks与Durst摄影。"
+            },
+            {
+              "en": "The page discloses a Thrive Capital investor link and says it has no editorial control.",
+              "zh": "页面披露Thrive投资关系，并称无编辑控制权。"
+            }
+          ],
+          "url": "https://new.life.com/stories-details/neuralink-noland-arbaugh-cover-story"
+        },
         {
           "date": "2026-11-18",
           "date_display": {

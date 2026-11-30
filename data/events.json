@@ -7,7 +7,7 @@
     "en": "Calendar",
     "zh": "日程"
   },
-  "checked": "2026-11-20",
+  "checked": "2026-11-30",
   "lead": {
     "en": "Festivals, open calls, markets and talks around XR, immersive documentary, volumetric media, WebXR and world models. Dates, places, fees and formats come from official pages. Where a fee, a venue or a clock time was not published, the card says not listed.",
     "zh": "与 XR、沉浸纪录片、体积影像、WebXR 和世界模型相关的影展、公开征集、市场与分享。日期、地点、费用和参与方式来自官方页面。费用、场地或钟点若未公布，卡片会写明未公布。"
@@ -45,116 +45,6 @@
     }
   },
   "entries": [
-    {
-      "id": "idfa-doclab-2026",
-      "start": "2026-11-12",
-      "end": "2026-11-22",
-      "status": "ongoing",
-      "format": "in-person",
-      "format_en": "in-person",
-      "format_zh": "线下",
-      "format_notes": {
-        "en": "Official programme describes physical venues and hours only. No live online attendance option is listed.",
-        "zh": "官方节目只列出实体场地与开放时间，未写可线上参加。"
-      },
-      "title": {
-        "en": "IDFA DocLab 2026: Shared Realities",
-        "zh": "IDFA DocLab 2026：共享现实"
-      },
-      "summary": {
-        "en": "IDFA, the International Documentary Film Festival Amsterdam, runs 12–22 November 2026. DocLab is its twentieth-edition new-media programme, themed Shared Realities, presenting interactive art, VR, games, installations and performances across Amsterdam. The free exhibition at de Brakke Grond is the central meeting point, with more than twenty works; some experiences have limited capacity.",
-        "zh": "阿姆斯特丹国际纪录片电影节（IDFA）于 2026 年 11 月 12–22 日举行。DocLab 是其第二十届新媒体单元，主题为「共享现实」，在阿姆斯特丹多地呈现互动艺术、VR、游戏、装置与表演。de Brakke Grond 的免费展览是核心集合点，展出二十余件作品；部分体验名额有限。"
-      },
-      "key_points": [
-        {
-          "en": "Ongoing through 22 November 2026 in Amsterdam.",
-          "zh": "持续至 2026 年 11 月 22 日，阿姆斯特丹。"
-        },
-        {
-          "en": "Main exhibition is free with mandatory online reservation; VR Gallery and several satellite venues are ticketed.",
-          "zh": "主展览免费但必须在线预约；VR Gallery 及部分卫星场地需购票。"
-        },
-        {
-          "en": "Interactive documentary, VR, games, installations and performances; not an online festival on the programme page.",
-          "zh": "互动纪录片、VR、游戏、装置与表演；节目页未提供线上参观方式。"
-        }
-      ],
-      "location": {
-        "en": "Multiple venues in Amsterdam, the Netherlands. Main site: Vlaams Cultuurhuis de Brakke Grond, Nes 45. Also ARTIS-Planetarium (Plantage Kerklaan 38-40 B), droog (Staalstraat 7B), Nationale Opera Studio Boekman (Amstel 3), Casa Rosso (Oudezijds Achterburgwal 106-108), ENTR VR Museum (Oosterdokskade 131b).",
-        "zh": "荷兰阿姆斯特丹多场地。主会场：Vlaams Cultuurhuis de Brakke Grond，Nes 45。另有 ARTIS 天文馆、droog、国家歌剧院 Studio Boekman、Casa Rosso、ENTR VR 博物馆等。"
-      },
-      "fee": {
-        "en": "The DocLab exhibition and Playrooms at de Brakke Grond are listed as free (gratis); online reservation is required for the exhibition (idfa.nl/tentoonstelling). The VR Gallery is a regular paid ticket (idfa.nl/VR; exact euro amount not listed on the programme page), with one free walk-in headset. ARTIS, opera, Casa Rosso and ENTR entries are regular tickets via the URLs given on the official programme page; euro prices are not listed on that page.",
-        "zh": "de Brakke Grond 的 DocLab 展览与 Playrooms 标明免费，展览须在 idfa.nl/tentoonstelling 预约。VR Gallery 为常规购票（idfa.nl/VR，节目页未写具体欧元价格），另有一个免费走入式名额。ARTIS、歌剧、Casa Rosso、ENTR 等为常规购票，具体票价未在该节目页列出。"
-      },
-      "official_url": "https://festival.idfa.nl/doclab/doclab-programma-2026/",
-      "links": [
-        {
-          "url": "https://festival.idfa.nl/doclab/doclab-programma-2026/",
-          "label": {
-            "en": "Official programme",
-            "zh": "官方节目"
-          },
-          "role": "official"
-        },
-        {
-          "url": "https://festival.idfa.nl/en/idfa-2026-2/",
-          "label": {
-            "en": "IDFA 2026",
-            "zh": "IDFA 2026"
-          },
-          "role": "info"
-        }
-      ],
-      "times_published": {
-        "en": "Exhibition at de Brakke Grond: Fri 13–Sat 21 Nov 11:30–20:30; Sun 22 Nov 11:30–18:00 (local). Other venues have their own published hours.",
-        "zh": "de Brakke Grond 展览：11 月 13 日（周五）至 21 日（周六）当地 11:30–20:30；11 月 22 日（周日）当地 11:30–18:00。其他场地有各自公布的开放时间。"
-      },
-      "display_times": {
-        "en": "Main exhibition (de Brakke Grond): 13–21 Nov, 18:30–04:30 the next day (UTC+8); 22 Nov, 18:30–01:00 the next day (UTC+8). Other venues follow their own published local hours, converted the same way.",
-        "zh": "主展览（de Brakke Grond）：11月13–21日 18:30–次日 04:30（UTC+8）；11月22日 18:30–次日 01:00（UTC+8）。其他场次按各场地公布的当地时间换算。"
-      },
-      "source_timezone": {
-        "en": "Europe/Amsterdam (CET, UTC+1 in November)",
-        "zh": "Europe/Amsterdam（11 月为 CET，UTC+1）"
-      },
-      "tags": [
-        "xr",
-        "festival",
-        "immersive",
-        "interactive-film",
-        "ongoing"
-      ],
-      "image": {
-        "file": "assets/events/idfa-doclab-2026.jpg",
-        "kind": "photo",
-        "alt": {
-          "en": "DocLab photograph from the official IDFA festival site.",
-          "zh": "IDFA 官方影节网站上的 DocLab 照片。"
-        },
-        "credit": {
-          "en": "IDFA official festival website (DocLab photo, filename RC20251117-IDFA-Doclab-0044).",
-          "zh": "IDFA 官方影节网站（DocLab 照片，文件名 RC20251117-IDFA-Doclab-0044）。"
-        },
-        "source_url": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/Photos/informationPage/RC20251117-IDFA-Doclab-0044.jpg?w=1200&h=900&auto=compress%2Cformat&fit=crop&dm=1780057849&s=c6c134ddbcb34958c65a8d47b64f5df5"
-      },
-      "face_when": {
-        "en": "13–21 Nov 11:30–20:30, 22 Nov to 18:00 CET · 18:30–04:30, 22nd to 01:00 Shanghai",
-        "zh": "11月13–21日 11:30–20:30、22日到 18:00 CET · 18:30–次日 04:30，22日到 01:00 上海"
-      },
-      "face_place": {
-        "en": "Amsterdam",
-        "zh": "阿姆斯特丹"
-      },
-      "face_fee": {
-        "en": "Exhibition free",
-        "zh": "主展免费"
-      },
-      "blurb": {
-        "en": "DocLab’s twentieth edition, Shared Realities, presents interactive art, VR, games and performances across Amsterdam through 22 November. The de Brakke Grond exhibition is free if you reserve.",
-        "zh": "DocLab 第二十届「共享现实」在阿姆斯特丹呈现互动艺术、VR、游戏与表演，持续至 11 月 22 日。de Brakke Grond 展览免费，但须预约。"
-      }
-    },
     {
       "id": "tidf29-immersive-all-around-cinema-open-call",
       "start": "2026-07-20",
@@ -411,125 +301,112 @@
       }
     },
     {
-      "id": "agora-xr-lab-2027",
-      "start": "2026-09-18",
-      "end": "2026-11-25",
+      "id": "cannes-immersive-2027-open-call",
+      "start": "2026-11-20",
+      "end": "2027-01-08",
       "status": "open-call",
       "format": "in-person",
       "format_en": "in-person",
       "format_zh": "线下",
       "format_notes": {
-        "en": "Applications are submitted online. Selected teams must attend the lab in person in Thessaloniki, 6–11 March 2027. The official page also lists an online preparation workshop in mid-January 2027 and online meetings on 12 March; those do not replace the in-person lab. No virtual pass for the Thessaloniki week is listed.",
-        "zh": "申请在线上提交。入选团队须于 2027 年 3 月 6–11 日到 Thessaloniki 现场参加工作坊。官方还列有 2027 年 1 月中旬的线上预备工作坊，以及 3 月 12 日的线上会谈；这不能代替现场实验室。官方未提供 Thessaloniki 那一周的线上通行证。"
+        "en": "Applications are submitted online. The call page says both programs take place in a 450 m2 hybrid immersive venue at the Carlton Hotel in Cannes (a physical presentation space). A remote-only or virtual pass for that venue is not listed.",
+        "zh": "申请在线上提交。征集页写明，两档项目在曦纳卡尔顿酒店约 450 平方米的混合沉浸场地举行（实体展示空间）。征集页未列出该场地的纯线上或远程通行证。"
       },
       "title": {
-        "en": "AGORA XR Lab 2027 — open call (Thessaloniki International Documentary Festival)",
-        "zh": "AGORA XR Lab 2027 公开征集（塞萨洛尼基国际纪录片节）"
+        "en": "Cannes 2027 Immersive Competition & Immersive Market — call for participation",
+        "zh": "戛纳 2027 沉浸竞赛与沉浸市场——公开征集"
       },
       "summary": {
-        "en": "AGORA XR Lab is TiDF AGORA’s workshop for XR and new-media projects in development. The 2027 open call opened on 18 September 2026; the deadline has been extended to 25 November 2026. Up to five projects will be selected. The lead mentor is Vassiliki Khonsari, co-founder of iNK Stories. Teams should have at least two creative members; if selected, up to two people must attend the full process, including a mid-January online workshop, the in-person lab in Thessaloniki (arrival 6 March, workshop 7–10 March, presentation and meetings 10 March, departure 11 March 2027) and online meetings on 12 March. The lab offers five nights’ accommodation (one double room if two members attend) and can reimburse part of the travel expenses, with receipts required. Eligible countries are listed on the official page (Mediterranean, North African, Balkan and nearby states); projects from elsewhere may still apply if they co-produce with, or have story links to, those regions, and all submissions are reviewed. The official page does not state an application fee.",
-        "zh": "AGORA XR Lab 是塞萨洛尼基国际纪录片节（TiDF）AGORA 面向开发中的 XR 与新媒体项目的工作坊。2027 年征集于 2026 年 9 月 18 日开启，截止日期已延至 11 月 25 日，最多选出五个项目。首席导师是 iNK Stories 联合创始人 Vassiliki Khonsari。项目须至少有两名主创；入选后最多两人须全程参加：1 月中旬线上预备工作坊，3 月 6 日抵达 Thessaloniki、7–10 日工作坊、10 日展示与会谈、11 日离开，以及 3 月 12 日线上会谈。实验室提供五晚住宿（两人参加时可提供一间双人房），并可报销部分旅费（需发票）。官方列出地中海、北非、巴尔干及邻近国家的申请资格；其他地区若与这些区域联合制作，或故事与之相关，仍可申请，所有提交都会评审。官方页面未写明报名费。"
+        "en": "On 20 November 2026 the Festival de Cannes and Marché du Film opened the call for participation for the 2027 Immersive Competition and Immersive Market. The Competition invites XR experiences and video-mapping projects that push storytelling and artistic expression; selected works compete for Best Immersive Work. The Immersive Market invites producers, distributors, museum curators, venue programmers, promoters and investors, with keynotes, workshops and matchmaking aimed at location-based immersive distribution. Both programs are again planned for a 450 m² hybrid immersive venue at the Carlton Hotel. The official call states the submission deadline is 8 January 2027. A submission fee is not listed on the call page.",
+        "zh": "戛纳电影节与电影市场（Marché du Film）于 2026 年 11 月 20 日开启 2027 年沉浸竞赛（Immersive Competition）与沉浸市场（Immersive Market）的公开征集。竞赛面向推动叙事与艺术表达的 XR 体验与投影映射作品，入选作品角逐「最佳沉浸作品」。沉浸市场面向制片、发行、博物馆策展、场地策划、推广与投资方，提供主题演讲、工作坊与对接，侧重线下沉浸发行。两档项目仍计划在卡尔顿酒店约 450 平方米的混合沉浸场地举行。官方征集写明截止日期为 2027 年 1 月 8 日。征集页未公布报名费。"
       },
       "key_points": [
         {
-          "en": "Deadline extended to 25 November 2026; up to five XR and new-media projects in development will be selected.",
-          "zh": "截止日期已延至 2026 年 11 月 25 日；最多选出五个开发中的 XR 与新媒体项目。"
+          "en": "Call opened 20 November 2026; submission deadline is 8 January 2027.",
+          "zh": "征集于 2026 年 11 月 20 日开启；截止日期为 2027 年 1 月 8 日。"
         },
         {
-          "en": "The in-person lab is in Thessaloniki, 6–11 March 2027, with an online workshop in mid-January.",
-          "zh": "现场工作坊于 2027 年 3 月 6–11 日在 Thessaloniki 举行，1 月中旬另有线上预备课。"
+          "en": "Covers the Immersive Competition (XR / video mapping) and the Immersive Market.",
+          "zh": "涵盖沉浸竞赛（XR / 投影映射）与沉浸市场。"
         },
         {
-          "en": "Selected teams get five nights’ accommodation and partial travel reimbursement; an application fee is not listed.",
-          "zh": "入选团队获五晚住宿和部分旅费报销；报名费官方未公布。"
+          "en": "Programs are again planned at the Carlton Hotel; a submission fee is not listed.",
+          "zh": "项目仍计划在卡尔顿酒店；报名费征集页未公布。"
         }
       ],
       "location": {
-        "en": "Submission is online (Jotform). The lab itself is in person in Thessaloniki, Greece, during the 29th Thessaloniki International Documentary Festival. A street address for the 2027 workshop rooms is not listed on the AGORA XR Lab page.",
-        "zh": "申请在线上（Jotform）完成。实验室本身在希腊 Thessaloniki 现场举行，正值第 29 届塞萨洛尼基国际纪录片节。AGORA XR Lab 页面未写 2027 年工作坊场地的门牌地址。"
+        "en": "Submission is online. Selected Competition works and Market demos are presented at the Carlton Hotel, Cannes, France (450 m² hybrid immersive venue), per the call page.",
+        "zh": "申请在线上完成。据征集页，入选竞赛作品与市场演示在法国戛纳卡尔顿酒店（约 450 平方米混合沉浸场地）呈现。"
       },
       "fee": {
-        "en": "not listed. The official page does not state an application fee. If selected, the lab offers accommodation for five nights (one double room if two members attend) and can reimburse part of the travel expenses per project team; receipts are required.",
-        "zh": "未公布。官方页面未写明报名费。入选后，实验室提供五晚住宿（两人参加时可提供一间双人房），并可报销每个项目团队的部分旅费，需发票。"
+        "en": "not listed",
+        "zh": "未公布"
       },
-      "official_url": "https://filmfestival.gr/en/tidf/tidf-agora/agora-xr-lab/",
+      "official_url": "https://competitionimmersive.festival-cannes.com/en/2026/11/call-for-participation-open-for-the-2027-immersive-competition-immersive-market/",
       "links": [
         {
-          "url": "https://filmfestival.gr/en/tidf/tidf-agora/agora-xr-lab/",
+          "url": "https://competitionimmersive.festival-cannes.com/en/2026/11/call-for-participation-open-for-the-2027-immersive-competition-immersive-market/",
           "label": {
-            "en": "AGORA XR Lab",
-            "zh": "AGORA XR Lab"
+            "en": "Official call (EN)",
+            "zh": "官方征集（英文）"
           },
           "role": "official"
         },
         {
-          "url": "https://form.jotform.com/filmfestivalgr/agora-xr-lab",
+          "url": "https://competitionimmersive.festival-cannes.com/en/",
           "label": {
-            "en": "Apply (Jotform)",
-            "zh": "申请（Jotform）"
-          },
-          "role": "apply"
-        },
-        {
-          "url": "https://filmfestival.gr/en/open-calls/",
-          "label": {
-            "en": "TiDF open calls",
-            "zh": "TiDF 公开征集"
+            "en": "Compétition Immersive home",
+            "zh": "沉浸竞赛主页"
           },
           "role": "info"
         }
       ],
       "times_published": {
-        "en": "Open call 18 September 2026; submissions deadline extended to 25 November 2026 (no clock time published). Notification early January 2027; online workshop mid-January 2027. Lab: arrival 6 March, workshop 7–10 March, presentation and meetings 10 March, departure 11 March 2027; online meetings 12 March. No daily clock times are published for the lab.",
-        "zh": "征集于 2026 年 9 月 18 日开放；提交截止延至 11 月 25 日（未公布钟点）。2027 年 1 月初通知结果；1 月中旬线上工作坊。实验室：3 月 6 日抵达，7–10 日工作坊，10 日展示与会谈，11 日离开；3 月 12 日线上会谈。实验室每日钟点未公布。"
+        "en": "Call published 20 November 2026. Submission deadline: 8 January 2027. No daily clock times are published for the open-call window.",
+        "zh": "征集发布于 2026 年 11 月 20 日。提交截止：2027 年 1 月 8 日。公开征集窗口未公布每日钟点。"
       },
       "display_times": {
-        "en": "Deadline 25 Nov 2026 (calendar date only; no clock or timezone published, so no UTC+8 clock is shown). In-person lab 6–11 Mar 2027, Thessaloniki.",
-        "zh": "截止 2026 年 11 月 25 日（仅日历日，未写钟点或时区，故不换算 UTC+8 钟点）。现场实验室 2027 年 3 月 6–11 日，Thessaloniki。"
+        "en": "Call open 20 Nov 2026 – 8 Jan 2027 (dates only; no clock published).",
+        "zh": "征集开放 2026 年 11 月 20 日–2027 年 1 月 8 日（仅日期；未公布钟点）。"
       },
       "source_timezone": {
-        "en": "Not stated on the call page (the lab is in Thessaloniki).",
-        "zh": "征集页未写明时区（实验室在 Thessaloniki）。"
+        "en": "Europe/Paris (dates as published on the Festival de Cannes Immersive site; no clock time given)",
+        "zh": "Europe/Paris（日期依戛纳沉浸竞赛官网；未给钟点）"
       },
       "tags": [
         "xr",
-        "festival",
-        "call-for-projects",
         "immersive",
-        "lab"
+        "festival",
+        "open-call"
       ],
-      "dates_note": {
-        "en": "The deadline was extended to 25 November 2026. The in-person lab follows in Thessaloniki, 6–11 March 2027.",
-        "zh": "截止日期已延至 2026 年 11 月 25 日。现场实验室随后于 2027 年 3 月 6–11 日在 Thessaloniki 举行。"
-      },
       "image": {
-        "file": "assets/events/agora-xr-lab-2027.jpg",
+        "file": "assets/events/cannes-immersive-2027.jpg",
         "kind": "photo",
         "alt": {
-          "en": "Official still from the AGORA XR Lab page of the Thessaloniki Film Festival.",
-          "zh": "塞萨洛尼基电影节 AGORA XR Lab 页面上的官方图片。"
+          "en": "Official still for the Cannes 2027 Immersive Competition and Immersive Market call for participation.",
+          "zh": "曦纳 2027 沉浸竞赛与沉浸市场公开征集的官方静帧。"
         },
         "credit": {
-          "en": "Thessaloniki Film Festival official AGORA XR Lab page.",
-          "zh": "塞萨洛尼基电影节 AGORA XR Lab 官方页面。"
+          "en": "Image: Competition Immersive / Festival de Cannes, from the 20 November 2026 call page.",
+          "zh": "图片：Competition Immersive / 曦纳电影节，出自 2026 年 11 月 20 日征集页。"
         },
-        "source_url": "https://filmfestival.gr/media/original_images/agora-xr-lab-intro.jpg"
+        "source_url": "https://competitionimmersive.festival-cannes.com/wp-content/uploads/2026/11/2027_call_for_participation-1024x576.jpg"
       },
       "face_when": {
-        "en": "18 Sep–25 Nov 2026",
-        "zh": "9月18日–11月25日"
+        "en": "20 Nov 2026 – 8 Jan 2027",
+        "zh": "2026年11月20日–2027年1月8日"
       },
       "face_place": {
-        "en": "Thessaloniki",
-        "zh": "塞萨洛尼基"
+        "en": "Online apply · Cannes",
+        "zh": "线上申请 · 戛纳"
       },
       "face_fee": {
         "en": "Not listed",
         "zh": "未公布"
       },
       "blurb": {
-        "en": "TiDF’s AGORA XR Lab is open until 25 November 2026 for XR and new-media projects in development. Selected teams go to Thessaloniki, 6–11 March 2027.",
-        "zh": "TiDF 的 AGORA XR Lab 正在征集开发中的 XR 与新媒体项目，截止 11 月 25 日。入选团队将于 2027 年 3 月 6–11 日前往塞萨洛尼基。"
+        "en": "Cannes and the Marché opened the 2027 Immersive Competition and Market call on 20 Nov 2026; deadline 8 Jan 2027.",
+        "zh": "戛纳与电影市场于 2026 年 11 月 20 日开启 2027 沉浸竞赛与市场征集，截止 2027 年 1 月 8 日。"
       }
     },
     {
@@ -641,8 +518,12 @@
         "zh": "未公布"
       },
       "blurb": {
-        "en": "An online town hall on volumetric media and 4DGS. Gracia AI’s Georgii Vysotskii talks about 4DGS streaming and WebXR rendering; it is a session here, not a separate Gracia event.",
-        "zh": "关于体积影像与 4DGS 的线上市政厅。Gracia AI 的 Georgii Vysotskii 谈 4DGS 流媒体与 WebXR 渲染；这是其中一场，不是 Gracia 的单独活动。"
+        "en": "The official page now marks this event as passed. An online town hall on volumetric media and 4DGS. Gracia AI’s Georgii Vysotskii talks about 4DGS streaming and WebXR rendering; it is a session here, not a separate Gracia event.",
+        "zh": "官方页面现已标明本场活动已经结束。关于体积影像与 4DGS 的线上市政厅。Gracia AI 的 Georgii Vysotskii 谈 4DGS 流媒体与 WebXR 渲染；这是其中一场，不是 Gracia 的单独活动。"
+      },
+      "dates_note": {
+        "en": "The official Metaverse Standards Forum page now states: This event has passed. (checked 30 Nov 2026, UTC+8).",
+        "zh": "Metaverse Standards Forum 官方页面现写明 This event has passed。（核对于 2026 年 11 月 30 日，UTC+8）。"
       }
     },
     {

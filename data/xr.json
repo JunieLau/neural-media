@@ -263,6 +263,101 @@
   "featured": "meta-vr-glasses",
   "entries": [
     {
+      "id": "quest-3d-rent-buy-us-launch",
+      "date": "2026-11-19",
+      "date_display": {
+        "en": "19 Nov 2026",
+        "zh": "2026 年 11 月 19 日"
+      },
+      "title": {
+        "en": "Meta launches rent-and-buy 3D movies in the Quest TV app (US), including Billie Eilish in 3D",
+        "zh": "Meta 在美国 Quest TV 应用正式上线可租可买 3D 电影，含Billie Eilish 3D演唱会片"
+      },
+      "summary": {
+        "en": "On 19 November 2026 Meta’s Quest Blog announced that US owners of Quest 3 and Quest 3S can rent or buy movies in the TV app, including more than 150 3D titles such as Avatar, Spider-Man: Far From Home, Jurassic World Rebirth and Wicked: For Good. Billie Eilish’s HIT ME HARD AND SOFT: THE TOUR (LIVE IN 3D), co-directed with James Cameron, is listed as exclusive to buy and rent in 3D on Meta Quest through 31 December. Meta says Lightstorm Vision built a long-range 3D capture system for the 360-degree stage. Theater view is rolling out with the latest Quest software. The post distinguishes this storefront from Disney+ 3D streaming for subscribers. An earlier 10 November UploadVR note had already spotted a 3D rent-or-buy row for some users; this Meta post is the US launch.",
+        "zh": "Meta 于 2026 年 11 月 19 日在 Quest 博客宣布：美国地区的 Quest 3 与 Quest 3S 用户可在 TV 应用里租借或购买电影，包括逾 150 部 3D 影片，例如《阿凡达》《蜘蛛侠：英雄远征》《侏罗纪世界：重生》和《魔法坏女巫》。Billie Eilish 与詹姆斯·卡梅隆联合执导的《HIT ME HARD AND SOFT: THE TOUR (LIVE IN 3D)》写明在 Meta Quest 上以 3D 专属租买至 12 月 31 日。Meta 称 Lightstorm Vision 为 360 度舞台建造了远距离 3D 拍摄系统；Theater view 随最新 Quest 软件推出。博文区分了这一商店与 Disney+ 订阅的 3D 串流。11 月 10 日 UploadVR 已报道部分用户看到 3D 租买栏；这篇 Meta 博文是美国正式上线。"
+      },
+      "key_points": [
+        {
+          "en": "On 19 Nov 2026 Meta opened US rent-and-buy 3D movies in the Quest TV app.",
+          "zh": "11月19日Meta在美国Quest TV应用开放3D电影租买。"
+        },
+        {
+          "en": "More than 150 3D titles are listed, including Avatar and Wicked: For Good.",
+          "zh": "片单逾150部3D影片，包括《阿凡达》与《魔法坏女巫》。"
+        },
+        {
+          "en": "Billie Eilish’s 3D concert film is Quest-exclusive through 31 December.",
+          "zh": "Billie Eilish的3D演唱会片在Quest专属至12月31日。"
+        }
+      ],
+      "url": "https://www.meta.com/blog/movies-rent-buy-on-demand-tv-app-meta-quest/",
+      "source": {
+        "en": "Meta Quest Blog",
+        "zh": "Meta Quest 博客"
+      },
+      "tags": [
+        "vr",
+        "platform"
+      ],
+      "cover": "assets/xr/quest-3d-rent-buy-meta.jpg",
+      "cover_alt": {
+        "en": "Promotional still for renting and buying 3D movies in the Meta Quest TV app.",
+        "zh": "Meta Quest TV 应用中租买 3D 电影的宣传静帧。"
+      },
+      "cover_credit": {
+        "en": "Image: Meta Quest Blog, 19 November 2026.",
+        "zh": "图片：Meta Quest 博客，2026 年 11 月 19 日。"
+      }
+    },
+    {
+      "id": "dutch-ap-ai-camera-glasses-warning",
+      "date": "2026-11-19",
+      "date_display": {
+        "en": "19 Nov 2026",
+        "zh": "2026 年 11 月 19 日"
+      },
+      "title": {
+        "en": "Dutch data protection authority advises consumers not to buy AI camera glasses",
+        "zh": "荷兰个人数据保护局建议消费者不要购买 AI 摄像眼镜"
+      },
+      "summary": {
+        "en": "On 19 November 2026 the Autoriteit Persoonsgegevens (AP), the Dutch data protection authority, published advice against purchasing AI camera glasses for general use after testing six models sold in the Netherlands. The AP does not name the brands and does not call for a sales ban. It reports that in a simulated resuscitation one pair repeatedly said an ambulance was on the way when no emergency service had been contacted; other tests found unsafe advice involving minors, medicines and extreme weather. Recording lights were often hard to see and easy to cover while recording continued, data often went to servers outside the EU, and some glasses had security flaws that could let a nearby person view recordings or control the camera. The AP still notes possible benefits for people with visual impairment or low literacy, but says the tested products are not trustworthy enough. BBC and NOS covered the same advisory the same day.",
+        "zh": "荷兰个人数据保护局 Autoriteit Persoonsgegevens（AP）于 2026 年 11 月 19 日发布建议：在测试了荷兰市场在售的六款 AI 摄像眼镜后，不建议消费者为一般用途购买此类产品。AP 未点名品牌，也未要求禁售。报告称，在模拟急救中，有一款眼镜多次声称救护车已在路上，但并未联系任何急救服务；其他测试还出现涉及未成年人、药品与极端天气的不安全建议。多数产品的录制指示灯几乎看不见且易被遮挡，遮挡后仍继续拍摄；数据常送往欧盟以外服务器；部分眼镜存在安全漏洞，附近的人可能查看录像甚至控制摄像头。AP 仍承认对视障或识字困难者可能有用，但认为目前测试产品不足以信任。BBC 与 NOS 同日报道了该建议。"
+      },
+      "key_points": [
+        {
+          "en": "On 19 Nov 2026 the Dutch AP advised consumers not to buy AI camera glasses.",
+          "zh": "11月19日荷兰AP建议消费者不要购买AI摄像眼镜。"
+        },
+        {
+          "en": "Tests of six models found false emergency advice and coverable recording lights.",
+          "zh": "六款测试出现虚假急救提示、可遮挡的录制灯等问题。"
+        },
+        {
+          "en": "The AP did not name brands and did not call for a sales ban.",
+          "zh": "AP未点名品牌，也未要求禁售。"
+        }
+      ],
+      "url": "https://www.autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders",
+      "source": {
+        "en": "Autoriteit Persoonsgegevens (AP)",
+        "zh": "荷兰个人数据保护局（AP）"
+      },
+      "tags": [
+        "ai-glasses-camera"
+      ],
+      "cover": "assets/xr/dutch-ap-ai-glasses.jpg",
+      "cover_alt": {
+        "en": "A person wearing camera smart glasses, illustrating the Dutch AP consumer warning.",
+        "zh": "佩戴摄像智能眼镜的人，用以说明荷兰 AP 的消费者警告。"
+      },
+      "cover_credit": {
+        "en": "Image via BBC News coverage of the AP advisory, 19 November 2026.",
+        "zh": "图片来自 BBC News 对 AP 建议的报道，2026 年 11 月 19 日。"
+      }
+    },
+    {
       "id": "disney-plus-quest-3d",
       "date": "2026-11-10",
       "date_display": {
