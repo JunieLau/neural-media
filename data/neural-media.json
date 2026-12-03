@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-03",
     "launched": "2026-10-21",
     "timezone": "UTC+8",
     "note": {
@@ -4550,6 +4550,39 @@
         "zh": "新闻：脑机接口与 AI 的交汇（2024–2026）"
       },
       "entries": [
+        {
+          "date": "2026-12-03",
+          "date_display": {
+            "en": "3 Dec 2026 (2 Dec, UTC)",
+            "zh": "2026 年 12 月 3 日（世界时 12 月 2 日）"
+          },
+          "marks": [
+            "industry"
+          ],
+          "title": {
+            "en": "Neuralink releases its 2026 year-in-review film",
+            "zh": "Neuralink 发布 2026 年终回顾短片"
+          },
+          "line": {
+            "en": "On 2 December 2026 at 18:58 UTC (02:58 on 3 December, UTC+8), Neuralink’s official X account posted a 45-second year-in-review short video. The post text is only “This is Neuralink 2026”. As of the evening of 3 December 2026 in Shanghai, the post had about 2.9 million views and 18,300 likes. The post itself contains no new data or announcements; it recaps Neuralink’s 2026. As context, this page already records two earlier entries from that year: FDA approval on 25 November to launch the LINK Pivotal Study for ALS, and Billy playing GTA VI with Telepathy.",
+            "zh": "Neuralink 于世界时 2026 年 12 月 2 日 18:58（北京时间 12 月 3 日 02:58）在官方 X 发布一条 45 秒的 2026 年终回顾短片。帖文正文只有「This is Neuralink 2026」。截至 2026 年 12 月 3 日上海晚间，该帖约有 290 万次观看和 18,300 次点赞。帖子本身没有新的数据或公告，只是回顾 Neuralink 的 2026 年。作为背景，本页已另行记录同年的两条更早条目：11 月 25 日 FDA 批准启动面向 ALS 的 LINK 关键性研究，以及 Billy 用意念游玩《GTA VI》。"
+          },
+          "key_points": [
+            {
+              "en": "Official X post: a 45-second 2026 year-in-review; text is only “This is Neuralink 2026”.",
+              "zh": "45秒官方年终短片，帖文只有「This is Neuralink 2026」。"
+            },
+            {
+              "en": "About 2.9 million views and 18,300 likes as of 3 Dec 2026, Shanghai evening.",
+              "zh": "截至12月3日上海晚间，约290万次观看、18,300次点赞。"
+            },
+            {
+              "en": "No new data or announcements in the post; this page already records LINK and GTA VI.",
+              "zh": "无新数据或公告，仅作回顾；本页已有LINK获批与GTA VI背景。"
+            }
+          ],
+          "url": "https://x.com/neuralink/status/2128202254297497908"
+        },
         {
           "date": "2026-11-25",
           "date_display": {
