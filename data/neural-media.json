@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "launched": "2026-10-21",
     "timezone": "UTC+8",
     "note": {
@@ -4582,6 +4582,39 @@
             }
           ],
           "url": "https://x.com/neuralink/status/2128202254297497908"
+        },
+        {
+          "date": "2026-12-01",
+          "date_display": {
+            "en": "1 Dec 2026",
+            "zh": "2026 年 12 月 1 日"
+          },
+          "marks": [
+            "industry"
+          ],
+          "title": {
+            "en": "Exin connects Claude Opus 5 to a living mouse to build a digital twin in three nights",
+            "zh": "Exin 让 Claude Opus 5 接入活体小鼠脑电，三晚建出数字孪生"
+          },
+          "line": {
+            "en": "On 1 December 2026 at 15:57 UTC (23:57 the same day in Shanghai, UTC+8), Gabriel Ocana-Santero, co-founder and CEO of Exin Therapeutics (PhD, University of Oxford), posted on X that the San Francisco biotech startup had connected Claude Opus 5 to one of its experimental rigs: https://x.com/OcanaSantero/status/2127794098736357480. Exin is also listed on Y Combinator. Its site is https://www.exintherapeutics.com/. The company works on therapies for epilepsy and neurodegenerative disease, and it describes an in vivo lab-in-the-loop: AI agents connected to experimental rigs. The post says the agent had live access to one living mouse’s EEG, EMG, accelerometer and top-down video while the mouse was inside a virtual-reality box, and that the agent could control four screens and an audio system (the mouse’s sensorium) within predefined safety limits, for example avoiding high-frequency flashes that can be distressing and seizure-inducing. The goal was to build a digital twin, or digital clone, of that particular mouse, able to predict its behaviour and brain responses, by letting the agent run its own audiovisual experiments. There was no predefined experimental protocol and no prescribed model architecture, only the overall goal and safety guardrails. The method was an iterative loop: before a new block of stimuli, the agent used its digital twin to simulate responses, then ran the real experiment, compared prediction with reality, updated the model and designed the next experiments. Access lasted three nights—night meaning awake time for nocturnal mice—about 25 hours in total. On the third night alone there were 2,185 stimulus trials. Ocana-Santero said the twin was evaluated on the same 390 unseen trials against a model that only knew the mouse’s behavioural state, and that by the third night the twin was significantly more faithful. He gave predicted-versus-actual response-rate correlations of startling r = 0.95, waking up r = 0.91 and initiating movement r = 0.78. He said it learned aspects of the temporal dynamics of muscle activation and movement after auditory stimuli, but still underestimated their magnitude; that it reproduced much of the statistical structure of spontaneous EEG, including the frequency spectrum (about 1–40 Hz), and more weakly its modulation in response to external stimuli; and that predicting individual neural and behavioural responses, and generalising to entirely novel stimuli, remain fairly challenging. The data are from a single mouse, the work is not peer-reviewed, recording and manipulation resolution were limited, and access was about 25 hours. IT之家 reported the write-up on 3 December 2026: https://www.ithome.com/1/036/089.htm. The following is a separate, earlier experiment and is not the subject of this entry. In late October 2026, Exin reported that a Claude Sonnet 5 agent, after a veterinary surgeon performed the craniotomy and with a human approving irreversible steps and holding a kill switch, selected a gene therapy from 19 options and controlled a motorized rig to inject 250 nanolitres into a mouse model of epilepsy. Claude Opus 5.5 refused to drive the needle, citing the risk of stopping mid-surgery. WIRED reported that injection experiment on 31 October 2026: https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/.",
+            "zh": "Exin Therapeutics 联合创始人兼首席执行官 Gabriel Ocana-Santero（博士，牛津大学）于世界时 2026 年 12 月 1 日 15:57（北京时间同日 23:57）在 X 发帖，称这家旧金山生物技术初创公司已把 Claude Opus 5 接入自己的一套实验装置：https://x.com/OcanaSantero/status/2127794098736357480 。Exin 也列在 Y Combinator 上，公司网站为 https://www.exintherapeutics.com/ 。公司从事癫痫和神经退行性疾病的治疗，并把这项工作描述为一种 in vivo lab-in-the-loop：AI 智能体连接到实验装置。帖文称，智能体可以实时获取一只活体小鼠的脑电（EEG）、肌电（EMG）、加速度计和俯视视频，小鼠当时在一个虚拟现实箱里；智能体可以在预先设定的安全限度内控制四块屏幕和一套音频系统（这只小鼠的 sensorium），例如避免可能造成痛苦、并可诱发癫痫的高频闪光。目标是为这一只特定的小鼠建立数字孪生（digital twin），也称数字克隆（digital clone），使其能够预测该小鼠的行为和大脑反应，办法是让智能体自己运行视听实验。没有预先规定的实验方案，也没有指定的模型架构，只有总体目标和安全护栏。方法是一个迭代循环：在新的一组刺激之前，智能体先用数字孪生模拟反应，然后做真实实验，比较预测与现实，更新模型，并设计接下来的实验。接入共三个晚上（这里的「晚上」指夜行性小鼠的清醒时间），合计约 25 小时。仅第三晚就有 2,185 次刺激试次。Ocana-Santero 称，评估用的是同一组 390 个未见试次，对照模型只知道这只小鼠的行为状态；到第三晚，孪生明显更为忠实。他给出的预测与实际反应率的相关为：惊吓 r = 0.95，醒来 r = 0.91，启动动作 r = 0.78。他说，模型学到了听觉刺激之后肌肉激活和动作在时间动态上的一些方面，但仍低估了它们的幅度；它复现了自发脑电的大部分统计结构，包括约 1–40 Hz 的频谱，而对外部刺激所引起的调制复现得更弱；预测单次的神经反应和行为反应，以及推广到完全新颖的刺激，仍然相当困难。数据来自单只小鼠，未经同行评审，记录和操控的分辨率有限，接入时间约 25 小时。IT之家于 2026 年 12 月 3 日报道了这篇记述：https://www.ithome.com/1/036/089.htm 。以下是更早的另一次实验，不是本条的内容。2026 年 10 月下旬，Exin 报告：在兽医外科医生完成开颅之后，由人批准不可逆步骤并握有 kill switch，一个 Claude Sonnet 5 智能体从 19 个选项中选定一种基因疗法，并控制机动装置（motorized rig）向癫痫模型小鼠注射了 250 纳升。Claude Opus 5.5 拒绝驱动针头，理由是担心在手术进行到一半时停下来。WIRED 于 2026 年 10 月 31 日报道了那次注射：https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/ 。"
+          },
+          "key_points": [
+            {
+              "en": "One mouse in a VR box: live EEG, EMG, motion and video; agent-controlled screens and audio, within safety limits.",
+              "zh": "小鼠在VR箱中：实时脑电、肌电、加速度与俯视视频；智能体控制四屏与音频。"
+            },
+            {
+              "en": "By night three, versus a state-only model, CEO-cited r was 0.95, 0.91 and 0.78 on 390 unseen trials.",
+              "zh": "CEO称第三晚相较只知行为状态模型，相关为0.95、0.91、0.78。"
+            },
+            {
+              "en": "One mouse, not peer-reviewed; about 25 hours; limited recording and manipulation resolution.",
+              "zh": "单只小鼠，未经同行评审；约25小时；记录与操控分辨率有限。"
+            }
+          ],
+          "url": "https://x.com/OcanaSantero/status/2127794098736357480"
         },
         {
           "date": "2026-11-25",
