@@ -8,8 +8,8 @@
   "zh": "New Models 是 Caroline Busta 和 Lil Internet 2018 年在柏林创办的媒体频道兼社群。这一页把整个平台的内容（编号主节目、各个子栏目、文章、讲座和早期档案）按时间从新到旧逐条整理，每条都写了这一期主要讲什么、谁在讲、核心观点是什么。凡是谈到「神经媒体」或未来新媒体的条目，都加了醒目标注，并单独写了一段「他们在这里说了什么」。"
  },
  "note": {
-  "en": "Sources: all 147 Substack posts since March 2022 (API), the newmodels.io directory, public Patreon post data (2018–22), SoundCloud track descriptions, and YouTube transcripts where available. Most episodes are paywalled: usually only the first 15–25 minutes are free, so a 'free preview + notes' summary has not heard the second half. Pre-2022 TopSoil episodes are members-only with no public description, so they are listed by title only. Dates are China time (UTC+8) for Substack; Patreon/SoundCloud dates are as published. Short quotes are translated; nothing is invented.",
-  "zh": "资料来源：Substack 自 2022 年 3 月以来全部 147 篇帖子（通过接口逐篇读取）、newmodels.io 官网目录、Patreon 公开帖子数据（2018–2022）、SoundCloud 每期简介，以及能下载到的 YouTube 字幕文字稿。大多数节目需要付费订阅，通常只有前 15–25 分钟免费，所以标为「免费预告＋节目说明」的条目没有听到后半段；标为「仅节目说明」的只读了官方简介；2022 年以前的 TopSoil 闲聊节目只对会员开放、也没有公开简介，只能列出标题，标为「仅目录标题」。Substack 日期已换算为北京时间（UTC+8），Patreon 和 SoundCloud 日期按原发布日期。引文为简短翻译，没有编造内容。"
+  "en": "Sources: all 147 Substack posts since March 2022 (API), the newmodels.io directory, public Patreon post data (2018–22), SoundCloud track descriptions, and YouTube transcripts where available. Most episodes are paywalled: usually only the first 15–25 minutes are free, so a 'free preview + notes' summary has not heard the second half. Pre-2022 TopSoil episodes are members-only with no public description, so they are listed by title only. Dates are China time (UTC+8) for Substack; Patreon/SoundCloud dates are as published. Short quotes are translated; nothing is invented. Entries tagged Report are external world-model reports, not New Models episodes. If a report lists no publication day, the entry date is the day it was added here.",
+  "zh": "资料来源：Substack 自 2022 年 3 月以来全部 147 篇帖子（通过接口逐篇读取）、newmodels.io 官网目录、Patreon 公开帖子数据（2018–2022）、SoundCloud 每期简介，以及能下载到的 YouTube 字幕文字稿。大多数节目需要付费订阅，通常只有前 15–25 分钟免费，所以标为「免费预告＋节目说明」的条目没有听到后半段；标为「仅节目说明」的只读了官方简介；2022 年以前的 TopSoil 闲聊节目只对会员开放、也没有公开简介，只能列出标题，标为「仅目录标题」。Substack 日期已换算为北京时间（UTC+8），Patreon 和 SoundCloud 日期按原发布日期。引文为简短翻译，没有编造内容。标为「报告」的条目是外部世界模型报告，不是 New Models 的节目。若报告没有写出发布日，条目日期就是收录到本页的日期。"
  },
  "people": [
   {
@@ -537,6 +537,10 @@
   "project": {
    "en": "Community projects",
    "zh": "社群项目"
+  },
+  "report": {
+   "en": "Report",
+   "zh": "报告"
   }
  },
  "basis": {
@@ -555,6 +559,10 @@
   "listing": {
    "en": "Title only",
    "zh": "仅目录标题"
+  },
+  "primary": {
+   "en": "Primary sources",
+   "zh": "一手来源"
   }
  },
  "access": {
@@ -572,6 +580,75 @@
   }
  },
  "entries": [
+  {
+   "id": "zoooo-wm-social-world-models",
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "fmt": "report",
+   "basis": "primary",
+   "access": "free",
+   "url": "https://research.zoooo.ai/Zoooo-WM",
+   "title": {
+    "en": "Zoooo-WM: toward social world models for playable cinema",
+    "zh": "Zoooo-WM：迈向「社会世界模型」的可玩电影"
+   },
+   "summary": {
+    "en": "Technical report. The page's citation gives the year 2026 and no month or day, so this entry is dated 3 December 2026 as the day it was added here, not as a publication date. Zoooo (Banana Lab, HKUST, Stanford) presents Zoooo-WM, toward social world models. Authors include Lvmin Zhang, author of ControlNet, and Anyi Rao (HKUST). The goal is cinematic worlds that grow their own stories and that audiences can take part in. The pipeline has four parts. (a) Social simulation: given a story premise, character settings and an initial world, each character is driven by its own agent acting on goals, memory and observations; relationships accumulate and evolve. (b) Story discovery: a story agent picks meaningful event lines from this shared history and turns them into a script and storyboards; the same history can be told from different characters' viewpoints. (c) Executable scenes: a coding agent builds the chosen events as controllable blockout scenes with precise action, blocking, camera movement and pacing, then a pretrained video model renders cinematic frames. (d) Playable: viewers can control directly or intervene with a sentence (for example, 'hand over the flashlight'), or rewind to a save point and take another branch; the changes feed back into the simulation. The demos use the characters Teddy and Jam: outfit and action changes in a fitting room; a vintage-shop blackout with three different interventions; a rooftop 'Come here' that brings the two closer. The method is used on a film in production, 'Our First Song', which will have its world premiere in the AI Film Frontiers section of SIGGRAPH Asia 2026 in Kuala Lumpur, Malaysia. Curator note, for directors: the characters 'live out' the events first, then you pick the story, lock the blocking in the blockout, and then render. It is previs that can branch.",
+    "zh": "技术报告。页面上的引用只写了 2026 年，没有月份和日期，所以本条用 2026 年 12 月 3 日作为收录到本页的日期，不是发布日。Zoooo（Banana Lab、香港科技大学、斯坦福）提出 Zoooo-WM，迈向「社会世界模型」。作者包括 Lvmin Zhang（ControlNet 的作者）和 Anyi Rao（香港科技大学）。目标是让电影世界自己长出故事，并且让观众能够参与。流程有四步。（a）社会模拟：给定故事前提、角色设定和初始世界，每个角色由自己的智能体驱动，按目标、记忆和观察来行动；关系会积累并演变。（b）故事发现：故事智能体从这段共同历史里挑出有意义的事件线，写成剧本和分镜；同一段历史可以从不同角色的视角来讲。（c）可执行场景：编程智能体把选中的事件做成可控制的 blockout 场景，动作、走位、镜头运动和节奏是确定的，再由预训练的视频模型渲染成电影画面。（d）可玩：观众可以直接控制，或用一句话介入（例如「把手电筒递过去」），也可以回到存档点走另一条分支；这些改动会反馈进模拟。演示用的角色是 Teddy 和 Jam：试衣间里改服装和动作；复古商店停电，并给出三种不同的介入；天台上一句「Come here」，让两人靠近。这一方法用在一部正在制作的电影《Our First Song》上，它将在马来西亚吉隆坡 SIGGRAPH Asia 2026 的 AI Film Frontiers 单元做全球首映。策展附注（给导演）：角色先把事件「活」出来，然后你再挑选故事，在 blockout 里锁好走位，然后渲染。这是一种可以分叉的预演。"
+   },
+   "key_points": [
+    { "en": "Zoooo, with Banana Lab, HKUST and Stanford, aims at playable cinematic worlds.", "zh": "Zoooo联合Banana Lab、港科大和斯坦福，要做可玩的电影世界。" },
+    { "en": "Agents live a shared history; a story agent turns events into a script.", "zh": "角色智能体先积累共同经历，故事智能体再把事件写成剧本。" },
+    { "en": "'Our First Song' has its world premiere at SIGGRAPH Asia 2026 in Kuala Lumpur.", "zh": "《Our First Song》将在SIGGRAPH Asia 2026首映。" }
+   ],
+   "people": "Lvmin Zhang, Anyi Rao; Zoooo (Banana Lab, HKUST, Stanford)",
+   "date_display": {
+    "en": "Added 3 Dec 2026",
+    "zh": "收录于 2026 年 12 月 3 日"
+   }
+  },
+  {
+   "id": "genie-4-project-genie",
+   "date": "2026-11-18",
+   "fmt": "report",
+   "basis": "primary",
+   "access": "free",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+   "title": {
+    "en": "Genie 4 arrives in Project Genie: a real-time playable world model with native audio",
+    "zh": "Genie 4 上线 Project Genie：带原生音频的实时可玩世界模型"
+   },
+   "summary": {
+    "en": "On 18 November 2026 Google DeepMind made Genie 4 available in Project Genie in the browser. Eligible Google AI Ultra users can use it now; Pro users can join a waitlist. The next day, 19 November, it opened in the Gemini API and AI Studio. It is their most realistic real-time interactive world model so far: about 720p, up to 24 fps, and, for the first time, synchronized native audio (ambient sound, music and character dialogue). While playing, you can type to change the world on the fly (the weather, adding characters, changing the plot), and control it with text, reference images, plus keyboard and mouse in real time. The gallery includes director collaborations, for example Anand Gandhi's 'The Life of Ants', walking into an ant nest from an ant's view. In the same product Genie 3 was upgraded: a single session can last up to 3 minutes (it was 60 seconds), worlds can be chained, and a 360° panorama can seed a world. Official limits: Genie 4 itself still supports roughly one minute of continuous interaction. Object permanence, complex physics, spatial accuracy and audio accuracy drift over time or after repeated edits, so it cannot yet reliably lock the same performance while the viewer changes angle.",
+    "zh": "2026 年 11 月 18 日，Google DeepMind 在浏览器里的 Project Genie 开放了 Genie 4。符合条件的 Google AI Ultra 用户现在就能用，Pro 用户可以加入候补名单。次日（11 月 19 日）它进入 Gemini API 和 AI Studio。这是他们迄今最接近真实的实时可交互世界模型：大约 720p，最高 24 帧每秒，并第一次带上同步的原生音频（环境声、音乐和角色对白）。游玩时可以打字，随时改世界（天气、加进角色、改情节），也可以用文字、参考图，再加上键盘和鼠标做实时控制。画廊里有和导演的合作，例如 Anand Gandhi 的《The Life of Ants》（从蚂蚁的视角走进蚁巢）。同一产品里的 Genie 3 也做了升级：单次会话最长可以到 3 分钟（原来是 60 秒），世界可以串联，360° 全景可以用来生成一个世界。官方给出的限制是：Genie 4 本身的连续互动仍然大约只有一分钟；物体恒常性、复杂物理、空间精度和音频精度会随着时间过去，或在反复编辑之后漂移，因此还不能在观看角度变化时可靠地锁住同一段表现。"
+   },
+   "key_points": [
+    { "en": "On 18 Nov 2026, eligible Google AI Ultra users could open Genie 4 in the browser.", "zh": "11月18日，符合条件的AI Ultra用户可在浏览器里打开Genie 4。" },
+    { "en": "About 720p, up to 24 fps, and the first synchronized native audio.", "zh": "约720p、最高24帧，并第一次带上同步的原生音频。" },
+    { "en": "Official limit: about one minute; accuracy drifts with time or repeated edits.", "zh": "官方限制：连续约一分钟；时间一长或反复改，精度会漂移。" }
+   ],
+   "people": "Google DeepMind",
+   "links": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+     "label": {
+      "en": "Genie 4 in the Gemini API",
+      "zh": "Gemini API 中的 Genie 4"
+     }
+    },
+    {
+     "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+     "label": {
+      "en": "DeepMind: Genie 4",
+      "zh": "DeepMind：Genie 4"
+     }
+    }
+   ],
+   "date_display": {
+    "en": "18 Nov 2026",
+    "zh": "2026 年 11 月 18 日"
+   }
+  },
   {
    "id": "nmtv-arcangel-stavanger",
    "date": "2026-11-10",

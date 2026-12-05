@@ -225,6 +225,8 @@ body.lang-both .who h4 .t.zh .arr{display:none}
 .mark.b-research{color:#8fffd0;border-color:rgba(143,255,208,.4)}
 .mark.b-industry{color:#ffc46b;border-color:rgba(255,196,107,.4)}
 .mark.b-law{color:#ff9fb0;border-color:rgba(255,159,176,.4)}
+.mark.b-context{color:var(--dim);border-style:dashed}
+.mark.b-explainer{color:#8ec5ff;border-color:rgba(142,197,255,.45)}
 .primer{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
 .pcard{position:relative;background:linear-gradient(180deg,rgba(165,139,255,.07),var(--panel) 55%);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px 18px;display:flex;flex-direction:column;gap:10px;overflow:hidden}
 .pcard .pnum{position:absolute;right:16px;top:8px;font:italic 400 46px/1 var(--serif);color:var(--violet);opacity:.22}

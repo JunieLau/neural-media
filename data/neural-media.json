@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-06",
     "launched": "2026-10-21",
     "timezone": "UTC+8",
     "note": {
@@ -4166,6 +4166,14 @@
       "law": {
         "en": "Law & ethics",
         "zh": "法律与伦理"
+      },
+      "context": {
+        "en": "Background",
+        "zh": "背景"
+      },
+      "explainer": {
+        "en": "Explainer",
+        "zh": "综述"
       }
     },
     "primer": {
@@ -4551,6 +4559,39 @@
       },
       "entries": [
         {
+          "date": "2026-12-05",
+          "date_display": {
+            "en": "5 Dec 2026 (4 Dec, 18:00 UTC)",
+            "zh": "2026 年 12 月 5 日（世界时 12 月 4 日 18:00）"
+          },
+          "marks": [
+            "explainer"
+          ],
+          "title": {
+            "en": "Explainer: 'AI reads minds' is really three different feats",
+            "zh": "入门阅读：「AI 读心」其实是三件不同的事"
+          },
+          "line": {
+            "en": "On 4 December 2026 at 18:00 UTC (02:00 on 5 December in Shanghai, UTC+8), @arnesh_11 posted an X Article, 'Brain-computer interfaces'. This card is an explainer, not a news item. The core argument is that 'AI can read minds' conflates three very different feats. Reading the words you try to say: UC Davis implanted 256 electrodes in the speech motor area of an ALS patient, turning attempted speech into text at up to 97% accuracy. Reading the gist: UT Austin with fMRI; each person first listens to about 16 hours of stories for training, then the gist of what they hear can be reconstructed, but not the exact words, and the model does not transfer from one person to another. Reading what you type: Meta's Brain2Qwerty v2 with MEG; nine volunteers averaged 61% word accuracy, and the best reached 78%. Each needs its own device. None of them reads fleeting thoughts. Why it is hard: the skull strongly resists current; scalp EEG is at the microvolt level and a blink can swamp it; the same scalp readings can correspond to many internal activity patterns (the inverse problem); fMRI measures blood flow that lags neural activity by about 5 seconds, so it only gets the gist. The rule the article gives: the closer the electrodes, the clearer the signal, and the more surgery is required. Six routes, and who leads them. Speech output: implants are far ahead. Neuralink claims a participant reached 75 words per minute in week one; the author notes that this is a company figure with no paper. Non-invasive typing: currently Meta, but it requires sitting in an MEG scanner. Approved implants: China approved Neuracle (博睿康) in March, to help people with spinal cord injury grasp, and it is not a speech device. 'Typing with a cap': nobody yet. Sabi raised $50 million and plans a CES 2027 demo, but the author found no paper or preprint. Ultrasound: Merge Labs raised about $250 million; the author found no human data and judges it too early. Also mentioned: Synchron paused enrollment in November over an electrode lead issue; Precision's 1,024-electrode thin film has FDA clearance for temporary use of up to 30 days. The author's bet: for people who can no longer speak, implants are far ahead and worth the risk; for consumers he bets on non-invasive methods, because most people will not get an implant, and Meta's model was still improving at about 90 hours of recordings with no plateau in sight. Most figures in the article link to sources. The author himself marks the Neuralink and Sabi figures as company claims.",
+            "zh": "世界时 2026 年 12 月 4 日 18:00（北京时间 12 月 5 日 02:00），@arnesh_11 在 X 发表文章《Brain-computer interfaces》。这张卡片是综述和入门说明，不是新闻。核心论点是：「AI 能读心」把三件非常不同的事混在了一起。读出你试图说出的词：加州大学戴维斯分校在一名 ALS 患者的言语运动区植入了 256 个电极，把试图说的话转成文字，准确率最高到 97%。读出大意：德克萨斯大学奥斯汀分校用功能性磁共振；每个人先听大约 16 小时的故事来训练，之后可以重建所听内容的大意，但不是原词原句，而且这个模型不能从一个人换到另一个人身上。读出你在打什么字：Meta 的 Brain2Qwerty v2，用的是脑磁图；九名志愿者的单词准确率平均是 61%，最好的一位是 78%。每一件都需要自己的设备。没有一种读得到一闪而过的念头。难在哪里：颅骨会强烈阻挡电流；头皮脑电是微伏级的，眨一下眼就能把它盖过；同一组头皮读数可以对应很多种内部活动模式（逆问题）；功能性磁共振测量的是血流，比神经活动滞后大约 5 秒，所以只能得到大意。文章给出的规律是：电极越靠近，信号越清楚，需要的手术也越多。六条路线，以及谁走在前面。言语输出：植入式远远领先。Neuralink 称有一名参与者在第一周达到每分钟 75 个词；作者注明，这是公司给出的数字，没有论文。非侵入式打字：目前是 Meta，但人得坐在脑磁图扫描仪里。已经获批的植入：中国在 3 月批准了博睿康（Neuracle），用来帮助脊髓损伤的人做抓握，它不是言语设备。「戴着帽子打字」：还没有人做到。Sabi 融资 5000 万美元，计划在 CES 2027 做演示，但作者没有找到论文或预印本。超声：Merge Labs 融资大约 2.5 亿美元；作者没有找到人体数据，并判断现在还太早。文中还提到：Synchron 在 11 月因为电极导线的问题暂停了入组；Precision 的 1,024 电极薄膜已经获得 FDA 许可，可以临时使用，最长 30 天。作者自己的判断：对已经不能说话的人，植入式远远领先，这个风险值得承担；对消费者，他押注非侵入，因为大多数人不会去做植入，而且 Meta 的模型在大约 90 小时的录音上仍在变好，还看不到平台期。文章里的大多数数字都链到了来源。Neuralink 和 Sabi 的数字，是作者自己标成公司说法的。"
+          },
+          "key_points": [
+            {
+              "en": "The article splits mind reading into attempted speech, gist, and typing.",
+              "zh": "文章把「读心」拆成：试图说的话、大意，以及打字。"
+            },
+            {
+              "en": "The skull, the inverse problem and a roughly 5 s fMRI lag limit decoding.",
+              "zh": "颅骨、逆问题，以及大约5秒的血流延迟，都会限制解码。"
+            },
+            {
+              "en": "If someone cannot speak, implants lead; he bets non-invasive for consumers.",
+              "zh": "不能再说话时植入领先；对消费者，作者押注非侵入。"
+            }
+          ],
+          "url": "https://x.com/arnesh_11/status/2128912421209440741"
+        },
+        {
           "date": "2026-12-03",
           "date_display": {
             "en": "3 Dec 2026 (2 Dec, UTC)",
@@ -4615,6 +4656,77 @@
             }
           ],
           "url": "https://x.com/OcanaSantero/status/2127794098736357480"
+        },
+        {
+          "date": "2026-12-04",
+          "beside": "2026-12-01",
+          "date_display": {
+            "en": "4 Dec 2026",
+            "zh": "2026 年 12 月 4 日"
+          },
+          "marks": [
+            "context"
+          ],
+          "title": {
+            "en": "Closest precedents to Exin's mouse digital twin: the C. elegans closed loop and the inception loop",
+            "zh": "和 Exin 数字孪生实验相近的研究：线虫闭环与 inception loop"
+          },
+          "line": {
+            "en": "This card is background for the 1 December 2026 Exin entry on this page. It is related research, not a news report of a new experiment. No independent, fully equivalent public case was found: an LLM reading a live mammal's brain signals in real time, designing its own audiovisual experiments, and building a predictive digital twin of that animal. Exin's own claim is still only a founder post, not peer-reviewed. The closest independent case is Li, Kreiman and Ramanathan (Ramanathan lab, Harvard), Nature Machine Intelligence, June 2024. A deep reinforcement learning agent watches a living C. elegans through a camera and uses optogenetics to selectively activate or inhibit neurons, steering it to a target. The worm could still avoid obstacles the agent did not know about. What is similar is an agent intervening in a living nervous system in a closed loop. What is different: it is not an LLM, not EEG, it aims at controlling behaviour rather than building a twin, and C. elegans has only 302 neurons. A closer scientific tradition is the inception loop: record living neurons, train a predictive model, let the model invent new stimuli, and test them back on the same neurons. Like Exin, it is predict-then-test on a real brain, but the loop is organised by the research team in separate rounds, not decided overnight by an agent. Three papers in that line are a mouse visual cortex inception loop (Nature Neuroscience, 2019), controlling macaque V4 with a deep network (Science, 2019), and a follow-up mouse V1 inception loop (Nature Neuroscience, February 2026). Do not confuse this with Cortical Labs' DishBrain, neurons in a dish playing a video game; the MICrONS functional digital twin of 2025, a predictive model trained on many mice's visual-cortex data, not closed-loop experimenting on one live animal; conventional BCIs, where AI helps a person control a cursor or a robot arm; or Exin's own October CircuitATLAS preprint and gene-therapy injection, which are the same company and not an independent comparison.",
+            "zh": "这张卡片是本页 2026 年 12 月 1 日那条 Exin 条目的背景，属于相关研究和说明，不是一条新实验的新闻。没有找到独立的、完全对等的公开案例：由大语言模型实时读取一只活体哺乳动物的脑信号，自己设计视听实验，并为这只动物建立可预测的数字孪生。Exin 自己的说法目前仍只是创始人发的帖子，没有经过同行评审。最接近的独立案例是 Li、Kreiman 与 Ramanathan（哈佛 Ramanathan 实验室），《Nature Machine Intelligence》，2024 年 6 月。一个深度强化学习智能体通过摄像头观察活体秀丽隐杆线虫（C. elegans），再用光遗传学选择性地激活或抑制神经元，把它引向一个目标。线虫仍然能躲开智能体并不知道的障碍。相似之处是：智能体在闭环里介入一个活的神经系统。不同之处是：它不是大语言模型，不是脑电，目标是控制行为而不是建立孪生，而且线虫只有 302 个神经元。更接近的科学传统叫 inception loop：记录活的神经元，训练一个预测模型，让模型「发明」新的刺激，再拿回到同一批神经元上检验。它和 Exin 一样，是在真实的大脑上先预测、再检验，但这个循环是由研究团队分成一轮一轮来组织的，不是由一个智能体在一夜之间决定的。这一路有三篇论文：小鼠视觉皮层的 inception loop（《Nature Neuroscience》，2019）；用深度网络控制猕猴的 V4（《Science》，2019）；以及后续的小鼠 V1 inception loop（《Nature Neuroscience》，2026 年 2 月）。不要把下面这些当成同一件事：Cortical Labs 的 DishBrain，也就是培养皿里的神经元玩电子游戏；2025 年的 MICrONS 功能数字孪生，那是用许多小鼠的视觉皮层数据训练出来的预测模型，不是对一只活体动物做闭环实验；常规的脑机接口，也就是 AI 帮人控制光标或机械臂；以及 Exin 自己在 10 月的 CircuitATLAS 预印本和基因治疗注射，那是同一家公司，不是独立对照。"
+          },
+          "key_points": [
+            {
+              "en": "No equivalent public case; Exin's claim is still only a founder post.",
+              "zh": "没有对等的公开案例；Exin仍只是创始人帖，未经评审。"
+            },
+            {
+              "en": "Closest independent case: a 2024 agent steers a living C. elegans.",
+              "zh": "最接近的独立工作：2024年，智能体用光遗传引导活体线虫。"
+            },
+            {
+              "en": "Inception loops also predict then test, but teams run separate rounds.",
+              "zh": "inception loop也是先预测再检验，但是由团队分成一轮轮来做。"
+            }
+          ],
+          "url": "https://www.nature.com/articles/s42256-024-00854-2",
+          "links": [
+            {
+              "url": "https://www.nature.com/articles/s41593-019-0517-x",
+              "label": {
+                "en": "Mouse visual cortex inception loop, 2019",
+                "zh": "小鼠视觉皮层 inception loop，2019"
+              }
+            },
+            {
+              "url": "https://www.science.org/doi/10.1126/science.aav9436",
+              "label": {
+                "en": "Macaque V4, Science 2019",
+                "zh": "猕猴 V4，《Science》2019"
+              }
+            },
+            {
+              "url": "https://www.nature.com/articles/s41593-026-02213-3",
+              "label": {
+                "en": "Mouse V1 inception loop, Feb 2026",
+                "zh": "小鼠 V1 inception loop，2026 年 2 月"
+              }
+            },
+            {
+              "url": "https://doi.org/10.1016/j.neuron.2022.09.001",
+              "label": {
+                "en": "DishBrain (not this case)",
+                "zh": "DishBrain（不是这一例）"
+              }
+            },
+            {
+              "url": "https://www.nature.com/articles/s41586-025-08829-y",
+              "label": {
+                "en": "MICrONS 2025 (not one live animal)",
+                "zh": "MICrONS 2025（不是单只活体动物）"
+              }
+            }
+          ]
         },
         {
           "date": "2026-11-25",

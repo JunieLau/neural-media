@@ -148,6 +148,10 @@ def validate(d):
             except Exception:
                 errs.append(f"bci news '{nm}': date must be YYYY-MM-DD")
             https(e.get("url"), f"news '{nm}'"); marks(e.get("marks"), f"news '{nm}'")
+            for l in e.get("links") or []:
+                https(l.get("url"), f"news '{nm}' link"); bil(l.get("label"), f"news '{nm}' link label")
+            if e.get("beside") and e.get("beside") not in {x.get("date") for x in B["news"]["entries"]}:
+                errs.append(f"bci news '{nm}': beside date matches no news entry")
     for it in d["items"]:
         for l in it.get("links", []):
             if not str(l.get("url", "")).startswith("https://"):

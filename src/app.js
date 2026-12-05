@@ -366,7 +366,13 @@
           (e.internal ? intl(e.internal.href, bi(e.internal.label) + " ↑", "internal") : "") + "</div>";
         return '<li class="idea">' + fold(face, body) + ytRow(ytList(e.url, e.name, e.links)) + "</li>";
       }).join("");
-      var news = B.news.entries.slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+      var news = B.news.entries.slice().sort(function (a, b) {
+        var da = a.beside || a.date, db = b.beside || b.date;
+        if (da !== db) return da < db ? 1 : -1;
+        var aSide = a.beside ? 1 : 0, bSide = b.beside ? 1 : 0;
+        if (aSide !== bSide) return aSide - bSide;
+        return a.date < b.date ? 1 : a.date > b.date ? -1 : 0;
+      });
       var lastY = "";
       var newsHtml = news.map(function (n) {
         var y = n.date.slice(0, 4), yr = "";
@@ -375,7 +381,7 @@
           '<div class="ndate"><time datetime="' + esc(n.date) + '">' + bi(n.date_display) + "</time></div>" +
           '<div class="nbody">' + fold(
             '<div class="who-marks">' + n.marks.map(bm).join("") + "</div><h4>" + bi(n.title) + "</h4>" + kpList(n.key_points),
-            '<div class="who-line">' + bi(n.line, "p") + '</div><div class="links">' + ext(n.url, bi({ en: "Open source ↗", zh: "查看原文 ↗" })) + "</div>"
+            '<div class="who-line">' + bi(n.line, "p") + '</div><div class="links">' + ext(n.url, bi({ en: "Open source ↗", zh: "查看原文 ↗" })) + more(n.links) + "</div>"
           ) + "</div></li>";
       }).join("");
       var asOfB = D.meta && D.meta.last_updated;
