@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-10",
     "launched": "2026-10-21",
     "timezone": "UTC+8",
     "note": {
@@ -4558,6 +4558,104 @@
         "zh": "新闻：脑机接口与 AI 的交汇（2024–2026）"
       },
       "entries": [
+        {
+          "date": "2026-12-10",
+          "date_display": {
+            "en": "10 Dec 2026 (10:32 UTC = 18:32 UTC+8)",
+            "zh": "2026 年 12 月 10 日（世界时 10:32，北京时间 18:32）"
+          },
+          "marks": [
+            "research"
+          ],
+          "title": {
+            "en": "Meta’s Brain Perception Decoder rebuilds long-form video, sound and language from fMRI",
+            "zh": "Meta 发布 Brain Perception Decoder：从 fMRI 重建长片段的视频、声音和语言"
+          },
+          "line": {
+            "en": "On 10 December 2026 at 10:32 UTC (18:32 UTC+8), Jean-Rémi King posted “Part 2/2 is here”: Brain Perception Decoder. His post says the model “reconstructs long-form videos, sounds, and language from the brain activity of 4 volunteers watching 60h of movies in a large MRI scanner.” The paper fine-tunes Universal Brain Model on the Courtois NeuroMod dataset, in which four participants watched episodes of Friends and four films (263 hours of fMRI in total). From up to 30 seconds of fMRI recorded while participants watch full-length movies, the decoder predicts latent representations of the video, sound and language they were shown, and generative modules render them as plausible video, sound and text. The abstract says that although imperfect at the level of pixels, waveforms or words, the model “often reconstructs the gist of movie scenes for individual participants,” and that it “outperforms existing decoders on almost all metrics.” The team uses multimodal language models as “AI judges” to find the concepts shared by a movie moment and its reconstruction; the abstract names decodable features such as the number of people on screen, the gender of voices and the topics of dialogue. Visual, auditory and language representations are best decoded from their expected brain areas, but the information is distributed over time and across the cortex. The decoder can distinguish moments only 1.49 seconds apart (one scanner repetition). The patterns are partly participant-specific: fine-tuning on only 5% of a new participant’s training data recovers 77–90% on a held-out film. The code is to be released upon acceptance. Why it matters for neural media: a generative model turning brain activity recorded during a movie into video, sound and words is close to K’s “BCI × AI = neural media,” although the paper does not use that term. It still needs hours of scanning in a large MRI machine and data from the same person.",
+            "zh": "世界时 2026 年 12 月 10 日 10:32（北京时间 18:32），Jean-Rémi King 发帖「Part 2/2 is here」，发布 Brain Perception Decoder。帖子说，这个模型「根据 4 名志愿者在大型磁共振扫描仪里观看 60 小时电影时的脑活动，重建长片段的视频、声音和语言」。论文在 Courtois NeuroMod 数据集上微调 Universal Brain Model：4 名参与者观看了《老友记》若干集和四部电影（fMRI 共 263 小时）。解码器根据参与者观看完整电影时记录的最多 30 秒 fMRI，预测他们所看到的视频、听到的声音和语言的潜在表征，再由生成模块把它们渲染成可信的视频、声音和文字。摘要说，虽然在像素、波形或词语层面并不完美，模型「常常能为单个参与者重建出电影场景的大意」，并且「在几乎所有指标上超过现有解码器」。团队用多模态语言模型充当「AI 评审」，找出电影片段与其重建结果共有的概念；摘要列举了可被解码的特征，例如画面中的人数、说话者的性别和对话的话题。视觉、听觉和语言表征在各自对应的脑区解码效果最好，但这些信息在时间上和整个皮层中是分散的。解码器能区分只相隔 1.49 秒（一次扫描重复）的两个时刻。这些活动模式部分因人而异：只用新参与者 5% 的训练数据微调，就能在保留的电影上恢复 77–90% 的表现。代码将在论文被接收后公开。与神经媒体的关联：用生成模型把看电影时记录的脑活动变成视频、声音和文字，接近 K 所说的「BCI × AI = neural media」，不过论文本身没有使用这一术语。它仍然需要在大型磁共振设备里扫描数小时，并且依赖同一个人的数据。"
+          },
+          "key_points": [
+            {
+              "en": "On 10 Dec 2026 Meta released Brain Perception Decoder, the second of two brain-model releases.",
+              "zh": "12月10日Meta发布Brain Perception Decoder。"
+            },
+            {
+              "en": "It rebuilds video, sound and language from up to 30 s of fMRI while people watch movies.",
+              "zh": "用看电影时记录的最多30秒fMRI，重建视频、声音和语言。"
+            },
+            {
+              "en": "It often gets the gist of scenes and beats existing decoders on almost all metrics.",
+              "zh": "常能重建场景大意，几乎所有指标都超过现有解码器。"
+            }
+          ],
+          "url": "https://x.com/JeanRemiKing/status/2130973845553090665",
+          "links": [
+            {
+              "url": "https://github.com/facebookresearch/brain-perception-decoder",
+              "label": {
+                "en": "GitHub: Brain Perception Decoder (paper)",
+                "zh": "GitHub：Brain Perception Decoder（论文）"
+              }
+            },
+            {
+              "url": "https://aidemos.atmeta.com/brain-perception-decoder/",
+              "label": {
+                "en": "Interactive demo",
+                "zh": "交互演示"
+              }
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "date_display": {
+            "en": "9 Dec 2026 (11:10 UTC = 19:10 UTC+8)",
+            "zh": "2026 年 12 月 9 日（世界时 11:10，北京时间 19:10）"
+          },
+          "marks": [
+            "research"
+          ],
+          "title": {
+            "en": "Meta FAIR’s Universal Brain Model: one foundation model for five kinds of brain recording",
+            "zh": "Meta FAIR 发布 Universal Brain Model：一个基础模型统一五种脑信号记录"
+          },
+          "line": {
+            "en": "On 9 December 2026 at 11:10 UTC (19:10 UTC+8), Jean-Rémi King of Meta FAIR’s Brain & AI team announced Universal Brain Model on X: “A single foundation model to scale with human brain activity: trained on >100k hours of EEG, MEG, intracranial, fMRI & fNIRS recordings, it ranks first on every device of NeuralBench.” The paper, “Universal Brain Model: a unified architecture to scale with human brain activity,” calls it the first foundation model to unify five major modalities of human brain recording: electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI) and functional near-infrared spectroscopy (fNIRS). The authors trained one architecture on more than 100,000 hours of recordings from over 35,000 individuals (the GitHub page says 113k hours), by reconstructing masked brain signals and predicting the stimuli (text, speech, images, video), and compare it with 60 foundation and task-specific models on NeuralBench, a benchmark extended to all five devices with 74 cognitive, physiological and clinical tasks. The model gets the highest overall score on every device, is in the top-3 on 73% of task-device pairs, and beats specialized architectures on competitive tasks such as epileptic seizure detection and image and text decoding. Performance improves regularly with model size and pretraining compute on all five devices. The released checkpoints (v0.1) are xtiny (1.6M parameters), tiny (5.3M), small (21M) and base (85M); a 308M-parameter large model is listed as coming soon, and the released checkpoints were trained on a subset of the pretraining studies. The next day the same team released Brain Perception Decoder, which builds on this model (see the entry for 10 December).",
+            "zh": "世界时 2026 年 12 月 9 日 11:10（北京时间 19:10），Meta FAIR Brain & AI 团队的 Jean-Rémi King 在 X 上宣布 Universal Brain Model：「一个能随人类脑活动规模扩展的单一基础模型：在超过 10 万小时的脑电（EEG）、脑磁（MEG）、颅内、fMRI 与 fNIRS 记录上训练，在 NeuralBench 的每一种设备上都排名第一。」论文《Universal Brain Model: a unified architecture to scale with human brain activity》称，这是第一个统一五种主要人类脑记录方式的基础模型：脑电图（EEG）、脑磁图（MEG）、颅内脑电（iEEG）、功能性磁共振成像（fMRI）和功能性近红外光谱（fNIRS）。作者用同一架构在来自 3.5 万多人的超过 10 万小时记录上训练（GitHub 页面写的是 11.3 万小时），训练方式是重建被遮蔽的脑信号，并预测当时的刺激（文本、语音、图像、视频）；再与 60 个基础模型和任务专用模型在 NeuralBench 上比较。这个基准被扩展到全部五种设备，共 74 项认知、生理和临床任务。该模型在每种设备上都取得最高总分，在 73% 的「任务-设备」组合中进入前三，并在癫痫发作检测、图像与文本解码等竞争激烈的任务上超过专门设计的架构。在五种设备上，性能都随模型规模和预训练算力稳定提升。已发布的检查点（v0.1）有 xtiny（160 万参数）、tiny（530 万）、small（2100 万）和 base（8500 万）；3.08 亿参数的 large 版标注为即将推出；已发布的检查点只用部分预训练研究训练。第二天，同一团队发布了建立在这个模型之上的 Brain Perception Decoder（见 12 月 10 日条目）。"
+          },
+          "key_points": [
+            {
+              "en": "Meta FAIR released Universal Brain Model on 9 Dec 2026, one model for five brain-recording types.",
+              "zh": "12月9日Meta FAIR发布Universal Brain Model。"
+            },
+            {
+              "en": "Trained on more than 100,000 hours from over 35,000 people across EEG, MEG, iEEG, fMRI and fNIRS.",
+              "zh": "用3.5万多人的逾10万小时记录训练，涵盖五种记录方式。"
+            },
+            {
+              "en": "It ranks first on every device of NeuralBench (74 tasks, 60 comparison models).",
+              "zh": "在NeuralBench每种设备上都排名第一。"
+            }
+          ],
+          "url": "https://x.com/JeanRemiKing/status/2130621090518974743",
+          "links": [
+            {
+              "url": "https://github.com/facebookresearch/universal-brain",
+              "label": {
+                "en": "GitHub: Universal Brain Model (paper, code, weights)",
+                "zh": "GitHub：Universal Brain Model（论文、代码、权重）"
+              }
+            },
+            {
+              "url": "https://aidemos.atmeta.com/universal-brain/",
+              "label": {
+                "en": "Interactive demo",
+                "zh": "交互演示"
+              }
+            }
+          ]
+        },
         {
           "date": "2026-12-05",
           "date_display": {

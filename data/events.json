@@ -7,7 +7,7 @@
     "en": "Calendar",
     "zh": "日程"
   },
-  "checked": "2026-11-30",
+  "checked": "2026-12-10",
   "lead": {
     "en": "Festivals, open calls, markets and talks around XR, immersive documentary, volumetric media, WebXR and world models. Dates, places, fees and formats come from official pages. Where a fee, a venue or a clock time was not published, the card says not listed.",
     "zh": "与 XR、沉浸纪录片、体积影像、WebXR 和世界模型相关的影展、公开征集、市场与分享。日期、地点、费用和参与方式来自官方页面。费用、场地或钟点若未公布，卡片会写明未公布。"
@@ -410,352 +410,123 @@
       }
     },
     {
-      "id": "msf-volumetric-media-town-hall-2026-11-24",
-      "start": "2026-11-24",
-      "end": "2026-11-24",
-      "status": "upcoming",
-      "format": "online",
-      "format_en": "online",
-      "format_zh": "线上",
-      "format_notes": {
-        "en": "Described as an on-line town hall / webinar. Register link is Zoom. Schema.org incorrectly flags OfflineEventAttendanceMode; the visible page says Virtual / Online.",
-        "zh": "页面写明是线上市政厅 / webinar，报名链接为 Zoom。网页结构化数据误标为线下出席，以页面正文的 Virtual / Online 为准。"
-      },
-      "title": {
-        "en": "Metaverse Standards Forum Volumetric Media Town Hall (includes Gracia AI on 4DGS + WebXR)",
-        "zh": "Metaverse Standards Forum 体积影像市政厅（含 Gracia AI：4DGS 与 WebXR）"
-      },
-      "summary": {
-        "en": "The Metaverse Standards Forum 3D Asset Working Group's third annual online town hall on the volumetric media industry, with a focus on dynamic 3D Gaussian splatting / 4DGS. Published talks include real-world 4DGS applications (Dymensium), packed Gaussian UV maps for 4D volumetric video (Chronospace), 4DGS streaming and WebXR rendering (Georgii Vysotskii, Gracia AI), open-source 4DGS capture (PlayCanvas / Snap), and a state-of-industry survey (MSF). This is the official 24 November 2026 Gracia AI WebXR talk; it is a session inside this town hall, not a separate Gracia-hosted event.",
-        "zh": "Metaverse Standards Forum 三维资产工作组的第三届年度线上市政厅，讨论体积影像行业现状，重点是动态 3D 高斯溅射 / 4DGS。已公布的分享包括 Dymensium 的 4DGS 应用、Chronospace 的 4D 体积视频压缩、Gracia AI 的 Georgii Vysotskii 谈 4DGS 流媒体与 WebXR 渲染、PlayCanvas / Snap 的开源 4DGS 采集，以及论坛的行业调查。这就是 2026 年 11 月 24 日 Gracia AI 关于浏览器 XR 的那场分享：它是本场市政厅中的一个环节，并非 Gracia 单独主办的活动。"
-      },
-      "key_points": [
-        {
-          "en": "Online, 24 November 2026, 07:00-09:00 Pacific Time; register on Zoom from the official page.",
-          "zh": "线上，2026 年 11 月 24 日太平洋时间 07:00-09:00；在官方页进入 Zoom 报名。"
-        },
-        {
-          "en": "Gracia AI session title as published: 4DGS streaming and WebXR rendering.",
-          "zh": "Gracia AI 环节的公布标题是「4DGS streaming and WebXR rendering」。"
-        },
-        {
-          "en": "The published agenda clock times are internally inconsistent (a 07:20 item appears after 07:55; Adjourned is listed at 08:00 while a survey is listed at 08:45, against a 7:00-9:00 window). Report the window as 7:00-9:00 PST and treat item times as printed, not corrected.",
-          "zh": "公布的议程钟点内部不一致（07:20 的条目排在 07:55 之后；结束写在 08:00，调查却写在 08:45，又与 7:00-9:00 的时段并列）。对外请以太平洋时间 7:00-9:00 为准，条目时间按原文记录，不要自行改时间。"
-        }
-      ],
-      "location": {
-        "en": "Online (Zoom). Event category: Virtual. The Beaverton, Oregon postal address on the page is the Forum's mailing address, not a physical venue for this webinar.",
-        "zh": "线上（Zoom）。页面分类为 Virtual。页脚的俄勒冈州 Beaverton 地址是论坛通讯地址，不是这场网络研讨会的现场会场。"
-      },
-      "fee": {
-        "en": "Not listed. Registration is via a Zoom meeting-registration link published on the official event page. No ticket price is shown on the event page or on the Zoom registration page.",
-        "zh": "未公布。需通过官方活动页上的 Zoom 报名链接登记。活动页与 Zoom 报名页均未显示票价。"
-      },
-      "official_url": "https://metaverse-standards.org/event/volumetric-media-town-hall-2/",
-      "links": [
-        {
-          "url": "https://metaverse-standards.org/event/volumetric-media-town-hall-2/",
-          "label": {
-            "en": "Official event",
-            "zh": "官方活动页"
-          },
-          "role": "official"
-        },
-        {
-          "url": "https://metaverse-standards-org.zoom.us/meeting/register/lRZIreJvSO6RvUEn6XK6oA",
-          "label": {
-            "en": "Register (Zoom)",
-            "zh": "报名（Zoom）"
-          },
-          "role": "register"
-        }
-      ],
-      "times_published": {
-        "en": "7:00-9:00 PST (schema.org startDate 2026-11-24T07:00:00-08:00, endDate 2026-11-24T09:00:00-08:00). Zoom invitation: Nov 24, 2026 07:00 AM Pacific Time (US and Canada).",
-        "zh": "太平洋时间 7:00–9:00（schema.org 开始 2026-11-24T07:00:00−08:00，结束 2026-11-24T09:00:00−08:00）。Zoom 邀请：2026 年 11 月 24 日上午 07:00 美国和加拿大太平洋时间。"
-      },
-      "display_times": {
-        "en": "23:00 on 24 Nov 2026 to 01:00 on 25 Nov 2026 (UTC+8 / Asia/Shanghai). This follows the published 7:00–9:00 PST window. Agenda item clocks on the page are inconsistent and are not corrected here.",
-        "zh": "2026年11月24日 23:00 至 11月25日 01:00（UTC+8 / 亚洲/上海）"
-      },
-      "source_timezone": {
-        "en": "America/Los_Angeles (PST, UTC-8 on 24 Nov 2026)",
-        "zh": "America/Los_Angeles（2026 年 11 月 24 日为 PST，UTC−8）"
-      },
-      "tags": [
-        "xr",
-        "volumetric",
-        "webxr",
-        "talk"
-      ],
-      "curator_notes": {
-        "en": "User note for Junie's interactive-film prototype: the most useful question to take to the Gracia AI / WebXR talk is whether the audience can change viewing angle on the same performance, rather than only watching a fixed camera.",
-        "zh": "策展附注（用户说明）：对互动电影原型而言，这场 Gracia AI / WebXR 分享最值得关注的问题是——观众能不能换角度看同一段表演，而不是只能看固定镜头。"
-      },
-      "image": {
-        "file": "assets/events/msf-volumetric-media-town-hall.webp",
-        "kind": "banner",
-        "alt": {
-          "en": "Official banner for the Metaverse Standards Forum Volumetric Media Town Hall.",
-          "zh": "Metaverse Standards Forum 体积影像市政厅的官方横幅。"
-        },
-        "credit": {
-          "en": "Metaverse Standards Forum (official event banner).",
-          "zh": "Metaverse Standards Forum（官方活动横幅）。"
-        },
-        "source_url": "https://metaverse-standards.org/wp-content/uploads/Volumetric-Media-Town-Hall-26-Banner.webp"
-      },
-      "face_when": {
-        "en": "24 Nov 2026, 07:00–09:00 PST · 24日 23:00–25日 01:00 上海",
-        "zh": "11月24日 07:00–09:00 PST · 24日 23:00–25日 01:00 上海"
-      },
-      "face_place": {
-        "en": "Online",
-        "zh": "线上"
-      },
-      "face_fee": {
-        "en": "Not listed",
-        "zh": "未公布"
-      },
-      "blurb": {
-        "en": "The official page now marks this event as passed. An online town hall on volumetric media and 4DGS. Gracia AI’s Georgii Vysotskii talks about 4DGS streaming and WebXR rendering; it is a session here, not a separate Gracia event.",
-        "zh": "官方页面现已标明本场活动已经结束。关于体积影像与 4DGS 的线上市政厅。Gracia AI 的 Georgii Vysotskii 谈 4DGS 流媒体与 WebXR 渲染；这是其中一场，不是 Gracia 的单独活动。"
-      },
-      "dates_note": {
-        "en": "The official Metaverse Standards Forum page now states: This event has passed. (checked 30 Nov 2026, UTC+8).",
-        "zh": "Metaverse Standards Forum 官方页面现写明 This event has passed。（核对于 2026 年 11 月 30 日，UTC+8）。"
-      }
-    },
-    {
-      "id": "siggraph-asia-2026",
-      "start": "2026-12-01",
-      "end": "2026-12-04",
-      "status": "upcoming",
-      "format": "in-person",
-      "format_en": "in-person",
-      "format_zh": "线下",
-      "format_notes": {
-        "en": "Attendee FAQ Q3: this year's event will be held entirely in person, and we will not be having any virtual access/recordings.",
-        "zh": "观众 FAQ 明确：本届完全线下，没有线上通道或录像。"
-      },
-      "title": {
-        "en": "SIGGRAPH Asia 2026",
-        "zh": "SIGGRAPH Asia 2026（吉隆坡）"
-      },
-      "summary": {
-        "en": "The 19th ACM SIGGRAPH Conference and Exhibition on Computer Graphics and Interactive Techniques in Asia, and the first SIGGRAPH Asia in Malaysia. The programme includes technical papers, Emerging Technologies, an XR demo/talks track, Real-Time Live!, and other standard SIGGRAPH Asia programmes. A Volumetric Video Challenge (VVC) Workshop was listed among calls (submission already closed). Official FAQ: the 2026 event is entirely in person, with no virtual access or recordings.",
-        "zh": "第 19 届 ACM SIGGRAPH 亚洲计算机图形与交互技术大会暨展览，也是首次在马来西亚举办。节目包括技术论文、Emerging Technologies、XR 演示与讲座、Real-Time Live! 等。征集名单中曾列出 Volumetric Video Challenge（VVC）工作坊（提交已截止）。官方 FAQ 写明：2026 年完全线下举行，不提供线上参会或录像。"
-      },
-      "key_points": [
-        {
-          "en": "In person only in Kuala Lumpur, 1-4 December 2026 (exhibition 2-4 December).",
-          "zh": "仅限吉隆坡现场，2026 年 12 月 1-4 日（展览 2-4 日）。"
-        },
-        {
-          "en": "Includes an XR programme track; a volumetric-video workshop was among the (now closed) calls.",
-          "zh": "含 XR 单元；征集中曾有体积视频工作坊（现已截止投稿）。"
-        },
-        {
-          "en": "Regular-rate Exhibit and Experience Access is USD 25; full conference access is much higher.",
-          "zh": "Regular 档的展览体验票为 25 美元；完整会议票价高得多。"
-        }
-      ],
-      "location": {
-        "en": "Kuala Lumpur Convention Centre (KLCC), Kuala Lumpur City Centre, 50088 Kuala Lumpur, Malaysia.",
-        "zh": "马来西亚吉隆坡会议中心（KLCC），Kuala Lumpur City Centre。"
-      },
-      "fee": {
-        "en": "Prices in USD, expire 23:59 GMT+8 on the stated dates. Regular rate (29 Sep-30 Nov 2026), current window as of 19 Nov 2026: Full Access Supporter ACM member $1,125 / non-member $1,275; Full Access ACM member $1,075 / non-member $1,175 / ACM student member $575; Enhanced Access $650; Exhibit and Experience Access $25. Onsite (1-4 Dec): $1,325 / $1,475; $1,225 / $1,325 / $675; $700; $30 respectively. Early-bird rates ended 28 Sep 2026. Registrations are non-transferable and non-refundable. Group discounts 10-20% on Full/Enhanced Access (not student).",
-        "zh": "票价以美元计，在标明日期当天 23:59（GMT+8）截止对应档期。截至 2026 年 11 月 19 日适用 Regular：Full Access Supporter 会员 1,125 美元 / 非会员 1,275 美元；Full Access 会员 1,075 / 非会员 1,175 / 学生会员 575；Enhanced Access 650 美元；Exhibit & Experience 25 美元。现场票（12 月 1-4 日）分别为 1,325 / 1,475；1,225 / 1,325 / 675；700；30 美元。早鸟已于 9 月 28 日结束。报名不可转让、不可退款。"
-      },
-      "official_url": "https://asia.siggraph.org/2026/",
-      "links": [
-        {
-          "url": "https://asia.siggraph.org/2026/",
-          "label": {
-            "en": "Official site",
-            "zh": "官网"
-          },
-          "role": "official"
-        },
-        {
-          "url": "https://asia.siggraph.org/2026/plan-to-attend/registration-categories-fees/",
-          "label": {
-            "en": "Registration fees",
-            "zh": "注册费用"
-          },
-          "role": "info"
-        },
-        {
-          "url": "https://asia.siggraph.org/2026/plan-to-attend/attendee-faqs/",
-          "label": {
-            "en": "Attendee FAQ",
-            "zh": "观众常见问题"
-          },
-          "role": "info"
-        }
-      ],
-      "times_published": {
-        "en": "Conference 1-4 December 2026; Exhibition 2-4 December 2026. Daily opening-hour clock times are not listed on the home or FAQ pages beyond those date ranges. Registration desk closes Friday 4 December 2026, 16:00 (GMT+8).",
-        "zh": "会议 2026 年 12 月 1–4 日；展览 12 月 2–4 日。除注册台于 12 月 4 日（周五）16:00（GMT+8）关闭外，首页与 FAQ 没有列出每日开闭馆钟点。"
-      },
-      "display_times": {
-        "en": "Conference 1–4 Dec 2026 and exhibition 2–4 Dec 2026 (Kuala Lumpur time is UTC+8, the same as Beijing). Daily hall hours are not listed on the home or FAQ pages, apart from registration closing at 16:00 on Friday 4 Dec (UTC+8).",
-        "zh": "2026年12月1-4日会议、12月2-4日展览（吉隆坡时间即 UTC+8，与北京时间相同）。具体每日开闭馆钟点除 4 日 16:00 截止注册外，首页与 FAQ 未再公布。"
-      },
-      "source_timezone": {
-        "en": "Asia/Kuala_Lumpur (UTC+8), same as Asia/Shanghai",
-        "zh": "Asia/Kuala_Lumpur（UTC+8），与北京时间相同"
-      },
-      "tags": [
-        "xr",
-        "volumetric",
-        "festival"
-      ],
-      "image": {
-        "file": "assets/events/siggraph-asia-2026-klcc.jpg",
-        "kind": "photo",
-        "alt": {
-          "en": "Kuala Lumpur Convention Centre, the SIGGRAPH Asia 2026 venue.",
-          "zh": "SIGGRAPH Asia 2026 会场吉隆坡会议中心。"
-        },
-        "credit": {
-          "en": "Kuala Lumpur Convention Centre, as used on the official SIGGRAPH Asia 2026 attendee FAQ (photo credit on that page: Kuala Lumpur Convention Centre).",
-          "zh": "吉隆坡会议中心，用于 SIGGRAPH Asia 2026 官方观众 FAQ（该页图片署名：Kuala Lumpur Convention Centre）。"
-        },
-        "source_url": "https://asia.siggraph.org/2026/wp-content/uploads/2026/06/Kuala-Lumpur-Convention-Centre.jpg"
-      },
-      "face_when": {
-        "en": "1–4 Dec 2026 · Shanghai same dates",
-        "zh": "12月1–4日 · 上海同日"
-      },
-      "face_place": {
-        "en": "Kuala Lumpur",
-        "zh": "吉隆坡"
-      },
-      "face_fee": {
-        "en": "from $25",
-        "zh": "25 美元起"
-      },
-      "blurb": {
-        "en": "The 19th SIGGRAPH Asia, the first in Malaysia, with papers, Emerging Technologies, an XR track and Real-Time Live!. The 2026 edition is in person only.",
-        "zh": "第 19 届 SIGGRAPH Asia，首次在马来西亚举办，含论文、Emerging Technologies、XR 单元与 Real-Time Live!。2026 年只办现场。"
-      }
-    },
-    {
-      "id": "unitedxr-europe-2026",
+      "id": "icwm-2027-call-for-papers",
       "start": "2026-12-07",
-      "end": "2026-12-09",
-      "status": "upcoming",
+      "end": "2027-01-08",
+      "status": "open-call",
       "format": "in-person",
       "format_en": "in-person",
       "format_zh": "线下",
       "format_notes": {
-        "en": "The event is organised as an in-person conference and expo in Brussels. Paid passes include free year-round access to all UnitedXR sessions recordings after the fact. No live virtual pass is listed.",
-        "zh": "按布鲁塞尔现场会议与展览来办。付费通行证含会后全年录像，官方未列出可实时线上参加的票种。"
+        "en": "Papers are submitted online through OpenReview. The conference itself is listed at the New York Marriott Marquis; the site does not mention an online attendance option.",
+        "zh": "论文通过 OpenReview 在线提交。会议本身列在纽约 Marriott Marquis 酒店；网站没有提到线上参会方式。"
       },
       "title": {
-        "en": "UnitedXR Europe 2026",
-        "zh": "UnitedXR Europe 2026（布鲁塞尔）"
+        "en": "ICWM 2027 — International Conference on World Models: call for papers",
+        "zh": "ICWM 2027 世界模型国际会议：论文征集"
       },
       "summary": {
-        "en": "UnitedXR Europe is described as Europe's leading XR event, co-produced by AWE and Stereopsia. The 2026 edition is 7-9 December in Brussels, with a conference, expo, XR Showcase and Playground, startup competition, scientific conference, and European XR Awards. It is a professional in-person gathering; paid passes also include year-round access to session recordings (not listed as a live online ticket).",
-        "zh": "UnitedXR Europe 自称欧洲首要 XR 活动，由 AWE 与 Stereopsia 联合举办。2026 年 12 月 7-9 日在布鲁塞尔举行，包含会议、展览、XR Showcase 与 Playground、创业比赛、科学会议及欧洲 XR 大奖。这是专业人士的线下聚会；付费通行证另含全年场次录像，但并未写成可直播在线参会的票种。"
+        "en": "ICWM 2027, the first International Conference on World Models, will be held 24–26 May 2027 at the New York Marriott Marquis in Manhattan. Its call for papers sets the submission deadline at 8 January 2027 (AoE, Anywhere on Earth, i.e. 12:00 on 9 January 2027 UTC). The About page names the founders: Randall Balestriero (Brown / AMI), Amir Zadeh (Lambda) and Yann LeCun (NYU / AMI). It describes world models as “a foundational paradigm across generative video, model-based reinforcement learning, robotics, embodied AI, spatial intelligence, autonomous agents, causal reasoning, and scientific simulation,” and says the research community is fragmented across conferences and workshops. The call defines a world model as a computational model of an environment that represents its state, structure or dynamics and supports predicting, simulating or reasoning about how it evolves or responds to actions; world modeling must be the paper’s central contribution. In scope: latent dynamics and predictive architectures, model-based RL, learned simulators, evaluation and theory; contribution-dependent: video generation that models dynamics rather than visual quality alone, 3D reconstruction for reasoning about an evolving world, and vision-language-action models where world modeling is central. Out of scope: generic LLM reasoning, standard classification, model-free RL, generation focused only on visual quality. Review is single-blind and open on OpenReview, with AI-assisted Phase 1 screening followed by full human review. Other dates: early rejection notifications 20 January, reviews released 9 February, rebuttal 9–16 February, final decisions 2 March, camera-ready 23 March 2027. The submission button on the call page still reads “Coming soon” as of 10 December 2026. Registration fees are not listed.",
+        "zh": "ICWM 2027 是首届世界模型国际会议（International Conference on World Models），将于 2027 年 5 月 24–26 日在曼哈顿的纽约 Marriott Marquis 酒店举行。论文征集写明投稿截止为 2027 年 1 月 8 日（AoE，即「地球上任何地方」，相当于世界时 1 月 9 日 12:00）。「关于」页面列出三位创始人：Randall Balestriero（Brown / AMI）、Amir Zadeh（Lambda）和 Yann LeCun（NYU / AMI）。该页把世界模型描述为「横跨生成式视频、基于模型的强化学习、机器人、具身智能、空间智能、自主智能体、因果推理和科学模拟的基础范式」，并指出研究社群分散在各大会议和工作坊之间。征集对世界模型的定义是：对环境的计算模型，表征其状态、结构或动态，并支持预测、模拟或推理环境如何演变、如何响应行动；世界建模必须是论文的核心贡献。范围内：潜在动态与预测式架构、基于模型的强化学习、学习得到的模拟器、评估与理论；视贡献而定：模拟动态而非只追求画质的视频生成、支持对演化世界进行推理的三维重建，以及以世界建模为核心的视觉-语言-行动模型。范围外：泛泛的大语言模型推理、标准分类、无模型强化学习、只关注画质的生成工作。评审在 OpenReview 上进行，为单盲、公开评审：先由 AI 辅助做第一阶段筛选，再进入完整的人工评审。其他日期：提前拒稿通知 1 月 20 日，评审意见发布 2 月 9 日，作者回复 2 月 9–16 日，最终决定 3 月 2 日，定稿截止 3 月 23 日（均为 2027 年）。截至 2026 年 12 月 10 日，征集页上的投稿按钮仍显示「Coming soon」。注册费用未公布。"
       },
       "key_points": [
         {
-          "en": "7-9 December 2026, Tour and Taxis / Maison de la Poste, Brussels.",
-          "zh": "2026 年 12 月 7-9 日，布鲁塞尔 Tour & Taxis / Maison de la Poste。"
+          "en": "Paper submission deadline: 8 January 2027 (AoE); conference 24–26 May 2027 in New York.",
+          "zh": "投稿截止2027年1月8日（AoE）；会议5月在纽约。"
         },
         {
-          "en": "AWE and Stereopsia jointly producing the event.",
-          "zh": "由 AWE 与 Stereopsia 联合主办。"
+          "en": "Founded by Randall Balestriero, Amir Zadeh and Yann LeCun as a recurring forum for world models.",
+          "zh": "由Balestriero、Zadeh、LeCun发起的世界模型论坛。"
         },
         {
-          "en": "Check the ticket shop before purchase: a price increase was scheduled around 19-20 November 2026.",
-          "zh": "购票前请再看售票页：票价原定在 2026 年 11 月 19-20 日前后上调。"
+          "en": "World modeling must be the paper’s central contribution; single-blind open review on OpenReview.",
+          "zh": "世界建模须为论文核心贡献；OpenReview上单盲公开评审。"
         }
       ],
       "location": {
-        "en": "Maison de la Poste and Shed 1 (Tour and Taxis), Brussels, Belgium. Know-before-you-go: registration and Expo Hall access at Rue Picard 3; Main Stage and track rooms at Rue Picard 7, 1000 Brussels.",
-        "zh": "比利时布鲁塞尔 Maison de la Poste 与 Shed 1（Tour & Taxis）。官方出行须知：报名与展览入口在 Rue Picard 3；主舞台与分会场在 Rue Picard 7，1000 Brussels。"
+        "en": "Submission is online (OpenReview; the submission link is marked “Coming soon”). The conference takes place at the New York Marriott Marquis, Manhattan, New York, USA.",
+        "zh": "投稿在线上进行（OpenReview；投稿链接标注「Coming soon」）。会议在美国纽约曼哈顿的 New York Marriott Marquis 举行。"
       },
       "fee": {
-        "en": "Not listed. Rechecked on 19 November 2026: the ticket shop still advertised a sale it said would end at midnight CET that night, with prices rising on 20 November. The price after that change was not confirmed, so no figure is quoted.",
-        "zh": "未公布。2026 年 11 月 19 日复核时，售票页仍在宣传一场据其说明将于当晚 CET 午夜结束的促销，并写明票价于 11 月 20 日上调。上调后的价格未能确认，故不引用数字。"
+        "en": "Registration fee not listed on the ICWM site. No submission fee is mentioned on the call-for-papers page.",
+        "zh": "ICWM 网站未公布注册费。论文征集页未提及投稿费。"
       },
-      "official_url": "https://unitedxr.eu/",
+      "official_url": "https://icwm.cc/",
       "links": [
         {
-          "url": "https://unitedxr.eu/",
+          "url": "https://icwm.cc/",
           "label": {
-            "en": "Official site",
-            "zh": "官网"
+            "en": "ICWM 2027 site",
+            "zh": "ICWM 2027 官网"
           },
           "role": "official"
         },
         {
-          "url": "https://events.unitedxr.eu/2026/",
+          "url": "https://icwm.cc/call-for-papers/",
           "label": {
-            "en": "Ticket shop",
-            "zh": "售票页"
+            "en": "Call for papers",
+            "zh": "论文征集"
           },
-          "role": "register"
+          "role": "apply"
         },
         {
-          "url": "https://unitedxr.eu/know-before-you-go",
+          "url": "https://icwm.cc/about/",
           "label": {
-            "en": "Know before you go",
-            "zh": "出行须知"
+            "en": "About and founders",
+            "zh": "关于与创始人"
           },
           "role": "info"
         }
       ],
       "times_published": {
-        "en": "Sessions: starts at 09:00 Monday 7 December through Wednesday 9 December (session end time not fully specified). Expo Hall: Mon 7 Dec 12:00-17:00; Tue 8 Dec 11:00-17:00; Wed 9 Dec 10:00-15:00. Early badge pick-up Sun 6 Dec 16:00-18:00, Shed 1. Times are local Brussels.",
-        "zh": "会议：12 月 7 日（周一）当地 09:00 起，至 12 月 9 日（周三）；散场钟点未完全写明。展览：12 月 7 日 12:00–17:00；12 月 8 日 11:00–17:00；12 月 9 日 10:00–15:00。提前取证：12 月 6 日（周日）16:00–18:00，Shed 1。以上为布鲁塞尔当地时间。"
+        "en": "Paper submission deadline: 8 January 2027 (AoE). Conference: 24–26 May 2027. Daily session times are not listed.",
+        "zh": "投稿截止：2027 年 1 月 8 日（AoE）。会议：2027 年 5 月 24–26 日。每日议程时间未公布。"
       },
       "display_times": {
-        "en": "Sessions start at 16:00 on 7 Dec (UTC+8), which is 09:00 locally. Expo: 7 Dec 19:00–00:00 the next day; 8 Dec 18:00–00:00 the next day; 9 Dec 17:00–22:00 (all UTC+8). Early badge pick-up 6 Dec 23:00–01:00 the next day (UTC+8).",
-        "zh": "会议从 12 月 7 日 16:00（UTC+8）起（当地 09:00）。展览：7 日 19:00-次日 00:00；8 日 18:00-次日 00:00；9 日 17:00-22:00（均为 UTC+8）。6 日提前取证 23:00-次日 01:00（UTC+8）。"
+        "en": "Deadline 8 Jan 2027 AoE = 12:00 on 9 Jan 2027 UTC = 20:00 on 9 Jan 2027 (UTC+8 / Asia/Shanghai). Conference 24–26 May 2027, New York.",
+        "zh": "截止 2027 年 1 月 8 日 AoE = 世界时 1 月 9 日 12:00 = 北京时间 1 月 9 日 20:00（UTC+8）。会议 2027 年 5 月 24–26 日，纽约。"
       },
       "source_timezone": {
-        "en": "Europe/Brussels (CET, UTC+1 in December)",
-        "zh": "Europe/Brussels（12 月为 CET，UTC+1）"
+        "en": "AoE (Anywhere on Earth, UTC−12), as stated on the call-for-papers page.",
+        "zh": "AoE（Anywhere on Earth，UTC−12），见论文征集页。"
       },
       "tags": [
-        "xr",
-        "festival",
-        "talk"
+        "world-models",
+        "conference",
+        "call-for-papers"
       ],
+      "dates_note": {
+        "en": "The start date 7 Dec 2026 is the ICWM site’s last-modified date (world time 07 Dec 2026 06:37); the site does not say when the call opened. Use the 8 Jan 2027 (AoE) deadline as the key date.",
+        "zh": "开始日期 2026 年 12 月 7 日取自 ICWM 网站的最后修改时间（世界时 2026 年 12 月 7 日 06:37）；网站没有说明征集何时开始。关键日期请以 2027 年 1 月 8 日（AoE）的截止为准。"
+      },
       "image": {
-        "file": "assets/events/unitedxr-europe-2026.png",
+        "file": "assets/events/icwm-2027-logo.jpg",
         "kind": "logo",
         "alt": {
-          "en": "UnitedXR Europe logo from the official ticket page, not a photograph of the 2026 venue.",
-          "zh": "UnitedXR Europe 官方售票页上的标志，不是 2026 年会场的照片。"
+          "en": "ICWM logo reading “International Conference on World Modeling, NYC | May 2027”, with a Manhattan skyline inside the letters.",
+          "zh": "ICWM 标志，写有「International Conference on World Modeling, NYC | May 2027」，字母内嵌曼哈顿天际线。"
         },
         "credit": {
-          "en": "UnitedXR Europe official ticket page (event graphic / logo, not a photograph of the venue).",
-          "zh": "UnitedXR Europe 官方售票页（活动图形 / 标志，不是会场照片）。"
+          "en": "Image: ICWM 2027 official website (logo).",
+          "zh": "图片：ICWM 2027 官网（标志）。"
         },
-        "source_url": "https://assets.swoogo.com/uploads/medium/4837389-6798a2d180233.png"
+        "source_url": "https://icwm.cc/assets/icwm-logo.jpg"
       },
       "face_when": {
-        "en": "7–9 Dec, sessions from 09:00 CET · from 16:00 上海",
-        "zh": "12月7–9日 会议 09:00 起 CET · 16:00 起 上海"
+        "en": "Deadline 8 Jan 2027 (AoE) · conference 24–26 May 2027",
+        "zh": "截止2027年1月8日（AoE）· 会议2027年5月24–26日"
       },
       "face_place": {
-        "en": "Brussels",
-        "zh": "布鲁塞尔"
+        "en": "New York",
+        "zh": "纽约"
       },
       "face_fee": {
         "en": "Not listed",
         "zh": "未公布"
       },
       "blurb": {
-        "en": "AWE and Stereopsia’s XR conference and expo in Brussels, with a showcase, a startup competition and the European XR Awards.",
-        "zh": "AWE 与 Stereopsia 在布鲁塞尔合办的 XR 会议和展览，含展示、创业比赛和欧洲 XR 大奖。"
+        "en": "The first International Conference on World Models, founded by Balestriero, Zadeh and LeCun, takes papers until 8 January 2027 (AoE) for its 24–26 May 2027 meeting in New York.",
+        "zh": "由 Balestriero、Zadeh 和 LeCun 发起的首届世界模型国际会议，论文征集至 2027 年 1 月 8 日（AoE），会议于 2027 年 5 月 24–26 日在纽约举行。"
       }
     },
     {

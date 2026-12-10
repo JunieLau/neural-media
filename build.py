@@ -486,7 +486,9 @@ def validate_events(E):
         if prev and order_key < prev:
             errs.append(f"events {w}: entries must be ongoing, then open-call, then upcoming by start date")
         prev = order_key
-    for required in ("newimages-2027-open-calls-xr-development-market", "msf-volumetric-media-town-hall-2026-11-24"):
+    # 10 Dec 2026: the MSF volumetric media town hall (24 Nov 2026) has ended and was removed from
+    # data/events.json; its card checks below still run only if the entry is ever put back.
+    for required in ("newimages-2027-open-calls-xr-development-market",):
         hit = next((e for e in E.get("entries") or [] if e.get("id") == required), None)
         if not hit or not (hit.get("curator_notes") or {}).get("en"):
             errs.append(f"events {required}: curator_notes must be shown on this card")

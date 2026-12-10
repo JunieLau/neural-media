@@ -263,6 +263,185 @@
   "featured": "meta-vr-glasses",
   "entries": [
     {
+      "id": "google-intelligent-eyewear-on-sale",
+      "date": "2026-12-10",
+      "date_display": {
+        "en": "10 Dec 2026 (14:00 UTC = 22:00 UTC+8)",
+        "zh": "2026 年 12 月 10 日（世界时 14:00，北京时间 22:00）"
+      },
+      "title": {
+        "en": "Google’s intelligent eyewear with Gentle Monster and Warby Parker goes on sale",
+        "zh": "Google 与 Gentle Monster、Warby Parker 合作的智能眼镜正式开售"
+      },
+      "summary": {
+        "en": "On 10 December 2026 Google’s blog post “Intelligent eyewear is here: 10 ways to get the most out of your frames,” by Juston Payne (Senior Director of Product Management, XR), says that starting that day the new intelligent eyewear from Gentle Monster and Warby Parker, built with Samsung, can be bought online and in their retail stores. The post lists ten things to try: hands-free help from Gemini, started with “Hey, Gemini…” and able to use the camera to see what you are looking at; live translation of more than 70 languages into your ear through Google Translate, matching the speaker’s tone, plus asking Gemini to translate printed text such as menus and signs; open-ear speakers for music and podcasts; Personal Intelligence answers that draw on Google apps you choose, like Gmail; a 12-megapixel camera with 3K or 2K HDR video; Google Maps turn-by-turn directions in your ear (NAVER Maps and TMap in South Korea); reminders and grocery lists; calls with noise-filtering mics; spoken notifications (beta); and partner apps such as Audible, Uber and Calm. The glasses can be controlled with touch gestures, voice, or a paired Wear OS watch. A footnote says Gemini setup needs a compatible 18+ account and is available in the US and Korea. The post does not list prices and does not describe an in-lens display. The earlier entries on this page cover the 12 November pre-order announcements for the same frames; this entry is the on-sale milestone. Tagged camera AI glasses and platform: answers are heard, not drawn as graphics registered in the room.",
+        "zh": "2026 年 12 月 10 日，Google 博客发布《Intelligent eyewear is here: 10 ways to get the most out of your frames》，作者是 XR 产品管理高级总监 Juston Payne。文中说，从当天起，Gentle Monster 和 Warby Parker 与三星合作的新款智能眼镜可以在线上和两家品牌的门店购买。文章列出十件可以尝试的事：用「Hey, Gemini…」唤醒 Gemini 获得免手持帮助，还能用摄像头让它看到你正看着的东西；由 Google Translate 支持，把 70 多种语言实时翻译到耳朵里，并模仿说话人的语气，也可以请 Gemini 翻译菜单、路牌等印刷文字；用开放式扬声器听音乐、听播客；Personal Intelligence 结合你选择的 Google 应用（如 Gmail）给出个性化回答；1200 万像素摄像头，可录 3K 或 2K HDR 视频；Google Maps 逐步导航直接在耳边播报（韩国还支持 NAVER Maps 和 TMap）；设提醒、记购物清单；带降噪麦克风的通话；语音通知（测试版）；以及 Audible、Uber、Calm 等合作应用。可以用触控手势、语音或配对的 Wear OS 手表控制眼镜。脚注写明 Gemini 设置需要符合条件的 18 岁以上账号，且仅在美国和韩国可用。文章没有列出价格，也没有写镜片里的显示。本页此前的条目记录了同一批镜框 11 月 12 日的预售消息；本条记录的是正式开售。标签为相机 AI 眼镜和平台：回答是听得到的声音，而不是配准在房间里的图形。"
+      },
+      "key_points": [
+        {
+          "en": "From 10 Dec 2026, Google’s Gemini glasses can be bought at Gentle Monster and Warby Parker.",
+          "zh": "12月10日起Gemini眼镜在两家品牌开售。"
+        },
+        {
+          "en": "Camera-and-audio glasses with live translation in 70+ languages; no in-lens display is described.",
+          "zh": "相机加音频的眼镜，支持70多种语言实时翻译；未写镜片显示。"
+        },
+        {
+          "en": "Gemini setup requires a compatible 18+ account and is available in the US and Korea.",
+          "zh": "Gemini设置需符合条件的18岁以上账号，仅在美国和韩国可用。"
+        }
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "source": {
+        "en": "Google blog, 10 Dec 2026",
+        "zh": "Google 博客，2026 年 12 月 10 日"
+      },
+      "tags": [
+        "ai-glasses-camera",
+        "platform"
+      ],
+      "cover": "assets/xr/google-intelligent-eyewear-on-shelf.jpg",
+      "cover_alt": {
+        "en": "Collage of people and scenes with Gemini voice prompts, above the Gentle Monster, Google | Samsung and Warby Parker logos.",
+        "zh": "拼贴图：佩戴眼镜的人物与场景，配 Gemini 语音提示，下方是 Gentle Monster、Google | Samsung 和 Warby Parker 标志。"
+      },
+      "cover_credit": {
+        "en": "Image: Google blog, 10 December 2026.",
+        "zh": "图片：Google 博客，2026 年 12 月 10 日。"
+      },
+      "links": [
+        {
+          "url": "https://glasses.google/",
+          "label": {
+            "en": "glasses.google",
+            "zh": "glasses.google"
+          }
+        }
+      ],
+      "internal": [
+        {
+          "href": "#e-gentlemonster-intelligent-eyewear",
+          "label": {
+            "en": "Gentle Monster pre-orders (8 Nov)",
+            "zh": "Gentle Monster 预售（11 月 8 日）"
+          }
+        },
+        {
+          "href": "#e-warby-intelligent-eyewear",
+          "label": {
+            "en": "Warby Parker pre-orders (5 Nov)",
+            "zh": "Warby Parker 预售（11 月 5 日）"
+          }
+        }
+      ]
+    },
+    {
+      "id": "snap-specs-shipping",
+      "date": "2026-12-03",
+      "date_display": {
+        "en": "3 Dec 2026",
+        "zh": "2026 年 12 月 3 日"
+      },
+      "title": {
+        "en": "Snap’s SPECS AR glasses begin shipping to pre-order customers",
+        "zh": "Snap 的 SPECS 增强现实眼镜开始向预订用户发货"
+      },
+      "summary": {
+        "en": "On 3 December 2026 Snap announced that SPECS, “a new kind of computer built into augmented reality glasses,” had begun shipping to customers who pre-ordered at SPECS.com, starting with the 52 mm size; the 47 mm size follows as it becomes available. New orders are expected to begin shipping in early 2027. A limited number are sold the same day at a SPECS pop-up store at Westfield Century City in Los Angeles, while supplies last. The price is $2,195 in the US, £1,995 in the UK and €2,295 in France. Snap describes SPECS as standalone: computing is built into the frames, with no external puck or tether. Custom waveguide lenses project a full-colour display across a 51-degree field of view through see-through lenses, so digital content stays anchored to the space around the wearer. Dual Snapdragon processors and six cameras: one computer-vision camera that maps the surroundings, four infrared cameras for hand tracking and a 12MP camera for photos and video. SPECS OS, which Snap calls an AI-native operating system, is driven by hand gestures and voice: point to move a cursor, pinch to select a Lens, or say “Hey SPECS.” At launch there are nearly 50 Lenses, from productivity and utility to entertainment and gaming, including partner experiences from Spotify, the NBA and WNBA, Tripadvisor and Shopify, real-time translation and captions in 60 languages, and a virtual display that feels like a 115-inch cinema screen. Three “Visionary Lenses” come from Jimmy Butler (dominoes on any flat surface), Hoyeon Jung (a meditation garden) and Kaia Gerber (annotating physical books). Battery: up to four hours of mixed use, eight hours of audio-only listening, or nearly one hour of continuous AR; the charging case adds four charges, up to 20 hours of mixed use. A cellular version with a cellular charging case is due in early 2027 (Verizon in the US, EE in the UK, Orange in France). Privacy: Snap says SPECS do not use facial recognition and do not continuously record; an external LED in the centre of the frames lights up while recording, and a Guest Mode protects the owner’s data. CEO Evan Spiegel: “Today, SPECS are making their way to our first customers.” By this page’s definitions SPECS is optical see-through AR: digital content combined with the real view, interactive in real time, and anchored in the space.",
+        "zh": "2026 年 12 月 3 日，Snap 宣布 SPECS——「一台内置在增强现实眼镜里的新型计算机」——已开始向在 SPECS.com 预订的用户发货，52 mm 尺寸先发，47 mm 尺寸随后视货源发出。新订单预计 2027 年初开始发货。洛杉矶 Westfield Century City 的 SPECS 快闪店当日起限量现货销售，售完即止。售价：美国 2,195 美元，英国 1,995 英镑，法国 2,295 欧元。Snap 称 SPECS 完全独立运行：计算硬件做在镜框里，没有外接计算盒或线缆。定制波导镜片在 51 度视场内投射全彩画面，镜片透明，数字内容锚定在佩戴者周围的空间里。双 Snapdragon 处理器，六颗摄像头：一颗用于建图的计算机视觉摄像头、四颗追踪手部的红外摄像头，以及一颗 1200 万像素拍照录像摄像头。Snap 把 SPECS OS 称为 AI 原生操作系统，用手势和语音操作：伸手指移动光标、捏合选择 Lens，或者说「Hey SPECS」。首发有近 50 个 Lens，涵盖效率、日常工具、娱乐、游戏等，包括 Spotify、NBA 和 WNBA、Tripadvisor、Shopify 等合作体验，支持 60 种语言的实时翻译与字幕，虚拟显示屏看起来像 115 英寸影院屏幕。另有三个「Visionary Lenses」，分别由 Jimmy Butler（在任何平面上玩多米诺）、郑好娟（冥想花园）和 Kaia Gerber（给实体书做批注）参与。续航：混合使用最多 4 小时、纯听音频 8 小时、连续 AR 体验近 1 小时；充电盒可再充四次，混合使用总计最多 20 小时。带蜂窝网络的充电盒版本预计 2027 年初推出（美国 Verizon、英国 EE、法国 Orange）。隐私方面，Snap 称 SPECS 不用人脸识别，也不会持续录制；录制时镜框中央的外部 LED 会亮起，访客模式则保护机主的数据。首席执行官 Evan Spiegel 说：「今天，SPECS 正在走向我们的第一批用户。」按本页的定义，SPECS 属于光学透视 AR：数字内容与真实视野结合、实时可交互，并锚定在空间中。"
+      },
+      "key_points": [
+        {
+          "en": "On 3 Dec 2026 Snap began shipping SPECS AR glasses to SPECS.com pre-order customers.",
+          "zh": "12月3日Snap开始向预订用户发货SPECS。"
+        },
+        {
+          "en": "Standalone see-through glasses: 51° waveguide display, six cameras, hand and voice control.",
+          "zh": "独立运行的透视眼镜：51度波导显示、六颗摄像头、手势与语音操作。"
+        },
+        {
+          "en": "Price: $2,195 in the US; new orders are expected to ship in early 2027.",
+          "zh": "美国售价2195美元；新订单预计2027年初发货。"
+        }
+      ],
+      "url": "https://investor.snap.com/news/news-details/2026/SPECS-AR-Glasses-Begin-Shipping-A-New-Kind-of-Computing-Has-Arrived/default.aspx",
+      "source": {
+        "en": "Snap Inc. press release, 3 Dec 2026 (Business Wire)",
+        "zh": "Snap Inc. 新闻稿，2026 年 12 月 3 日（Business Wire）"
+      },
+      "tags": [
+        "ar",
+        "platform"
+      ],
+      "cover": "assets/xr/snap-specs.jpg",
+      "cover_alt": {
+        "en": "Black-and-white portrait of a woman wearing black, thick-framed SPECS AR glasses.",
+        "zh": "黑白人像：一位女性戴着黑色粗框 SPECS 增强现实眼镜。"
+      },
+      "cover_credit": {
+        "en": "Image: Road to VR, from its coverage of SPECS; Snap product image.",
+        "zh": "图片：Road to VR 的 SPECS 报道配图；Snap 产品图。"
+      },
+      "links": [
+        {
+          "url": "https://www.specs.com/",
+          "label": {
+            "en": "SPECS product site",
+            "zh": "SPECS 产品网站"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pico-space-pro-china-launch",
+      "date": "2026-12-02",
+      "date_display": {
+        "en": "2 Dec 2026",
+        "zh": "2026 年 12 月 2 日"
+      },
+      "title": {
+        "en": "PICO launches Space Pro in Beijing: a 264-gram headset with a 390-gram compute unit on a cable",
+        "zh": "PICO 在北京发布 Space Pro：264 克头显，配 390 克线连计算单元"
+      },
+      "summary": {
+        "en": "PICO launched Space Pro at an event in Beijing on 2 December 2026, and it went on sale in China the same day, three months after PICO cancelled a 2 September event to rework the software. VR.org, citing 36Kr, gives 15,999 yuan for the 256GB model and 17,499 yuan for 512GB, with lower first-sale prices of 13,499 and 14,999 yuan; PICO’s own product pages list no price for the headset. No other country has a date. PICO calls the layout a split architecture: the headset keeps the displays, optics, sensors and audio and weighs 264 g without its cable, while the main unit, with the processor and a 7,000 mAh battery, adds 390 g, joined by a 4.2 mm polymer optical fibre cable. PICO quotes 2 to 2.5 hours per charge. Two 1.35-inch Micro-OLED panels run at 3840 × 3552 per eye, 90 Hz by default; the field of view is 105° horizontal by 85° vertical through pancake lenses, and IPD adjusts itself between 58 and 72 mm. The spec sheet lists a Snapdragon spatial computing processor without a model number; PICO has not printed the name. Beside it is Luna, which PICO calls its first in-house chip, credited with passthrough under 10 ms from camera to display. Default input is eyes and hands; controllers are optional at 699 yuan. The software is PICO OS 6, which places Android apps in windows beside 3D ones; in China it ships with ByteDance’s Doubao assistant and Seedance Space, a video model from ByteDance’s Seed team that makes 180-degree 3D video. The split design echoes Meta VR Glasses (compute and battery in a puck), which are due in spring 2027.",
+        "zh": "2026 年 12 月 2 日，PICO 在北京的发布会上推出 Space Pro，当天即在中国开售。此前 PICO 为重做软件取消了 9 月 2 日的发布会，这次发布距那时三个月。VR.org 援引 36 氪称：256GB 版 15,999 元，512GB 版 17,499 元；首销价更低，分别为 13,499 元和 14,999 元。PICO 自己的产品页没有标头显价格。其他国家尚未公布上市日期。PICO 把这种布局称为分体式架构：显示屏、光学、传感器和音频留在头显上，不含线缆重 264 克；处理器和 7,000 mAh 电池放在主机里，主机另重 390 克，两者用一根 4.2 mm 聚合物光纤线连接。PICO 标注每次充电可用 2 至 2.5 小时。两块 1.35 英寸 Micro-OLED 屏，单眼 3840 × 3552，默认 90Hz；通过薄饼透镜实现水平 105°、垂直 85° 视场，瞳距可在 58 至 72 mm 之间自动调节。规格表写的是 Snapdragon 空间计算处理器，没有型号；PICO 没有公布芯片名称。旁边是 Luna，PICO 称这是它的第一颗自研芯片，负责把透视画面从摄像头到显示屏的延迟压到 10 毫秒以内。默认用眼睛和手操作；手柄可选，售价 699 元。软件是 PICO OS 6，可把 Android 应用以窗口形式摆在 3D 内容旁边；中国版内置字节跳动的豆包助手，以及字节 Seed 团队的视频模型 Seedance Space，可生成 180 度 3D 视频。这种分体设计让人想到 Meta VR Glasses（计算和电池放在计算盒里），后者预计 2027 年春季上市。"
+      },
+      "key_points": [
+        {
+          "en": "Launched in Beijing on 2 Dec 2026 and on sale in China; no other country is dated.",
+          "zh": "12月2日北京发布，当天在中国开售；其他国家未公布日期。"
+        },
+        {
+          "en": "Headset 264 g; the 390 g compute unit with the battery sits on a cable.",
+          "zh": "头显264克；装处理器和电池的390克主机用线相连。"
+        },
+        {
+          "en": "15,999 yuan for 256GB; PICO OS 6 with ByteDance’s Doubao assistant.",
+          "zh": "256GB版15999元；PICO OS 6内置字节豆包助手。"
+        }
+      ],
+      "url": "https://vr.org/articles/pico-space-pro-china-launch-15999-yuan-264-grams-no-us-date-2026",
+      "source": {
+        "en": "VR.org, 2 Dec 2026",
+        "zh": "VR.org，2026 年 12 月 2 日"
+      },
+      "tags": [
+        "vr",
+        "mr",
+        "platform"
+      ],
+      "cover": "assets/xr/pico-space-pro.jpg",
+      "cover_alt": {
+        "en": "A woman wearing a dark PICO headset with a light-coloured band, in a softly lit interior.",
+        "zh": "一位女性戴着深色 PICO 头显，头带为浅色，背景是光线柔和的室内。"
+      },
+      "cover_credit": {
+        "en": "Image: VR.org share image for its 2 December 2026 PICO Space Pro article (PICO imagery).",
+        "zh": "图片：VR.org 2026 年 12 月 2 日 PICO Space Pro 文章的分享图（PICO 图像）。"
+      }
+    },
+    {
       "id": "quest-3d-rent-buy-us-launch",
       "date": "2026-11-19",
       "date_display": {
