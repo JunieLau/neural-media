@@ -7,7 +7,7 @@
     "en": "Calendar",
     "zh": "日程"
   },
-  "checked": "2026-12-10",
+  "checked": "2026-12-20",
   "lead": {
     "en": "Festivals, open calls, markets and talks around XR, immersive documentary, volumetric media, WebXR and world models. Dates, places, fees and formats come from official pages. Where a fee, a venue or a clock time was not published, the card says not listed.",
     "zh": "与 XR、沉浸纪录片、体积影像、WebXR 和世界模型相关的影展、公开征集、市场与分享。日期、地点、费用和参与方式来自官方页面。费用、场地或钟点若未公布，卡片会写明未公布。"
@@ -530,122 +530,199 @@
       }
     },
     {
-      "id": "neurips-2026-world-models-physical-ai",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "status": "upcoming",
-      "format": "hybrid",
-      "format_en": "in-person, also joinable online (hybrid)",
-      "format_zh": "线下为主，也可线上参加",
+      "id": "awe-phai-2027-call-for-speakers",
+      "start": "2026-12-20",
+      "end": "2027-02-22",
+      "status": "open-call",
+      "format": "in-person",
+      "format_en": "in-person",
+      "format_zh": "线下",
       "format_notes": {
-        "en": "In-person room is published in Sydney. NeurIPS official registration text: Virtual Only Pass includes live streams of workshops. Physical registration includes the virtual pass. Paris and Atlanta satellites have their own workshop days; do not assume this same workshop is staged there unless NeurIPS later says so.",
-        "zh": "现场房间公布在悉尼。NeurIPS 官方注册说明：Virtual Only Pass 含工作坊直播；实体注册包含虚拟通行。巴黎与亚特兰大卫星会有各自的工作坊日，除非官方另写，不要假定本场会在那里同步举办。"
+        "en": "Speaker proposals are submitted online. Selected talks are delivered in person at AWE x Physical AI World 2027 in Long Beach, California (14–17 June 2027).",
+        "zh": "演讲提案在线提交；入选演讲将于 2027 年 6 月 14–17 日在加州长滩 AWE x Physical AI World 2027 现场进行。"
       },
       "title": {
-        "en": "World Models in Physical AI — NeurIPS 2026 Workshop",
-        "zh": "物理 AI 中的世界模型 — NeurIPS 2026 研讨会"
+        "en": "AWE x Physical AI World 2027 — Call for Speakers",
+        "zh": "AWE x Physical AI World 2027 — 演讲征集（Call for Speakers）"
       },
       "summary": {
-        "en": "A one-day NeurIPS 2026 workshop on learned models that simulate, plan and act in the physical world, bringing together generative modeling, reinforcement learning, robotics, computer vision, autonomous driving and simulation. The official site frames world models as a substrate for embodied agents. Co-located challenges are listed (results to be announced at the workshop). Paper schedule is pointed to the official NeurIPS page.",
-        "zh": "NeurIPS 2026 的一日研讨会，讨论用于在物理世界中模拟、规划与行动的学习模型，汇集生成建模、强化学习、机器人、计算机视觉、自动驾驶与仿真。官方把世界模型视为具身智能体的计算基底。同期列出多项挑战赛，结果将在会上公布。论文日程指向 NeurIPS 官方页面。"
+        "en": "Open call for speaker proposals for AWE USA 2027 and its newly co-located sister conference Physical AI World 2027 (14–17 June 2027, Long Beach Convention Center, California). Organizers seek practical, non-sales-pitch talks and case studies across XR, spatial AI, world models, humanoid robots, and autonomous systems. First speakers are announced 17 February 2027, speaker applications close 22 February 2027, and the initial agenda is published 9 March 2027.",
+        "zh": "AWE USA 2027 与全新同期大会 Physical AI World 2027（2027 年 6 月 14–17 日，加州长滩会议中心）现已开放演讲者征集。主办方征集聚焦 XR、空间 AI、世界模型、人形机器人与自主系统的实战案例与洞见（拒绝纯商业推销）。首批演讲嘉宾将于 2027 年 2 月 17 日公布，申请截止日期为 2027 年 2 月 22 日，初步议程将于 3 月 9 日发布。"
       },
       "key_points": [
         {
-          "en": "11 December 2026, 08:00-17:00 AEDT, ICC Sydney Room C4.1.",
-          "zh": "2026 年 12 月 11 日 08:00-17:00（澳大利亚东部夏令时），悉尼 ICC C4.1 房间。"
+          "en": "Speaker applications close 22 February 2027 for the co-located AWE USA + Physical AI World event.",
+          "zh": "AWE 与 Physical AI World 联合征集，2 月 22 日截止。"
         },
         {
-          "en": "Can also be followed via the NeurIPS Virtual Only Pass (live workshop streams).",
-          "zh": "也可通过 NeurIPS Virtual Only Pass 收看工作坊直播。"
+          "en": "Covers XR, spatial AI, world models, and embodied/autonomous systems; case studies preferred, no sales pitches.",
+          "zh": "聚焦 XR、空间 AI 与世界模型案例，谢绝纯推销。"
         },
         {
-          "en": "Focused on world models for robots, vehicles and other embodied agents, not a media-art festival.",
-          "zh": "聚焦机器人、车辆等具身智能的世界模型，不是媒体艺术节。"
+          "en": "Conference runs 14–17 June 2027 in Long Beach, CA; submission fee not listed.",
+          "zh": "6 月 14–17 日加州长滩举行，提交费用未公布。"
         }
       ],
       "location": {
-        "en": "In person: Room C4.1, ICC Sydney, Sydney, Australia (NeurIPS 2026 main meeting). NeurIPS also has satellite sites in Atlanta and Paris with workshops on other days; this workshop's published room is Sydney. A NeurIPS Virtual Only Pass includes live streams of workshops.",
-        "zh": "现场：澳大利亚悉尼 ICC，房间 C4.1（NeurIPS 2026 主会场）。NeurIPS 另有亚特兰大、巴黎卫星会场，其工作坊日程不同；本工作坊公布的房间在悉尼。NeurIPS 的 Virtual Only Pass 含工作坊直播。"
+        "en": "Online submission; conference takes place in person at Long Beach Convention Center, Long Beach, California, USA.",
+        "zh": "在线提交；大会线下举办地为美国加州长滩会议中心（Long Beach Convention Center）。"
       },
       "fee": {
-        "en": "Attendance requires NeurIPS 2026 registration (workshop days are 11-12 December in Sydney). Official pages confirm a Virtual Only Pass (live streams of conference sessions, tutorials, expos and workshops, plus app interaction) and that any physical registration includes the virtual pass. Guest banquet/reception tickets are $100 USD. Early pricing ended 30-31 October 2026. Dollar amounts for student / academic / industrial and virtual passes were not visible in the static HTML of the pricing page (the table appears to load dynamically). Check neurips.cc/Conferences/2026/Pricing and the registration form for current figures.",
-        "zh": "需注册 NeurIPS 2026（悉尼工作坊日为 12 月 11-12 日）。官方确认提供 Virtual Only Pass（含会议、教程、Expo 与工作坊直播及应用内互动），且实体注册含虚拟通行。嘉宾宴会/招待会门票 100 美元。早鸟已于 2026 年 10 月 30-31 日结束。学生/学术/工业及虚拟票的具体美元金额在定价页静态 HTML 中不可见（表格似动态加载），请以 neurips.cc/Conferences/2026/Pricing 与注册表为准。"
+        "en": "Submission fee not listed on the official Call for Speakers page.",
+        "zh": "官方演讲征集页未公布提交费用。"
       },
-      "official_url": "https://www.worldmodels-physicalai.com/",
+      "official_url": "https://events.awexr.com/usa-2027/cfs/cfs-home",
       "links": [
         {
-          "url": "https://www.worldmodels-physicalai.com/",
+          "url": "https://events.awexr.com/usa-2027/cfs/cfs-home",
           "label": {
-            "en": "Workshop site",
-            "zh": "研讨会页面"
+            "en": "Call for Speakers",
+            "zh": "演讲征集页"
           },
           "role": "official"
         },
         {
-          "url": "https://neurips.cc/Conferences/2026",
+          "url": "https://events.awexr.com/usa-2027",
           "label": {
-            "en": "NeurIPS 2026",
-            "zh": "NeurIPS 2026"
-          },
-          "role": "info"
-        },
-        {
-          "url": "https://neurips.cc/Conferences/2026/Dates",
-          "label": {
-            "en": "Conference dates",
-            "zh": "大会日期"
-          },
-          "role": "info"
-        },
-        {
-          "url": "https://neurips.cc/Conferences/2026/Pricing",
-          "label": {
-            "en": "Pricing",
-            "zh": "票价"
-          },
-          "role": "info"
-        },
-        {
-          "url": "https://neurips.cc/Register/view-registration",
-          "label": {
-            "en": "Registration",
-            "zh": "注册"
+            "en": "AWE x Physical AI World passes",
+            "zh": "大会购票页"
           },
           "role": "register"
         }
       ],
       "times_published": {
-        "en": "Friday, 11 December 2026, 8:00 AM-5:00 PM AEDT. Room C4.1, ICC Sydney (workshop site).",
-        "zh": "2026 年 12 月 11 日（周五）上午 8:00–下午 5:00（澳大利亚东部夏令时）。研讨会网站写房间为悉尼 ICC C4.1。"
+        "en": "Speaker applications open now; deadline 22 February 2027 (no clock time published). Event runs 14–17 June 2027 in Long Beach (Pacific Daylight Time, UTC-7).",
+        "zh": "现已开放申请，截止日期 2027 年 2 月 22 日（未公布具体钟点）。大会时间为 2027 年 6 月 14–17 日（美国太平洋夏令时 PDT，UTC-7）。"
       },
       "display_times": {
-        "en": "05:00–14:00 on 11 Dec 2026 (UTC+8 / Asia/Shanghai).",
-        "zh": "2026年12月11日 05:00-14:00（UTC+8 / 亚洲/上海）"
+        "en": "Speaker deadline 22 Feb 2027 (calendar date only; no clock/timezone published). Event 14–17 Jun 2027 PDT (15 hours behind UTC+8).",
+        "zh": "演讲申请截止 2027 年 2 月 22 日（仅公布日期，未标钟点）。大会 2027 年 6 月 14–17 日（太平洋时间，比北京时间晚 15 小时）。"
       },
       "source_timezone": {
-        "en": "Australia/Sydney (AEDT, UTC+11 in December)",
-        "zh": "Australia/Sydney（12 月为 AEDT，UTC+11）"
+        "en": "America/Los_Angeles (PST UTC-8 in Feb; PDT UTC-7 in Jun)",
+        "zh": "America/Los_Angeles（2 月 PST UTC-8；6 月 PDT UTC-7）"
       },
       "tags": [
+        "xr",
         "world-models",
         "ai-agent",
-        "talk"
+        "open-call",
+        "conference"
       ],
+      "image": {
+        "file": "assets/events/awe-phai-2027-cfs.png",
+        "kind": "banner",
+        "alt": {
+          "en": "AWE x Physical AI World 2027 official banner.",
+          "zh": "AWE x Physical AI World 2027 官方视觉图。"
+        },
+        "credit": {
+          "en": "AWE x Physical AI World 2027 official Call for Speakers page.",
+          "zh": "AWE x Physical AI World 2027 官方演讲征集页。"
+        },
+        "source_url": "https://assets.swoogo.com/uploads/medium/7897933-1a2c86d9c6200f5b9e93f524078187c1.png"
+      },
       "face_when": {
-        "en": "11 Dec, 08:00–17:00 AEDT · 05:00–14:00 上海",
-        "zh": "12月11日 08:00–17:00 AEDT · 05:00–14:00 上海"
+        "en": "Deadline 22 Feb 2027",
+        "zh": "截止 2月22日"
       },
       "face_place": {
-        "en": "Sydney",
-        "zh": "悉尼"
+        "en": "Long Beach",
+        "zh": "长滩"
       },
       "face_fee": {
         "en": "Not listed",
         "zh": "未公布"
       },
       "blurb": {
-        "en": "A one-day NeurIPS workshop on world models that simulate, plan and act in the physical world, for robots, vehicles and other embodied agents.",
-        "zh": "NeurIPS 的一日研讨会，讨论能在物理世界里模拟、规划并行动的世界模型，面向机器人、车辆等具身智能。"
+        "en": "Speaker call for AWE USA + Physical AI World 2027 (Jun 14–17, Long Beach), covering XR, spatial AI, and world models. Deadline 22 Feb 2027.",
+        "zh": "AWE USA 与 Physical AI World 2027（6 月 14–17 日，长滩）演讲征集，聚焦 XR、空间 AI 与世界模型，2 月 22 日截止。"
+      }
+    },
+    {
+      "id": "ces-2027-las-vegas",
+      "start": "2027-01-06",
+      "end": "2027-01-09",
+      "status": "upcoming",
+      "format": "in-person",
+      "format_en": "in-person",
+      "format_zh": "线下",
+      "format_notes": {
+        "en": "In-person trade show and conference in Las Vegas; select keynotes are typically livestreamed online, but exhibition demos require on-site attendance.",
+        "zh": "拉斯维加斯线下展会与论坛；部分主题演讲通常提供线上直播，但展区硬件体验需亲临现场。"
+      },
+      "title": {
+        "en": "CES 2027",
+        "zh": "CES 2027 国际消费电子展"
+      },
+      "summary": {
+        "en": "The Consumer Electronics Show returns to Las Vegas from 6–9 January 2027 with keynotes from Qualcomm, Lenovo, Waymo, and Warner Music Group, alongside a dense slate of XR and AI-glasses reveals. Confirmed hardware presence includes Rokid’s global smart-glasses launch, a Viture reveal on 6 January, Pimax Crystal Pro demos, and LetinAR’s debut of its Letinus full-color polymer optics for AI glasses.",
+        "zh": "2027 年国际消费电子展（CES 2027）将于 1 月 6–9 日在拉斯维加斯举行，高通、联想、Waymo 与华纳音乐集团高管将发表主题演讲。本届展会仍是 XR 与 AI 眼镜新品发布重镇，已确认亮相的包括 Rokid 全球眼镜发布、Viture 1 月 6 日新品揭晓、Pimax Crystal Pro 现场体验以及 LetinAR 全彩聚合物 AI 眼镜光学模组 Letinus 首秀。"
+      },
+      "key_points": [
+        {
+          "en": "Runs 6–9 January 2027 in Las Vegas, NV (PST, UTC-8 — 16 hours behind Beijing).",
+          "zh": "2027 年 1 月 6–9 日拉斯维加斯举行（PST，UTC-8）。"
+        },
+        {
+          "en": "Key early-2027 showcase for AI glasses, XR optics, and spatial hardware (Rokid, Viture, Pimax, LetinAR).",
+          "zh": "Rokid、Viture、Pimax 与 LetinAR 等 XR 新品亮相。"
+        },
+        {
+          "en": "In-person trade show; pass fees are listed inside the official registration portal (not shown on the main homepage).",
+          "zh": "线下展会，票价见官方注册通道，主页未标明。"
+        }
+      ],
+      "location": {
+        "en": "Las Vegas Convention Center and venues across Las Vegas, Nevada, USA.",
+        "zh": "美国内华达州拉斯维加斯会议中心及周边场馆。"
+      },
+      "fee": {
+        "en": "Not listed on the main CES homepage (industry registration and Conference Pass tiers are published in the registration portal).",
+        "zh": "主站未直接公开票价（行业注册与会议通票分级见官方注册入口）。"
+      },
+      "official_url": "https://www.ces.tech/",
+      "links": [
+        {
+          "url": "https://www.ces.tech/",
+          "label": {
+            "en": "Official CES website",
+            "zh": "CES 官网"
+          },
+          "role": "official"
+        }
+      ],
+      "times_published": {
+        "en": "6–9 January 2027 in Las Vegas, Nevada (PST, UTC-8). Specific daily hall hours vary by venue.",
+        "zh": "2027 年 1 月 6–9 日，拉斯维加斯（PST，UTC-8）；各展馆每日开放时间以官网日程为准。"
+      },
+      "display_times": {
+        "en": "6–9 Jan 2027 PST (UTC-8; roughly 7–10 Jan in UTC+8, 16 hours ahead).",
+        "zh": "当地时间 2027 年 1 月 6–9 日（PST，UTC-8；北京时间约 1 月 7–10 日，快 16 小时）。"
+      },
+      "source_timezone": {
+        "en": "America/Los_Angeles (PST, UTC-8 in January)",
+        "zh": "America/Los_Angeles（1 月为 PST，UTC-8）"
+      },
+      "tags": [
+        "xr",
+        "conference"
+      ],
+      "face_when": {
+        "en": "6–9 Jan 2027",
+        "zh": "1月6–9日"
+      },
+      "face_place": {
+        "en": "Las Vegas",
+        "zh": "拉斯维加斯"
+      },
+      "face_fee": {
+        "en": "Not listed",
+        "zh": "未公布"
+      },
+      "blurb": {
+        "en": "Major consumer tech expo in Las Vegas (6–9 Jan 2027) featuring confirmed AI glasses, XR optics, and headset reveals from Rokid, Viture, Pimax, and LetinAR.",
+        "zh": "2027 年 1 月 6–9 日拉斯维加斯消费电子展，已确认汇聚 Rokid、Viture、Pimax 与 LetinAR 等 AI 眼镜与 XR 新品发布。"
       }
     },
     {
@@ -771,6 +848,221 @@
       "blurb": {
         "en": "New Frontier returns at Sundance 2027 in Boulder, based at the Dairy Arts Center. Daily hours and the lineup are not published yet.",
         "zh": "New Frontier 随 2027 圣丹斯在博尔德回归，主场地是 Dairy Arts Center。每日钟点与片单尚未公布。"
+      }
+    },
+    {
+      "id": "ieee-aixvr-2027-vancouver",
+      "start": "2027-01-25",
+      "end": "2027-01-27",
+      "status": "upcoming",
+      "format": "in-person",
+      "format_en": "in-person",
+      "format_zh": "线下",
+      "format_notes": {
+        "en": "Physical-first in-person conference in Vancouver. Remote attendance is not offered for regular attendees (only visa-restricted paper authors may present remotely with access to proceedings).",
+        "zh": "线下优先会议（温哥华）。普通参会者无线上通道；仅限因签证受阻的论文作者远程作报告并获取论文集。"
+      },
+      "title": {
+        "en": "IEEE AIxVR 2027 — 9th IEEE International Conference on AI & Extended and Virtual Reality",
+        "zh": "IEEE AIxVR 2027 — 第九届 IEEE 人工智能与扩展/虚拟现实国际会议"
+      },
+      "summary": {
+        "en": "The 9th IEEE International Conference on Artificial Intelligence and eXtended and Virtual Reality meets in Vancouver, Canada (25–27 January 2027), bringing together researchers and industry teams working at the intersection of AI, VR, AR, and MR. Confirmed keynote speakers are Joanna McGrenere (University of British Columbia) and Andy Wilson (Microsoft Research). Regular registration after 15 December 2026 is USD 850 for IEEE/ACM members (USD 625 student) and USD 1,000 for non-members (USD 730 student), covering all sessions, workshops, proceedings, and social events.",
+        "zh": "第九届 IEEE 人工智能与扩展/虚拟现实国际会议（IEEE AIxVR 2027）将于 2027 年 1 月 25–27 日在加拿大温哥华举行，聚焦 AI 与 VR、AR、MR 交叉领域的前沿研究与应用。已公布主题演讲嘉宾为不列颠哥伦比亚大学 Joanna McGrenere 与微软研究院 Andy Wilson。2026 年 12 月 15 日后的常规注册费为 IEEE/ACM 会员 850 美元（学生 625 美元）、非会员 1,000 美元（学生 730 美元），含全部议程、工作坊与论文集。"
+      },
+      "key_points": [
+        {
+          "en": "25–27 January 2027 in Vancouver, Canada; keynotes by Joanna McGrenere (UBC) and Andy Wilson (Microsoft Research).",
+          "zh": "2027 年 1 月 25–27 日温哥华举办，聚焦 AI 与 XR。"
+        },
+        {
+          "en": "Physical-first in-person event with no general online pass (limited remote paper presentation only for visa-restricted authors).",
+          "zh": "线下优先，无普通线上票（仅签证受限作者可远程）。"
+        },
+        {
+          "en": "Regular registration: USD 850 (IEEE/ACM member) / USD 1,000 (non-member); students from USD 625.",
+          "zh": "常规价会员 850 / 非会员 1,000 美元，学生 625 起。"
+        }
+      ],
+      "location": {
+        "en": "UBC Robson Square, Vancouver, British Columbia, Canada (in person).",
+        "zh": "加拿大不列颠哥伦比亚省温哥华 UBC Robson Square（线下）。"
+      },
+      "fee": {
+        "en": "After 15 Dec 2026: IEEE/ACM members USD 850 (student USD 625, life member USD 515); non-members USD 1,000 (student USD 730). Includes proceedings, workshops, and on-site catering.",
+        "zh": "2026 年 12 月 15 日后常规价：IEEE/ACM 会员 850 美元（学生 625 美元，终身会员 515 美元）；非会员 1,000 美元（学生 730 美元），含论文集、工作坊与现场茶歇。"
+      },
+      "official_url": "https://aivr.science.uu.nl/2027/",
+      "links": [
+        {
+          "url": "https://aivr.science.uu.nl/2027/",
+          "label": {
+            "en": "Official conference site",
+            "zh": "会议官网"
+          },
+          "role": "official"
+        },
+        {
+          "url": "https://aivr.science.uu.nl/2027/aixvr2027_registration.html",
+          "label": {
+            "en": "Registration & fees",
+            "zh": "注册与费用"
+          },
+          "role": "register"
+        }
+      ],
+      "times_published": {
+        "en": "25–27 January 2027 in Vancouver (PST, UTC-8). Detailed daily session schedule to be published on the official site.",
+        "zh": "2027 年 1 月 25–27 日，温哥华（PST，UTC-8）；每日议程待官网公布。"
+      },
+      "display_times": {
+        "en": "25–27 Jan 2027 PST (UTC-8; 16 hours behind Beijing, UTC+8).",
+        "zh": "当地时间 2027 年 1 月 25–27 日（PST，UTC-8，比北京时间晚 16 小时）。"
+      },
+      "source_timezone": {
+        "en": "America/Vancouver (PST, UTC-8 in January)",
+        "zh": "America/Vancouver（1 月为 PST，UTC-8）"
+      },
+      "tags": [
+        "xr",
+        "ai-agent",
+        "conference"
+      ],
+      "image": {
+        "file": "assets/events/ieee-aixvr-2027.jpg",
+        "kind": "photo",
+        "alt": {
+          "en": "Vancouver skyline banner from the IEEE AIxVR 2027 official website.",
+          "zh": "IEEE AIxVR 2027 官网温哥华城市横幅图。"
+        },
+        "credit": {
+          "en": "IEEE AIxVR 2027 official website.",
+          "zh": "IEEE AIxVR 2027 官网。"
+        },
+        "source_url": "https://aivr.science.uu.nl/2027/img/vancouver.jpg"
+      },
+      "face_when": {
+        "en": "25–27 Jan 2027",
+        "zh": "1月25–27日"
+      },
+      "face_place": {
+        "en": "Vancouver",
+        "zh": "温哥华"
+      },
+      "face_fee": {
+        "en": "from $625",
+        "zh": "625 美元起"
+      },
+      "blurb": {
+        "en": "9th IEEE conference on AI + XR/VR in Vancouver (25–27 Jan 2027), featuring keynotes from UBC and Microsoft Research. In-person only; from USD 625.",
+        "zh": "第九届 IEEE AI 与 XR/VR 国际会议（1 月 25–27 日，温哥华），UBC 与微软研究院主旨演讲，仅线下，625 美元起。"
+      }
+    },
+    {
+      "id": "reality-hack-mit-2027",
+      "start": "2027-01-28",
+      "end": "2027-02-01",
+      "status": "upcoming",
+      "format": "in-person",
+      "format_en": "in-person",
+      "format_zh": "线下",
+      "format_notes": {
+        "en": "Strictly in person at MIT in Cambridge, MA; there is no online or remote participation option.",
+        "zh": "仅限美国麻省剑桥 MIT 校内线下参加，不设线上或远程参与选项。"
+      },
+      "title": {
+        "en": "Reality Hack at MIT 2027",
+        "zh": "Reality Hack at MIT 2027 空间技术黑客松"
+      },
+      "summary": {
+        "en": "Hosted at MIT by VR/AR @ MIT and Reality Hack, Inc., Reality Hack at MIT is a five-day in-person experiential-technology and XR hackathon running 28 January to 1 February 2027 in Cambridge, Massachusetts. Multidisciplinary teams of developers, designers, artists, and hardware hackers assemble on site to build VR, AR, mixed-reality, and spatial-computing prototypes. (The organizers also note that a separate hybrid Reality Hack at AWE will return in May/June 2027.)",
+        "zh": "由 VR/AR @ MIT 与非营利机构 Reality Hack, Inc. 联合举办的 Reality Hack at MIT 2027 将于 2027 年 1 月 28 日至 2 月 1 日在麻省理工学院举行。作为全球最具影响力的体验式技术与 XR 线下黑客松之一，活动汇聚开发者、设计师、艺术家与硬件极客现场组队，在五天内完成 VR、AR、MR 及空间计算原型。（主办方另预告混合模式的 Reality Hack at AWE 将于 2027 年 5–6 月回归。）"
+      },
+      "key_points": [
+        {
+          "en": "Five-day XR and experiential-technology hackathon at MIT, 28 January – 1 February 2027.",
+          "zh": "2027 年 1 月 28 日–2 月 1 日 MIT 五日 XR 黑客松。"
+        },
+        {
+          "en": "In-person only in Cambridge, MA (EST, UTC-5 — 13 hours behind Beijing); no remote option.",
+          "zh": "仅限麻省剑桥线下参与（EST，UTC-5），无远程选项。"
+        },
+        {
+          "en": "Participation fee not listed on the public homepage (application-based admission).",
+          "zh": "官网主页未公布费用，采用申请审核制入场。"
+        }
+      ],
+      "location": {
+        "en": "MIT campus, Cambridge, Massachusetts, USA (in person only).",
+        "zh": "美国麻省理工学院（MIT）校园，马萨诸塞州剑桥市（仅线下）。"
+      },
+      "fee": {
+        "en": "Not listed on the official homepage (admission by application).",
+        "zh": "官网主页未公布费用（需申请入围）。"
+      },
+      "official_url": "https://www.realityhackatmit.com/",
+      "links": [
+        {
+          "url": "https://www.realityhackatmit.com/",
+          "label": {
+            "en": "Official website",
+            "zh": "官网"
+          },
+          "role": "official"
+        },
+        {
+          "url": "https://www.realityhackatmit.com/faqs",
+          "label": {
+            "en": "FAQs",
+            "zh": "常见问题"
+          },
+          "role": "info"
+        }
+      ],
+      "times_published": {
+        "en": "28 January – 1 February 2027 in Cambridge, MA (EST, UTC-5). Detailed daily schedule is provided to accepted participants.",
+        "zh": "2027 年 1 月 28 日–2 月 1 日，美国麻省剑桥（EST，UTC-5）；详细日程面向入选者发放。"
+      },
+      "display_times": {
+        "en": "28 Jan – 1 Feb 2027 EST (UTC-5; 13 hours behind Beijing, UTC+8).",
+        "zh": "当地时间 2027 年 1 月 28 日–2 月 1 日（EST，UTC-5，比北京时间晚 13 小时）。"
+      },
+      "source_timezone": {
+        "en": "America/New_York (EST, UTC-5 in January)",
+        "zh": "America/New_York（1 月为 EST，UTC-5）"
+      },
+      "tags": [
+        "xr",
+        "immersive"
+      ],
+      "image": {
+        "file": "assets/events/reality-hack-mit-2027.webp",
+        "kind": "logo",
+        "alt": {
+          "en": "Reality Hack at MIT official logo.",
+          "zh": "Reality Hack at MIT 官方标志。"
+        },
+        "credit": {
+          "en": "Reality Hack at MIT official website.",
+          "zh": "Reality Hack at MIT 官网。"
+        },
+        "source_url": "https://static1.squarespace.com/static/61e46ccadefd334d334f5f61/t/6671ae93b6c4a76f85e9412e/1718726291149/RH+Logo+Scnshot.jpg?format=1500w"
+      },
+      "face_when": {
+        "en": "28 Jan–1 Feb 2027",
+        "zh": "1月28日–2月1日"
+      },
+      "face_place": {
+        "en": "Cambridge, MA",
+        "zh": "剑桥（MIT）"
+      },
+      "face_fee": {
+        "en": "Not listed",
+        "zh": "未公布"
+      },
+      "blurb": {
+        "en": "Five-day in-person XR and spatial-computing hackathon at MIT (28 Jan – 1 Feb 2027). No remote option; fee not listed.",
+        "zh": "MIT 线下五日 XR 与空间计算黑客松（2027 年 1 月 28 日–2 月 1 日），无线上选项，费用未公布。"
       }
     },
     {
@@ -986,6 +1278,94 @@
       "blurb": {
         "en": "A two-day creative event beside ISE, on immersive tools, XR and new audiences. It is planned as an in-person show.",
         "zh": "与 ISE 同期的两日创意活动，关注沉浸工具、XR 和新观众。按现场展会来办。"
+      }
+    },
+    {
+      "id": "mindxr-2027-acm-iui",
+      "start": "2027-02-08",
+      "end": "2027-02-08",
+      "status": "upcoming",
+      "format": "in-person",
+      "format_en": "in-person",
+      "format_zh": "线下",
+      "format_notes": {
+        "en": "Full-day in-person workshop held at ACM IUI 2027 in Helsinki, Finland.",
+        "zh": "于芬兰赫尔辛基 ACM IUI 2027 现场举办的全天线下工作坊。"
+      },
+      "title": {
+        "en": "MINDXR 2027 — Psychological Risks in the Convergence of XR and AI (ACM IUI Workshop)",
+        "zh": "MINDXR 2027 — XR 与 AI 融合中的心理风险（ACM IUI 2027 工作坊）"
+      },
+      "summary": {
+        "en": "MINDXR 2027 is a full-day in-person workshop at ACM IUI 2027 in Helsinki, Finland on 8 February 2027. As AI moves off screens into headsets, smart glasses, embodied conversational agents, and multimodal interfaces, the workshop examines psychological risks around identity, attachment, reality perception, autonomy, and human agency—closely aligned with neural media’s questions about how AI-mediated perceptual environments reshape human cognition.",
+        "zh": "MINDXR 2027 是将于 2027 年 2 月 8 日在芬兰赫尔辛基 ACM IUI 2027 期间举办的全天线下工作坊。随着 AI 从屏幕走向头显、智能眼镜、具身对话智能体与多模态界面，工作坊聚焦身份认同、情感依附、现实感知、自主性与人的能动性等心理风险，与「神经媒体」关于 AI 介导感知环境重塑人类认知的议题高度契合。"
+      },
+      "key_points": [
+        {
+          "en": "Full-day ACM IUI 2027 workshop on 8 February 2027 in Helsinki, Finland (EET, UTC+2).",
+          "zh": "2027 年 2 月 8 日赫尔辛基 ACM IUI 全天工作坊。"
+        },
+        {
+          "en": "Examines identity, attachment, reality perception, and agency as AI enters headsets, glasses, and embodied agents.",
+          "zh": "探讨 AI 进入头显、眼镜与具身智能体的心理风险。"
+        },
+        {
+          "en": "In-person workshop; registration fee not listed on the workshop page (governed by ACM IUI 2027 registration).",
+          "zh": "线下举办，费用随 ACM IUI 主会注册政策执行。"
+        }
+      ],
+      "location": {
+        "en": "Helsinki, Finland (in person, co-located with ACM IUI 2027).",
+        "zh": "芬兰赫尔辛基（线下，ACM IUI 2027 同期工作坊）。"
+      },
+      "fee": {
+        "en": "Not listed on the workshop page (workshop attendance follows ACM IUI 2027 conference registration).",
+        "zh": "工作坊页未单独标价（按 ACM IUI 2027 主会注册政策执行）。"
+      },
+      "official_url": "https://www.mv.helsinki.fi/home/jacucci/mindxr/",
+      "links": [
+        {
+          "url": "https://www.mv.helsinki.fi/home/jacucci/mindxr/",
+          "label": {
+            "en": "Official workshop page",
+            "zh": "工作坊官网"
+          },
+          "role": "official"
+        }
+      ],
+      "times_published": {
+        "en": "Full-day workshop on 8 February 2027 in Helsinki (EET, UTC+2). Exact clock hours not yet listed.",
+        "zh": "2027 年 2 月 8 日全天，赫尔辛基（EET，UTC+2）；具体钟点尚未公布。"
+      },
+      "display_times": {
+        "en": "8 Feb 2027 EET (UTC+2; 6 hours behind Beijing, UTC+8).",
+        "zh": "当地时间 2027 年 2 月 8 日（EET，UTC+2，比北京时间晚 6 小时）。"
+      },
+      "source_timezone": {
+        "en": "Europe/Helsinki (EET, UTC+2 in February)",
+        "zh": "Europe/Helsinki（2 月为 EET，UTC+2）"
+      },
+      "tags": [
+        "xr",
+        "neural-media",
+        "ai-agent",
+        "conference"
+      ],
+      "face_when": {
+        "en": "8 Feb 2027",
+        "zh": "2月8日"
+      },
+      "face_place": {
+        "en": "Helsinki",
+        "zh": "赫尔辛基"
+      },
+      "face_fee": {
+        "en": "Not listed",
+        "zh": "未公布"
+      },
+      "blurb": {
+        "en": "ACM IUI 2027 full-day workshop in Helsinki (8 Feb 2027) on identity, reality perception, and agency as AI merges with XR headsets and smart glasses.",
+        "zh": "2027 年 2 月 8 日赫尔辛基 ACM IUI 全天工作坊，探讨 AI 融入头显、智能眼镜与具身智能体后的感知与心理风险。"
       }
     },
     {

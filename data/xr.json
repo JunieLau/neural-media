@@ -263,6 +263,197 @@
   "featured": "meta-vr-glasses",
   "entries": [
     {
+      "id": "meta-hologram-calls-ray-ban-display-h100",
+      "date": "2026-12-19",
+      "date_display": {
+        "en": "19 Dec 2026",
+        "zh": "2026 年 12 月 19 日"
+      },
+      "title": {
+        "en": "Meta’s Hologram Calls arrive on Ray-Ban Display, rendered by server-side NVIDIA H100s",
+        "zh": "Meta Ray-Ban Display 推出全息通话（Hologram Calls），由云端 NVIDIA H100 实时渲染人脸"
+      },
+      "summary": {
+        "en": "In December 2026, Meta rolled out Hologram calls on WhatsApp in US Early Access (18+, English) for Meta Ray-Ban Display owners, and on 18 December published technical details of how the system works (reported by VR.org on 19 December). Because Ray-Ban Display has no inward-facing camera looking at the wearer’s face, Meta generates a 448 × 768, 25 fps likeness on server-side NVIDIA H100 GPUs from an initial five-minute setup recording (eleven 4-second clips swapped dynamically during the call). The wearer’s voice drives speech articulation, the other caller’s voice drives listening reactions such as smiles, and a motion sensor in the glasses adds nods and head shakes while filtering out walking or sitting. Meta reports 240 ms of added video delay (with voice arriving in under 500 ms), visible and invisible watermarks, and no special hardware required on the receiver’s end. For first-person neural/spatial media, it is an early mainstream deployment of real-time neural avatar synthesis directly from smart glasses.",
+        "zh": "2026 年 12 月，Meta 向美国 18 岁以上 Meta Ray-Ban Display 用户推出 WhatsApp 全息通话（Hologram Calls）抢先体验，并于 12 月 18 日公开其技术架构（VR.org 于 12 月 19 日报道）。由于眼镜没有面向佩戴者面部的摄像头，系统需先通过 Meta AI 应用完成约 5 分钟的录制建模（提取 11 段 4 秒片段并在通话中动态切换），再由云端 NVIDIA H100 GPU 实时渲染 448×768、25fps 的虚拟人脸视频：佩戴者的声音驱动口型，对方的声音驱动倾听时的微笑等微表情，眼镜内的运动传感器提供点头与摇头并过滤走路或坐下动作。Meta 公布其视频附加延迟约 240 毫秒（语音延迟低于 500 毫秒），带可见与不可见水印，接收方无需任何特殊硬件。对第一人称神经/空间媒体而言，这是实时神经化身合成在消费级显示眼镜上的重要落地。"
+      },
+      "key_points": [
+        {
+          "en": "US Early Access on Meta Ray-Ban Display renders a 448×768 25fps WhatsApp avatar on server-side NVIDIA H100s.",
+          "zh": "云端 H100 为 Ray-Ban Display 实时渲染全息人脸。"
+        },
+        {
+          "en": "No face-facing camera: voice, listener audio, and head-motion sensors drive expressions with 240 ms video delay.",
+          "zh": "无面部摄像头，靠语音与头部传感器驱动，延迟 240 毫秒。"
+        },
+        {
+          "en": "Carries visible and invisible watermarks and requires no special hardware for the person being called.",
+          "zh": "带可见与不可见水印，通话对方无需专用 XR 硬件。"
+        }
+      ],
+      "url": "https://vr.org/articles/meta-hologram-ray-ban-display-h100-call-delay-2026",
+      "source": {
+        "en": "VR.org (reporting Meta technical documentation), 19 Dec 2026",
+        "zh": "VR.org（引述 Meta 技术文档），2026 年 12 月 19 日"
+      },
+      "tags": [
+        "ai-glasses-display",
+        "platform"
+      ],
+      "cover": "assets/xr/meta-hologram-ray-ban-display-2026.jpg",
+      "cover_alt": {
+        "en": "Meta Ray-Ban Display Hologram call comparison showing the wearer and the AI-rendered avatar view.",
+        "zh": "Meta Ray-Ban Display 全息通话对比图：左侧为佩戴者，右侧为云端生成的全息人脸画面。"
+      },
+      "cover_credit": {
+        "en": "Image: Meta via VR.org, 19 December 2026.",
+        "zh": "图片：Meta（经由 VR.org），2026 年 12 月 19 日。"
+      }
+    },
+    {
+      "id": "meta-muse-glasses-us-beta",
+      "date": "2026-12-17",
+      "date_display": {
+        "en": "17 Dec 2026 (rollout started 16 Dec US)",
+        "zh": "2026 年 12 月 17 日（美国 12 月 16 日起推送）"
+      },
+      "title": {
+        "en": "Meta’s personal AI agent Muse enters US beta on six lines of Meta smart glasses",
+        "zh": "Meta 个人 AI 助手 Muse 在美国开启测试版推送，覆盖六款智能眼镜产品线"
+      },
+      "summary": {
+        "en": "Starting 16 December 2026 (reported 17 December by VR.org), Meta began rolling out its personal AI agent Muse in an opt-in US English beta (ages 18+) across six glasses lines: Meta Glasses, Ray-Ban Meta Gen 2 and Gen 3, Ray-Ban Meta Audio, Oakley Meta HSTN, and Oakley Meta Vanguard. Two states—Illinois and Texas—are excluded on Meta’s help page without an official explanation. First-generation Ray-Ban Meta and the $799 Meta Ray-Ban Display are not yet included. Glasses run one assistant at a time, toggled in the Meta AI app while conversations live in the separate Muse app under a shared weekly usage allowance. Because it is an early beta, several Meta AI features—including Live AI, navigation, autocapture, and some calling, messaging, and music functions—are not yet available in Muse. Note that Muse is the agent layer, distinct from Muse Spark, the underlying model that replaced Llama on Meta glasses earlier in 2026.",
+        "zh": "自 2026 年 12 月 16 日起（VR.org 于 12 月 17 日报道），Meta 在美国启动个人 AI 智能体 Muse 的英语测试版推送（面向 18 岁以上用户，需手动开启），覆盖六条产品线：Meta Glasses、Ray-Ban Meta 二代与三代、Ray-Ban Meta Audio、Oakley Meta HSTN 及 Oakley Meta Vanguard；伊利诺伊州与德克萨斯州暂不在支持范围，初代 Ray-Ban Meta 与 799 美元的 Meta Ray-Ban Display 也暂未纳入。眼镜同一时间仅运行一个助手，在 Meta AI 应用内切换、在独立 Muse 应用中查看对话并共享每周免费额度；当前测试版暂不支持 Live AI、导航、自动抓拍及部分通话/音乐功能。需注意 Muse 是智能体层，区别于此前已替换 Llama 的底层模型 Muse Spark。"
+      },
+      "key_points": [
+        {
+          "en": "Opt-in US English beta covers six Meta, Ray-Ban, and Oakley camera/audio glasses lines, excluding IL and TX.",
+          "zh": "美国测试版覆盖六款 Meta 系眼镜，不含伊利诺伊与德州。"
+        },
+        {
+          "en": "Meta Ray-Ban Display and Gen 1 Ray-Ban Meta are excluded for now; users switch between Meta AI and Muse.",
+          "zh": "Display 与初代暂未支持；需与 Meta AI 二选一。"
+        },
+        {
+          "en": "Live AI, navigation, and autocapture are missing in this early agent beta.",
+          "zh": "早期测试版暂缺 Live AI、导航与自动抓拍。"
+        }
+      ],
+      "url": "https://vr.org/articles/muse-beta-meta-glasses-us-excluding-illinois-texas-2026",
+      "source": {
+        "en": "VR.org, 17 Dec 2026",
+        "zh": "VR.org，2026 年 12 月 17 日"
+      },
+      "tags": [
+        "ai-glasses-camera",
+        "platform"
+      ],
+      "cover": "assets/xr/meta-muse-glasses-beta-2026.jpg",
+      "cover_alt": {
+        "en": "Meta smart glasses running the Muse AI agent beta.",
+        "zh": "运行 Muse AI 助手测试版的 Meta 智能眼镜。"
+      },
+      "cover_credit": {
+        "en": "Image: Meta via VR.org, 17 December 2026.",
+        "zh": "图片：Meta（经由 VR.org），2026 年 12 月 17 日。"
+      }
+    },
+    {
+      "id": "xreal-aura-first-software-update-chrome-pwas",
+      "date": "2026-12-14",
+      "date_display": {
+        "en": "14 Dec 2026",
+        "zh": "2026 年 12 月 14 日"
+      },
+      "title": {
+        "en": "XREAL AURA’s first software update cuts heat warnings, refines hand tracking, and adds Chrome Web Apps",
+        "zh": "XREAL AURA 推送首次系统更新：缓解过热警告、优化手势追踪并支持 Chrome Web Apps"
+      },
+      "summary": {
+        "en": "Beginning 14 December 2026, XREAL rolled out the first major software update for XREAL AURA—its $1,099 tethered Android XR spatial-AR glasses (70° FOV, 1920 × 1200 per-eye Sony micro-OLED, 95 g glasses plus 265 g compute puck)—after six weeks on general sale. As reported by 9to5Google and VR.org, the update addresses early owner complaints across five areas: improved thermal management to cut overheating alerts, power optimizations for wired USB-C DisplayPort-in mirroring sessions, refined hand tracking, improved wired display quality, and new Chrome Progressive Web App (PWA) installation support alongside a rebuilt Google Photos gallery. Notably, XREAL distributed the update without publishing a version number or public release notes page on its help site. For web-native spatial media, Chrome PWA support on Android XR glasses lowers the friction of bringing browser-based tools and media directly into 3D space.",
+        "zh": "2026 年 12 月 14 日起，XREAL 为其售价 1,099 美元的分体式 Android XR 空间 AR 眼镜 XREAL AURA（70° 视场角、单眼 1920×1200 索尼 micro-OLED、眼镜 95 克配 265 克计算盒）推送上市六周来的首次重要系统更新。据 9to5Google 与 VR.org 报道，本次更新集中回应早期用户反馈：改进散热管理以减少过热弹窗、优化 USB-C DisplayPort 有线投屏功耗、提升手势追踪与有线显示画质、重构 Google Photos 相册，并新增 Chrome 渐进式网页应用（PWA）安装支持；不过 XREAL 帮助中心尚未公布版本号或官方更新日志。对 Web 原生空间媒体而言，Android XR 眼镜原生支持 Chrome Web Apps 降低了浏览器工具与作品进入三维空间的门槛。"
+      },
+      "key_points": [
+        {
+          "en": "Targets thermal warnings and DP-in power efficiency on XREAL’s $1,099 tethered Android XR glasses.",
+          "zh": "针对 1,099 美元 AURA 优化散热告警与投屏功耗。"
+        },
+        {
+          "en": "Adds Chrome Web App (PWA) installs, improves hand tracking and wired display quality, and rebuilds Google Photos.",
+          "zh": "新增 Chrome Web Apps，优化手势与有线画质。"
+        },
+        {
+          "en": "Shipped without a public version number or release-notes page on XREAL’s help site.",
+          "zh": "推送时官方帮助站点未提供版本号或更新日志。"
+        }
+      ],
+      "url": "https://vr.org/articles/xreal-aura-first-software-update-no-version-number-chrome-pwas-2026",
+      "source": {
+        "en": "VR.org (citing 9to5Google & XREAL), 14 Dec 2026",
+        "zh": "VR.org（综合 9to5Google 与 XREAL 信息），2026 年 12 月 14 日"
+      },
+      "tags": [
+        "ar",
+        "platform"
+      ],
+      "cover": "assets/xr/xreal-aura-first-update-2026.jpg",
+      "cover_alt": {
+        "en": "XREAL AURA Android XR glasses with tethered compute puck.",
+        "zh": "XREAL AURA Android XR 眼镜及分体式计算盒。"
+      },
+      "cover_credit": {
+        "en": "Image: XREAL via VR.org, 14 December 2026.",
+        "zh": "图片：XREAL（经由 VR.org），2026 年 12 月 14 日。"
+      }
+    },
+    {
+      "id": "xiaomi-ai-glasses-pro-beijing-launch",
+      "date": "2026-12-10",
+      "date_display": {
+        "en": "10 Dec 2026 (Beijing launch)",
+        "zh": "2026 年 12 月 10 日（北京发布）"
+      },
+      "title": {
+        "en": "Xiaomi AI Glasses Pro launch in Beijing at 2,799 yuan with 4K video and eye-tracking nose pads",
+        "zh": "小米 AI 眼镜 Pro 在北京发布：2,799 元，支持 4K 拍摄与鼻托红外眼动追踪"
+      },
+      "summary": {
+        "en": "Launched on 10 December 2026 at the Xiaomi 18 event in Beijing and on sale in China that evening for 2,799 yuan (about $419), the Xiaomi AI Glasses Pro are camera-and-audio AI glasses with no display (Snapdragon AR1+ Gen 1, 4 GB RAM, 64 GB storage, IP55, 4K video, open-ear speakers). The hardware standout is two tiny infrared cameras embedded in the nose pads: they add iris verification to Alipay look-to-pay and also let Xiaomi’s Xiao Ai assistant see what the wearer is looking at. Offered in two frame shapes (D-shaped square and smaller semicircular), the glasses tie tightly into Xiaomi’s HyperOS 3 ecosystem—acting as a controller for Xiaomi phones, watches, home appliances, and cars, with live video-call and livestream camera features restricted to supported Xiaomi/REDMI phones and tablets (not Android XR). In our XR taxonomy, these remain camera AI glasses without a display, but adding gaze sensing to non-display frames is a noteworthy step for context-aware first-person AI.",
+        "zh": "2026 年 12 月 10 日，小米在北京小米 18 发布会上推出小米 AI 眼镜 Pro 并于当晚在中国开售，定价 2,799 元（约 419 美元）。该产品属于无显示的相机/音频 AI 眼镜，搭载骁龙 AR1+ Gen 1、4GB 内存、64GB 存储、IP55 防护、4K 视频拍摄与开放式扬声器。其硬件亮点在于鼻托内嵌两颗微型红外摄像头：一方面为支付宝「看一下支付」增加虹膜核验，另一方面让小爱同学能够感知佩戴者的注视目标。提供方形与较小半圆形两种镜框，深度绑定小米 HyperOS 3 生态（可控制手机、手表、家电与汽车，视频通话与直播第一视角相机仅限指定小米/REDMI 手机与平板，非 Android XR 设备）。按本页分类它仍属相机 AI 眼镜而非显示/AR 眼镜，但在无屏形态中引入眼动感知，对第一人称情境 AI 具有重要意义。"
+      },
+      "key_points": [
+        {
+          "en": "On sale in China at 2,799 yuan: no display, Snapdragon AR1+ Gen 1, 4GB/64GB, IP55, and 4K video.",
+          "zh": "售价 2,799 元，无屏，骁龙 AR1+ Gen 1 与 4K 拍摄。"
+        },
+        {
+          "en": "Two IR cameras in the nose pads enable Alipay iris verification and gaze-aware Xiao Ai assistance.",
+          "zh": "鼻托双红外相机支持虹膜支付与注视感知交互。"
+        },
+        {
+          "en": "Tied to Xiaomi’s HyperOS 3 ecosystem rather than Android XR; shows gaze sensing reaching non-display AI glasses.",
+          "zh": "绑定小米 HyperOS 3；眼动感知首次进入无屏眼镜。"
+        }
+      ],
+      "url": "https://vr.org/articles/xiaomi-ai-glasses-pro-2799-yuan-4k-video-eye-tracking-nose-pads-2026",
+      "source": {
+        "en": "VR.org, 10 Dec 2026",
+        "zh": "VR.org，2026 年 12 月 10 日"
+      },
+      "tags": [
+        "ai-glasses-camera"
+      ],
+      "cover": "assets/xr/xiaomi-ai-glasses-pro-2026.jpg",
+      "cover_alt": {
+        "en": "Xiaomi AI Glasses Pro frame featuring nose-pad infrared cameras.",
+        "zh": "小米 AI 眼镜 Pro 镜框及鼻托红外眼动模块。"
+      },
+      "cover_credit": {
+        "en": "Image: Xiaomi via VR.org, 10 December 2026.",
+        "zh": "图片：小米（经由 VR.org），2026 年 12 月 10 日。"
+      }
+    },
+    {
       "id": "google-intelligent-eyewear-on-sale",
       "date": "2026-12-10",
       "date_display": {

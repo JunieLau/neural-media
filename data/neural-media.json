@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-10",
+    "last_updated": "2026-12-20",
     "launched": "2026-10-21",
     "timezone": "UTC+8",
     "note": {
@@ -4558,6 +4558,142 @@
         "zh": "新闻：脑机接口与 AI 的交汇（2024–2026）"
       },
       "entries": [
+        {
+          "date": "2026-12-20",
+          "date_display": {
+            "en": "20 Dec 2026 (19 Dec 18:35 UTC = 20 Dec 02:35 UTC+8)",
+            "zh": "2026 年 12 月 20 日（世界时 12 月 19 日 18:35，北京时间 12 月 20 日 02:35）"
+          },
+          "marks": [
+            "industry",
+            "context"
+          ],
+          "title": {
+            "en": "Neuralink debuts the Telepathy user interface for mind control of computers and phones",
+            "zh": "Neuralink 首次公开 Telepathy 用户界面：以意念操控电脑与手机"
+          },
+          "line": {
+            "en": "On 19 December 2026 UTC (20 December UTC+8), Neuralink President DJ Seo posted a 65-second public demonstration of the Telepathy user interface (“Telepathy user interface. You’re in control.”), reposted by @neuralink. According to coverage of the release, the Link App is now used across more than 30 clinical-trial participants and walks users through wireless pairing, real-time neural-spike visualization, and a fast calibration step using imagined hand movements with a translucent hand model and colored feedback bars. Users can customize cursor speed and click sensitivity—mapping index finger imagery to left-click, middle finger to drag, and ring finger to scroll—for everyday webpage scrolling and on-screen keyboard input on computers and phones. Why it matters for neural media (wider context): it turns an investigational motor implant into an everyday consumer-style human–computer interface layer, showing how cortical signals are being packaged into standard OS pointer and input primitives.",
+            "zh": "世界时 2026 年 12 月 19 日（北京时间 12 月 20 日），Neuralink 总裁 DJ Seo 发布了一段约 65 秒的公开演示视频，首次展示其首款脑机接口产品 Telepathy 的用户界面（Link App），并由 @neuralink 转发。报道称，该系统目前已植入超过 30 名临床试验受试者，界面包含无线配对、神经脉冲实时可视化，以及借助半透明手部模型与彩色反馈条完成的快速校准流程——通过想象手指动作即可在数分钟内进入可用状态（食指映射左键、中指拖拽、无名指滚动），并支持自定义光标速度与点击灵敏度，实现日常网页浏览和屏幕键盘输入。对神经媒体的意义（相关背景）：它展示了侵入式运动脑机接口如何被封装为接近消费级操作系统的日常交互层，将皮层信号转化为标准的指针与输入原语。"
+          },
+          "key_points": [
+            {
+              "en": "DJ Seo debuted a 65-second demo of Neuralink’s Link App / Telepathy UI for mind control of computers and phones.",
+              "zh": "DJ Seo 公开 Telepathy 界面，演示意念操控电脑与手机。"
+            },
+            {
+              "en": "Implanted in 30+ trial participants; calibrates in minutes via imagined hand movements (click, drag, scroll).",
+              "zh": "已植入超 30 人，想象手指动作数分钟即可完成校准。"
+            },
+            {
+              "en": "Wider context: packages cortical motor signals into a minimalist everyday OS interface layer.",
+              "zh": "相关背景：将皮层运动信号封装为极简的日常操作系统交互层。"
+            }
+          ],
+          "url": "https://x.com/neuralink/status/2134357074700288161",
+          "links": [
+            {
+              "url": "https://www.neurabc.com/neuralink-debuts-telepathy-user-interface-enabling-mind-control-of-computer-and-phone/",
+              "label": {
+                "en": "NeuraBC report (20 Dec 2026)",
+                "zh": "NeuraBC 报道（2026 年 12 月 20 日）"
+              }
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "date_display": {
+            "en": "17 Dec 2026 (15:27 UTC = 23:27 UTC+8)",
+            "zh": "2026 年 12 月 17 日（世界时 15:27，北京时间 23:27）"
+          },
+          "marks": [
+            "industry",
+            "law"
+          ],
+          "title": {
+            "en": "FDA removes wheelchair-dependency requirement for Paradromics’ Connexus BCI speech trial",
+            "zh": "FDA 批准放宽 Paradromics Connexus 脑机接口临床试验准入：取消轮椅依赖要求"
+          },
+          "line": {
+            "en": "On 17 December 2026, Paradromics announced that the U.S. FDA approved an amendment to its Connect-One Early Feasibility Study protocol for the Connexus Brain-Computer Interface. The revision removes the requirement that participants must be wheelchair dependent or carry a clinical diagnosis of tetraplegia or tetraparesis, and refines speech-impairment assessment around intelligible conversational communication. Once implemented with IRBs and clinical sites, people who can still walk but live with severe speech and upper-limb impairments—such as many stroke survivors and people with ALS—may qualify. Paradromics notes that nearly 10 million Americans were living with the effects of stroke in 2020 and that clinical studies found 27% of assessed stroke survivors still had motor speech disorder (dysarthria) three months post-stroke while fewer than 10% of older stroke survivors used a wheelchair outdoors. Why it matters for neural media: loosening clinical trial gates from total paralysis toward speech restoration broadens who can realistically use high-data-rate neural communication interfaces.",
+            "zh": "2026 年 12 月 17 日，脑机接口公司 Paradromics 宣布，美国 FDA 已批准其 Connexus 脑机接口 Connect-One 早期可行性临床研究的方案修订：取消受试者必须依赖轮椅及具备四肢瘫痪/轻瘫临床诊断的要求，并将言语障碍评估聚焦于日常对话的可理解度。待伦理委员会（IRB）与临床中心落地后，仍能行走但存在严重言语与上肢障碍的患者（如大量中风幸存者与渐冻症患者）也可纳入筛选。Paradromics 援引临床数据指出，中风后三个月仍有 27% 受评者存在构音障碍，而老年中风幸存者中户外使用轮椅者不足 10%。对神经媒体的意义：临床门槛从完全瘫痪向言语恢复拓宽，标志着高通量神经通信接口正走向更广泛的现实人群。"
+          },
+          "key_points": [
+            {
+              "en": "FDA amended Paradromics’ Connect-One BCI study to remove wheelchair-dependency and tetraplegia requirements.",
+              "zh": "FDA 修订 Paradromics 临床方案，取消轮椅依赖要求。"
+            },
+            {
+              "en": "Opens speech-restoration BCI eligibility to people who can still walk but have severe speech and upper-limb impairments.",
+              "zh": "使仍能行走但存在严重言语与上肢障碍的中风及渐冻症患者有机会入组。"
+            },
+            {
+              "en": "Signals regulatory movement toward broader clinical populations for high-data-rate neural speech interfaces.",
+              "zh": "反映监管层面正推动高通量神经言语接口覆盖更广泛的临床人群。"
+            }
+          ],
+          "url": "https://paradromics.com/news/paradromics-receives-fda-approval-to-remove-wheelchair-dependency-requirement-for-connexus-brain-computer-interface-clinical-study/",
+          "links": [
+            {
+              "url": "https://x.com/paradromics/status/2133584811818156160",
+              "label": {
+                "en": "Paradromics on X",
+                "zh": "Paradromics X 帖文"
+              }
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "date_display": {
+            "en": "16 Dec 2026 (15:21 UTC = 23:21 UTC+8)",
+            "zh": "2026 年 12 月 16 日（世界时 15:21，北京时间 23:21）"
+          },
+          "marks": [
+            "research",
+            "theory"
+          ],
+          "title": {
+            "en": "Nature Neuroscience: Generative causal testing uses LLMs to explain brain regions and write stories that drive them",
+            "zh": "《Nature Neuroscience》：生成式因果检验用大语言模型解释脑区选择性并生成故事反向驱动脑区"
+          },
+          "line": {
+            "en": "Published open-access in Nature Neuroscience on 16 December 2026 (Richard J. Antonello, Chandan Singh, Shailee Jain, Aliyah Hsu, Sihang Guo, Jianfeng Gao, Bin Yu, Alexander G. Huth), “Generative causal testing bridges data-driven models and scientific theories in language neuroscience” addresses the opacity of LLM-based fMRI encoding models. The team’s Generative Causal Testing (GCT) framework uses interpretability methods to distill high-dimensional predictive brain models into concise English descriptions of what activates individual voxels and cortical regions of interest (including newly identified micro-ROIs in prefrontal cortex), and then validates those hypotheses causally by having LLMs generate new stories designed to selectively drive those brain regions in follow-up fMRI experiments. Why it matters for neural media: whereas decoders read media out of brain activity, GCT closes the loop in the opposite direction—turning neural encoding models into generative language prompts that steer targeted cortical responses.",
+            "zh": "2026 年 12 月 16 日发表于《Nature Neuroscience》的开放获取论文（Richard J. Antonello、Chandan Singh、Alexander G. Huth、Bin Yu 等人）提出「生成式因果检验」（Generative Causal Testing, GCT）框架，旨在破解基于大语言模型的 fMRI 脑编码模型黑箱问题。研究者利用机器学习可解释性方法，将高维预测模型提炼为简明的自然语言描述，指出哪些语义特征会激活特定体素或皮层兴趣区（包括前额叶新发现的微区域），随后再由 LLM 依据这些描述生成全新的故事，在后续 fMRI 实验中因果验证这些故事能否精准驱动对应脑区。对神经媒体的意义：如果说解码器是从脑活动「读出」媒体，GCT 则在相反方向上闭环——用生成式语言反向精准驱动特定皮层响应。"
+          },
+          "key_points": [
+            {
+              "en": "GCT translates opaque LLM-based fMRI encoding models into concise English explanations of cortical selectivity.",
+              "zh": "GCT 将黑箱脑编码模型转为简明英文，解释脑区选择性。"
+            },
+            {
+              "en": "LLMs then generate new stories to causally drive those exact brain regions in follow-up fMRI experiments.",
+              "zh": "随后由 LLM 生成新故事，在后续 fMRI 实验中因果验证并精准驱动对应脑区。"
+            },
+            {
+              "en": "Closes the neural-media loop in reverse: from brain-encoding models to targeted generative media.",
+              "zh": "反向闭合神经媒体回路：从脑编码模型通向可定向驱动皮层反应的生成式媒体。"
+            }
+          ],
+          "url": "https://www.nature.com/articles/s41593-026-02526-3",
+          "links": [
+            {
+              "url": "https://neurorj.com/demos/gct/",
+              "label": {
+                "en": "Interactive tutorial",
+                "zh": "交互式演示教程"
+              }
+            },
+            {
+              "url": "https://x.com/NeuroRJ/status/2133221085382676613",
+              "label": {
+                "en": "Author thread on X (@NeuroRJ)",
+                "zh": "作者 X 帖文（@NeuroRJ）"
+              }
+            }
+          ]
+        },
         {
           "date": "2026-12-10",
           "date_display": {
