@@ -7,7 +7,7 @@
     "en": "Calendar",
     "zh": "日程"
   },
-  "checked": "2026-12-20",
+  "checked": "2026-12-30",
   "lead": {
     "en": "Festivals, open calls, markets and talks around XR, immersive documentary, volumetric media, WebXR and world models. Dates, places, fees and formats come from official pages. Where a fee, a venue or a clock time was not published, the card says not listed.",
     "zh": "与 XR、沉浸纪录片、体积影像、WebXR 和世界模型相关的影展、公开征集、市场与分享。日期、地点、费用和参与方式来自官方页面。费用、场地或钟点若未公布，卡片会写明未公布。"
@@ -156,148 +156,6 @@
       "blurb": {
         "en": "TiDF’s Immersive: All Around Cinema competition is open until 8 January 2027. Completed XR, AR and VR works can be submitted free of charge.",
         "zh": "TiDF 的 Immersive: All Around Cinema 竞赛征集至 2027 年 1 月 8 日。已完成的 XR、AR、VR 作品可免费提交。"
-      }
-    },
-    {
-      "id": "newimages-2027-open-calls-xr-development-market",
-      "start": "2026-09-04",
-      "end": "2026-12-22",
-      "status": "open-call",
-      "format": "in-person",
-      "format_en": "in-person",
-      "format_zh": "线下",
-      "format_notes": {
-        "en": "Applications are submitted online. The Market itself is part of in-person Industry Days in Paris. No live online attendance option for the meetings is listed. Accreditation passes later mention year-round online workshops as a membership perk, which is not the same as attending the Market remotely.",
-        "zh": "申请在线上提交。市场活动本身属于巴黎现场 Industry Days。官方未写可线上参加会谈。证件说明中的全年线上工作坊是会员福利，不等于远程参加市场。"
-      },
-      "title": {
-        "en": "NewImages Festival 2027 — Open Calls, including XR Development Market",
-        "zh": "NewImages Festival 2027 公开征集（含 XR 开发市场）"
-      },
-      "summary": {
-        "en": "NewImages, an independent French nonprofit, is accepting submissions for its 2027 Paris edition from 4 September to 22 December 2026. The XR Development Market is for immersive projects still in development: selected teams get four days of curated one-to-one meetings with producers, distributors, cultural institutions, exhibitors and funding bodies, plus eligibility for a 1,000 EUR Best Project Award and two complimentary festival accreditations. Parallel calls cover completed works (XR, Fulldome, Virtual Worlds competitions; Immersive Art Fair) and technology partners.",
-        "zh": "法国独立非营利机构 NewImages 正为 2027 年巴黎影展征集项目，时间是 2026 年 9 月 4 日至 12 月 22 日。XR 开发市场面向仍在开发中的沉浸项目：入选团队将获得为期四天、经撮合的一对一会谈，对象包括制片、发行、文化机构、展映方与资方，并有机会角逐 1,000 欧元最佳项目奖，另获两张影展证件。同期还有已完成作品竞赛（XR、Fulldome、Virtual Worlds）、Immersive Art Fair 以及 XR Partners。"
-      },
-      "key_points": [
-        {
-          "en": "Early Bird 10 December 2026; final deadline 22 December 2026.",
-          "zh": "早鸟截止 2026 年 12 月 10 日；最终截止 2026 年 12 月 22 日。"
-        },
-        {
-          "en": "XR Development Market is for projects in development, not only finished works; apply at newimages.art/application/industry-days.",
-          "zh": "XR 开发市场面向开发中的项目，不必等作品全部做完；申请入口：newimages.art/application/industry-days。"
-        },
-        {
-          "en": "Selected teams receive four days of 1-on-1 meetings during Industry Days, 20-23 April 2027.",
-          "zh": "入选团队在 2027 年 4 月 20-23 日 Industry Days 获得四天一对一会谈。"
-        }
-      ],
-      "location": {
-        "en": "Submission is online. If selected for the XR Development Market, meetings take place in person during Industry Days at the Centre des congrès de la Villette (level -1, inside Cité des sciences et de l'industrie), 30 avenue Corentin Cariou, 75019 Paris, France.",
-        "zh": "投递在线上完成。若入选 XR 开发市场，一对一会谈在巴黎 Industry Days 现场举行：Centre des congrès de la Villette（Cité des sciences et de l'industrie 内 -1 层），30 avenue Corentin Cariou, 75019 Paris。"
-      },
-      "fee": {
-        "en": "XR Development Market, Immersive Art Fair and XR Partners: 50 EUR Early Bird / 75 EUR Last Call (submission fees). XR Competition and Fulldome Competition: Early Bird 75 EUR, or 45 EUR Individual Talent; Last Call 100 EUR, or 60 EUR Individual Talent. Virtual Worlds Competition: free submissions. Industry Sessions: fee not listed on the calls page. These are submission fees, not festival accreditation prices.",
-        "zh": "XR 开发市场、沉浸艺术博览会、XR Partners：早鸟 50 欧元 / 截止轮 75 欧元（报名费）。XR 竞赛与 Fulldome 竞赛：早鸟 75 欧元（Individual Talent 45 欧元），截止轮 100 欧元（Individual Talent 60 欧元）。Virtual Worlds 竞赛免费提交。Industry Sessions 报名费在征集页未列出。以上是作品提交费，不是观展证件价格。"
-      },
-      "official_url": "https://www.newimages.art/calls-for-projects",
-      "links": [
-        {
-          "url": "https://www.newimages.art/calls-for-projects",
-          "label": {
-            "en": "Calls for projects",
-            "zh": "公开征集"
-          },
-          "role": "official"
-        },
-        {
-          "url": "https://www.newimages.art/application/industry-days",
-          "label": {
-            "en": "Apply: Industry Days / XR Development Market",
-            "zh": "申请：Industry Days / XR 开发市场"
-          },
-          "role": "apply"
-        },
-        {
-          "url": "https://www.newimages.art/application/competitions",
-          "label": {
-            "en": "Apply: competitions",
-            "zh": "申请：竞赛单元"
-          },
-          "role": "apply"
-        },
-        {
-          "url": "https://www.newimages.art/newimages-festival-2027",
-          "label": {
-            "en": "2027 festival",
-            "zh": "2027 影展"
-          },
-          "role": "info"
-        },
-        {
-          "url": "https://www.b2match.com/e/newimages2027",
-          "label": {
-            "en": "B2Match",
-            "zh": "B2Match"
-          },
-          "role": "info"
-        }
-      ],
-      "times_published": {
-        "en": "Application deadlines are calendar dates; no clock time is published on the calls page for the 10 / 22 December cutoffs.",
-        "zh": "申请截止按日历日公布；征集页没有为 12 月 10 日 / 22 日写出钟点。"
-      },
-      "display_times": {
-        "en": "Deadlines are published as calendar dates, with no clock or timezone, so they are not converted to a UTC+8 clock time. Industry Days for selected projects are 20–23 Apr 2027 in Paris.",
-        "zh": "截止日期按日历日公布，未写具体钟点或时区，故不换算到 UTC+8 的钟点。入选后的 Industry Days 为 2027 年 4 月 20–23 日（巴黎）。"
-      },
-      "source_timezone": {
-        "en": "Not stated on the calls page (festival is in Paris).",
-        "zh": "征集页未写明时区（影展在巴黎）。"
-      },
-      "tags": [
-        "xr",
-        "festival",
-        "market",
-        "call-for-projects",
-        "immersive"
-      ],
-      "dates_note": {
-        "en": "Calls opened 4 September 2026. Early Bird deadline 10 December 2026; Last Call deadline 22 December 2026. Selected XR Development Market projects then attend Industry Days, 20–23 April 2027, in Paris.",
-        "zh": "征集于 2026 年 9 月 4 日开放。早鸟截止 2026 年 12 月 10 日；最终截止 2026 年 12 月 22 日。入选 XR 开发市场的项目随后参加 2027 年 4 月 20–23 日巴黎 Industry Days。"
-      },
-      "curator_notes": {
-        "en": "User note (not a sourced fee or rule): this market is aimed at projects still in development; selected teams get 1-on-1 meetings with co-producers, exhibitors and funders; you do not have to wait until the work is finished. This matches the official description.",
-        "zh": "策展附注（用户说明，非正式价目）：面向开发中的项目，入选后会安排与联合制片方、展映机构及资方的一对一会谈，不必等整部作品做完。这与官方表述一致。"
-      },
-      "image": {
-        "file": "assets/events/newimages-calls-hero.jpg",
-        "kind": "photo",
-        "alt": {
-          "en": "Hero image from the NewImages calls-for-projects page.",
-          "zh": "NewImages 公开征集页的主图。"
-        },
-        "credit": {
-          "en": "NewImages Festival official website (calls-for-projects hero).",
-          "zh": "NewImages Festival 官网（公开征集页主图）。"
-        },
-        "source_url": "https://images.prismic.io/newimages-website/Y5_CmdI6NcewUviT_DSC09391.JPG?auto=format,compress&w=2400"
-      },
-      "face_when": {
-        "en": "4 Sep–22 Dec 2026",
-        "zh": "9月4日–12月22日"
-      },
-      "face_place": {
-        "en": "Paris",
-        "zh": "巴黎"
-      },
-      "face_fee": {
-        "en": "from 50 EUR",
-        "zh": "50 欧元起"
-      },
-      "blurb": {
-        "en": "NewImages is open for 2027 submissions until 22 December 2026. The XR Development Market is for projects still in development, with four days of one-to-one meetings in Paris.",
-        "zh": "NewImages 正在征集 2027 年项目，截止 12 月 22 日。XR 开发市场面向仍在开发的作品，入选后在巴黎有四天一对一会谈。"
       }
     },
     {
@@ -640,6 +498,115 @@
       }
     },
     {
+      "id": "genxr-reel-2027-open-call",
+      "start": "2026-12-20",
+      "end": "2027-01-10",
+      "status": "open-call",
+      "format": "in-person",
+      "format_en": "in-person",
+      "format_zh": "线下",
+      "format_notes": {
+        "en": "Submissions are online. Finalists are showcased in person at IIT Madras on 22 January 2027. The call page does not list an online attendance option for the showcase.",
+        "zh": "投稿在线上完成。入围作品于 2027 年 1 月 22 日在印度理工学院马德拉斯分校现场展映。征集页未列出该展映的线上参加方式。"
+      },
+      "title": {
+        "en": "GenXR Reel 2027 — GenAI and spatial filmmaking call for entries",
+        "zh": "GenXR Reel 2027：生成式 AI 与空间电影公开征集"
+      },
+      "summary": {
+        "en": "The eXperiential Technology Innovation Centre (XTIC) at IIT Madras opened a call on 20 December 2026 for GenXR Reel: GenAI & Spatial Filmmaking Festival and Competition, part of the International XR Symposium 2027. Individuals or teams of up to four may submit AI-generated or AI-assisted short films of up to two minutes, including credits, or immersive works using 360° video, Gaussian splatting or NeRF, volumetric or photogrammetry scenes, WebXR, location-based AR, or Cardboard and smartphone VR. Entries should address social issues in India, such as education, healthcare, accessibility, livelihoods, sustainability or social inclusion. Participants must declare the generative-AI tools, models and workflows used, and state the tools and approximate costs; affordable, open or smartphone-based workflows are especially valued. Judging is storytelling and originality (30), social relevance and impact (25), creative use of generative AI (20), audiovisual quality (15), and a frugal, reproducible workflow (10). The submission deadline is 10 January 2027. Finalists are announced on 15 January. The showcase and awards are on 22 January 2027 at TTJ Auditorium, IIT Madras. The page says the Google Forms registration link was coming soon, and that the video submission link would be provided by 31 December 2026.",
+        "zh": "印度理工学院马德拉斯分校的体验技术创新中心（XTIC）于 2026 年 12 月 20 日开放 GenXR Reel：生成式 AI 与空间电影节及竞赛征集，它是 2027 年国际 XR 研讨会的一部分。个人或最多四人的团队可提交不超过两分钟（含片尾字幕）的 AI 生成或 AI 辅助短片，或使用 360° 视频、高斯泼溅或 NeRF、体积影像或摄影测量场景、WebXR、基于地点的 AR，以及 Cardboard 与手机 VR 的沉浸作品。作品应讨论印度的社会议题，例如教育、医疗、无障碍、生计、可持续或社会包容。参与者须申报所用的生成式 AI 工具、模型和工作流，并说明工具和大致成本；使用可负担、开源或手机完成的流程会特别受到重视。评分包括叙事与原创性（30）、社会相关性与影响（25）、生成式 AI 的创造性使用（20）、视听质量（15），以及低成本且可复现的工作流（10）。投稿截止 2027 年 1 月 10 日，入围名单 1 月 15 日公布。展映与颁奖于 2027 年 1 月 22 日在 IIT Madras 的 TTJ Auditorium 举行。页面写明 Google 表单报名链接即将公布，视频提交链接将在 2026 年 12 月 31 日前提供。"
+      },
+      "key_points": [
+        {
+          "en": "Call opened 20 Dec 2026; submissions close 10 Jan 2027.",
+          "zh": "征集2026年12月20日开放，2027年1月10日截止。"
+        },
+        {
+          "en": "Short films up to two minutes, or immersive XR works, about social issues in India.",
+          "zh": "可投两分钟以内短片或沉浸式 XR 作品，主题为印度社会议题。"
+        },
+        {
+          "en": "Finalists are shown in person at IIT Madras on 22 Jan 2027. Fee not listed.",
+          "zh": "入围作品2027年1月22日在IIT Madras现场展映。费用未公布。"
+        }
+      ],
+      "location": {
+        "en": "Submission is online. The finalist showcase and awards are listed at TTJ Auditorium, IIT Madras, Chennai, India, on 22 January 2027.",
+        "zh": "投稿在线上完成。入围展映与颁奖列于 2027 年 1 月 22 日，地点为印度金奈 IIT Madras 的 TTJ Auditorium。"
+      },
+      "fee": {
+        "en": "Not listed on the official call page.",
+        "zh": "官方征集页未公布。"
+      },
+      "official_url": "https://xtic.org/xr-symposium/genxr-reel/",
+      "links": [
+        {
+          "url": "https://xtic.org/xr-symposium/genxr-reel/",
+          "label": {
+            "en": "Official call page",
+            "zh": "官方征集页"
+          },
+          "role": "official"
+        },
+        {
+          "url": "https://xtic.org/xr-symposium/",
+          "label": {
+            "en": "International XR Symposium 2027",
+            "zh": "2027 国际 XR 研讨会"
+          },
+          "role": "info"
+        }
+      ],
+      "times_published": {
+        "en": "Call opens 20 December 2026. Submission deadline 10 January 2027. Finalists announced 15 January 2027. Showcase 22 January 2027. No clock times are published.",
+        "zh": "征集于 2026 年 12 月 20 日开放，投稿截止 2027 年 1 月 10 日，入围名单 2027 年 1 月 15 日公布，展映为 2027 年 1 月 22 日。未公布钟点。"
+      },
+      "display_times": {
+        "en": "Deadlines are calendar dates with no clock or timezone, so they are not converted to a UTC+8 clock time. Showcase: 22 Jan 2027 in India (IST, UTC+5:30).",
+        "zh": "截止日期按日历日公布，未写钟点或时区，故不换算 UTC+8 钟点。展映：2027 年 1 月 22 日，印度（IST，UTC+5:30）。"
+      },
+      "source_timezone": {
+        "en": "Not stated on the call page (event is in India, IST, UTC+5:30).",
+        "zh": "征集页未写明时区（活动在印度，IST，UTC+5:30）。"
+      },
+      "tags": [
+        "xr",
+        "festival",
+        "call-for-projects",
+        "ai-film"
+      ],
+      "image": {
+        "file": "assets/events/xtic-genxr-reel-2027.png",
+        "kind": "logo",
+        "alt": {
+          "en": "XTIC logo on a headset-shaped graphic, from the XTIC website.",
+          "zh": "XTIC 网站上的标志，置于头显形状的图形中。"
+        },
+        "credit": {
+          "en": "XTIC, IIT Madras official website.",
+          "zh": "IIT Madras XTIC 官方网站。"
+        },
+        "source_url": "https://xtic.org/wp-content/uploads/2024/10/XTIC-1-1-1024x576.png"
+      },
+      "face_when": {
+        "en": "Deadline 10 Jan 2027",
+        "zh": "截止 1月10日"
+      },
+      "face_place": {
+        "en": "IIT Madras",
+        "zh": "IIT Madras"
+      },
+      "face_fee": {
+        "en": "Not listed",
+        "zh": "未公布"
+      },
+      "blurb": {
+        "en": "IIT Madras XTIC is accepting AI short films and immersive XR stories about social issues in India until 10 January 2027.",
+        "zh": "IIT Madras 的 XTIC 正在征集关于印度社会议题的 AI 短片和沉浸式 XR 故事，截止 2027 年 1 月 10 日。"
+      }
+    },
+    {
       "id": "ces-2027-las-vegas",
       "start": "2027-01-06",
       "end": "2027-01-09",
@@ -848,6 +815,113 @@
       "blurb": {
         "en": "New Frontier returns at Sundance 2027 in Boulder, based at the Dairy Arts Center. Daily hours and the lineup are not published yet.",
         "zh": "New Frontier 随 2027 圣丹斯在博尔德回归，主场地是 Dairy Arts Center。每日钟点与片单尚未公布。"
+      }
+    },
+    {
+      "id": "international-xr-symposium-2027-iit-madras",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "status": "upcoming",
+      "format": "in-person",
+      "format_en": "in-person",
+      "format_zh": "线下",
+      "format_notes": {
+        "en": "The official page lists the symposium at CLT, IIT Madras. It does not list an online attendance option.",
+        "zh": "官方页面写明研讨会在 IIT Madras 的 CLT 举行。未列出线上参加方式。"
+      },
+      "title": {
+        "en": "International XR Symposium 2027 — XR for the Global South, IIT Madras",
+        "zh": "2027 国际 XR 研讨会：面向全球南方的 XR，IIT Madras"
+      },
+      "summary": {
+        "en": "XTIC at IIT Madras will host the second International XR Symposium on 22 January 2027, at CLT, IIT Madras. The page describes it as the XR Symposium for the Global South, focused on frugal hardware and software for VR, AR, MR and haptics. It brings together researchers, industry, startups, educators and policymakers through talks, demonstrations and discussions, with emphasis on affordable, scalable and context-aware XR. The first edition was held on 28 November 2025. GenXR Reel, the GenAI and spatial filmmaking challenge, is part of the symposium; its finalist showcase is also on 22 January, listed at TTJ Auditorium.",
+        "zh": "IIT Madras 的 XTIC 将于 2027 年 1 月 22 日举办第二届国际 XR 研讨会，地点为 IIT Madras 的 CLT。页面称其为面向全球南方的 XR 研讨会，关注 VR、AR、MR 与触觉技术中低成本的硬件和软件方案。活动通过演讲、演示和讨论，汇集研究者、产业、初创公司、教育者和政策制定者，强调可负担、可扩展并贴合当地情境的 XR。第一届于 2025 年 11 月 28 日举行。生成式 AI 与空间电影挑战 GenXR Reel 是研讨会的一部分；其入围展映也在 1 月 22 日，地点列为 TTJ Auditorium。"
+      },
+      "key_points": [
+        {
+          "en": "22 January 2027 at CLT, IIT Madras; second edition of the symposium.",
+          "zh": "2027年1月22日在IIT Madras举行，为第二届。"
+        },
+        {
+          "en": "Focuses on frugal, accessible VR, AR, MR and haptics for the Global South.",
+          "zh": "聚焦面向全球南方、低成本且可及的 VR、AR、MR 与触觉技术。"
+        },
+        {
+          "en": "Includes the GenXR Reel showcase. Fee and clock time are not listed.",
+          "zh": "包含 GenXR Reel 展映。费用和钟点未公布。"
+        }
+      ],
+      "location": {
+        "en": "CLT, IIT Madras, Chennai, India. GenXR Reel’s showcase is separately listed at TTJ Auditorium, IIT Madras.",
+        "zh": "印度金奈 IIT Madras 的 CLT。GenXR Reel 展映另行写在 IIT Madras 的 TTJ Auditorium。"
+      },
+      "fee": {
+        "en": "Not listed on the official symposium page.",
+        "zh": "官方研讨会页面未公布。"
+      },
+      "official_url": "https://xtic.org/xr-symposium/",
+      "links": [
+        {
+          "url": "https://xtic.org/xr-symposium/",
+          "label": {
+            "en": "Official symposium page",
+            "zh": "官方研讨会页面"
+          },
+          "role": "official"
+        },
+        {
+          "url": "https://xtic.org/xr-symposium/genxr-reel/",
+          "label": {
+            "en": "GenXR Reel call",
+            "zh": "GenXR Reel 征集"
+          },
+          "role": "info"
+        }
+      ],
+      "times_published": {
+        "en": "22 January 2027. No clock time is published on the symposium page.",
+        "zh": "2027 年 1 月 22 日。研讨会页面未公布钟点。"
+      },
+      "display_times": {
+        "en": "22 Jan 2027, India (IST, UTC+5:30). No clock time published, so no UTC+8 clock conversion.",
+        "zh": "2027 年 1 月 22 日，印度（IST，UTC+5:30）。未公布钟点，故不做 UTC+8 钟点换算。"
+      },
+      "source_timezone": {
+        "en": "Not stated as a timezone label; the venue is in India (IST, UTC+5:30).",
+        "zh": "页面未标注时区名称；场地在印度（IST，UTC+5:30）。"
+      },
+      "tags": [
+        "xr",
+        "conference"
+      ],
+      "image": {
+        "file": "assets/events/xtic-genxr-reel-2027.png",
+        "kind": "logo",
+        "alt": {
+          "en": "XTIC logo on a headset-shaped graphic, from the XTIC website.",
+          "zh": "XTIC 网站上的标志，置于头显形状的图形中。"
+        },
+        "credit": {
+          "en": "XTIC, IIT Madras official website.",
+          "zh": "IIT Madras XTIC 官方网站。"
+        },
+        "source_url": "https://xtic.org/wp-content/uploads/2024/10/XTIC-1-1-1024x576.png"
+      },
+      "face_when": {
+        "en": "22 Jan 2027",
+        "zh": "1月22日"
+      },
+      "face_place": {
+        "en": "IIT Madras",
+        "zh": "IIT Madras"
+      },
+      "face_fee": {
+        "en": "Not listed",
+        "zh": "未公布"
+      },
+      "blurb": {
+        "en": "XTIC’s second International XR Symposium, on 22 January 2027 at IIT Madras, focuses on affordable XR for the Global South.",
+        "zh": "XTIC 第二届国际 XR 研讨会于 2027 年 1 月 22 日在 IIT Madras 举行，关注面向全球南方的可负担 XR。"
       }
     },
     {

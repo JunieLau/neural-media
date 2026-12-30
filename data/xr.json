@@ -263,6 +263,197 @@
   "featured": "meta-vr-glasses",
   "entries": [
     {
+      "id": "samsung-display-everysight-rgb-oledos-ar-2026",
+      "date": "2026-12-29",
+      "date_display": {
+        "en": "29 Dec 2026",
+        "zh": "2026 年 12 月 29 日"
+      },
+      "title": {
+        "en": "Samsung Display and Everysight agree to combine an RGB OLEDoS panel with optics that do not use a waveguide",
+        "zh": "三星显示与 Everysight 合作：把 RGB OLEDoS 面板与不用波导的光学方案做成一体"
+      },
+      "summary": {
+        "en": "On 29 December 2026, VR.org reported an agreement announced that day between Samsung Display and Everysight. Samsung Display’s RGB OLEDoS panel, which places red, green and blue OLED pixels directly on a silicon wafer, is to be paired with Everysight’s projection optics, whose lenses contain no waveguide. The companies say they will jointly develop and market a single unit made of both, test it in Everysight’s Maverick AI glasses, and unveil a prototype in the first half of 2027. Samsung Display calls it the first such deal it has signed with an AR glasses company. It is a memorandum of understanding, with no price, volume or finished product named. Most see-through AR glasses carry the picture through a waveguide, a thin plate that VR.org, citing OLED-Info, says passes only around 1 percent of the light. Everysight’s BEAM design leaves that plate out: a small projector near the nose throws the image onto the inner surface of the lens, which returns it to the eye, and the company claims more than 20 times the efficiency of a waveguide. For first-person media, the deal is about making a colour AR image bright enough outdoors without the usual waveguide loss.",
+        "zh": "2026 年 12 月 29 日，VR.org 报道了三星显示与 Everysight 当天宣布的合作。三星显示的 RGB OLEDoS 面板把红、绿、蓝 OLED 像素直接做在硅晶圆上，将与 Everysight 不含波导的投影光学结合。双方表示将共同开发并推广由两者组成的单一模组，在 Everysight 的 Maverick AI 眼镜中测试，并在 2027 年上半年展示原型。三星显示称，这是它与 AR 眼镜公司签署的第一份此类协议。这是一份谅解备忘录，没有公布价格、产量或成品。多数透视式 AR 眼镜用波导传导画面；VR.org 援引 OLED-Info 称，波导只能透过大约 1% 的光。Everysight 的 BEAM 方案不用这块薄板：靠近鼻梁的小型投影器把图像投到镜片内表面，再反射回眼睛，公司称其效率是波导的 20 倍以上。对第一人称媒体而言，这项合作针对的是彩色 AR 画面如何在户外足够亮，同时避开波导的光损耗。"
+      },
+      "key_points": [
+        {
+          "en": "Samsung Display and Everysight plan one unit combining RGB OLEDoS with non-waveguide optics.",
+          "zh": "双方计划把 RGB OLEDoS 与无波导光学做成一个模组。"
+        },
+        {
+          "en": "A prototype is planned for the first half of 2027, tested in Maverick AI glasses.",
+          "zh": "原型计划于2027年上半年亮相，并在Maverick AI眼镜测试。"
+        },
+        {
+          "en": "It is an MoU: no price, volume or finished product has been named.",
+          "zh": "这是谅解备忘录，未公布价格、产量或成品。"
+        }
+      ],
+      "url": "https://vr.org/articles/samsung-display-everysight-rgb-oledos-beam-ar-glasses",
+      "source": {
+        "en": "VR.org, 29 Dec 2026",
+        "zh": "VR.org，2026 年 12 月 29 日"
+      },
+      "tags": [
+        "ar",
+        "ai-glasses-display"
+      ],
+      "cover": "assets/xr/samsung-display-everysight-ar-2026.jpg",
+      "cover_alt": {
+        "en": "A visitor tries Samsung Display prototype glasses in front of a screen showing a street scene.",
+        "zh": "参观者在显示街景的屏幕前试用三星显示的原型眼镜。"
+      },
+      "cover_credit": {
+        "en": "Image: Samsung Display, via VR.org, 29 December 2026.",
+        "zh": "图片：三星显示（经由 VR.org），2026 年 12 月 29 日。"
+      }
+    },
+    {
+      "id": "meta-glasses-netherlands-sales-ban-2026",
+      "date": "2026-12-24",
+      "date_display": {
+        "en": "24 Dec 2026",
+        "zh": "2026 年 12 月 24 日"
+      },
+      "title": {
+        "en": "Amsterdam court bans sales of Meta smart glasses in the Netherlands",
+        "zh": "阿姆斯特丹法院禁止在荷兰销售 Meta 智能眼镜"
+      },
+      "summary": {
+        "en": "On 24 December 2026 the Amsterdam District Court ruled that Meta acts unlawfully by offering its glasses in the Netherlands without effective safeguards for people around the wearer. The ban took effect at once. VR.org reported that Meta’s Dutch store listed 19 styles from €259, and that by 7:53 p.m. in Amsterdam the order button on those product pages had been replaced with “Stuur me een melding” (“send me a notification”). NOS wrote that, as far as is known, no court had previously stopped sales of camera glasses across an entire country. The order binds Meta Platforms Technologies Ireland and covers models on a list submitted by the claimants, sold under the Meta, Ray-Ban and Oakley names; that list is not public, and it is unclear whether camera-free Ray-Ban Meta Audio is included, although the Dutch store stopped taking orders for those too. Claims against Luxottica were rejected. The ruling is preliminary, and Meta says it will appeal; the ban stays in force meanwhile. Meta told the BBC the decision was based on an incorrect assessment of its products and privacy protections. People who already own a pair may keep wearing them. The judge refused a request to alter glasses already sold so they record only with consent. A separate order says Meta Platforms Ireland may no longer process recordings of people living in the Netherlands without a valid legal basis, which could affect uploads and images sent to Meta AI. The judge accepted that use by blind and low-vision people can be justified, but declined to write an exception, saying it would be too hard to enforce. This follows the Dutch data protection authority’s 19 November advice against buying AI camera glasses.",
+        "zh": "2026 年 12 月 24 日，阿姆斯特丹地区法院裁定，Meta 在荷兰销售其眼镜却没有为佩戴者周围的人提供有效保障，属于违法。禁令立即生效。VR.org 报道，Meta 荷兰网店列出 19 款，起价 259 欧元；到阿姆斯特丹时间晚上 7:53，这些商品页的订购按钮已被换成「Stuur me een melding」（通知我）。NOS 写道，据目前所知，此前没有法院在整个国家范围内禁止销售带摄像头的眼镜。裁定约束在荷兰销售眼镜的 Meta Platforms Technologies Ireland，覆盖原告提交清单上的 Meta、Ray-Ban 和 Oakley 型号；该清单未公开，也不清楚不含摄像头的 Ray-Ban Meta Audio 是否在内，尽管荷兰网店也停止了这些型号的订购。针对镜框制造商 Luxottica 的请求被驳回。这是简易程序中的临时裁定，Meta 表示将上诉；上诉期间禁令仍然有效。Meta 对 BBC 说，该决定基于对其产品和隐私保护的错误评估。已经购买的人仍可继续佩戴。原告曾要求改造已售出的眼镜，使其只有在获得同意时才拍摄，法官拒绝了这一请求。另一项命令称，Meta Platforms Ireland 不得在没有有效法律依据的情况下处理居住在荷兰的人的记录，这可能影响上传，以及发送给 Meta AI 的画面。法官承认盲人和低视力者的使用可以具有正当性，但拒绝写入例外，理由是带例外的禁令难以执行。此事接续荷兰数据保护局 11 月 19 日不建议购买 AI 摄像眼镜的意见。"
+      },
+      "key_points": [
+        {
+          "en": "On 24 Dec 2026 an Amsterdam court banned sales of Meta glasses in the Netherlands.",
+          "zh": "2026年12月24日，阿姆斯特丹法院禁止在荷兰销售Meta眼镜。"
+        },
+        {
+          "en": "Meta’s Dutch store replaced order buttons with a notification signup the same evening.",
+          "zh": "当晚 Meta 荷兰网店把订购按钮换成了到货通知。"
+        },
+        {
+          "en": "Owners may keep wearing existing pairs; Meta says it will appeal.",
+          "zh": "已购买者仍可佩戴；Meta 表示将上诉。"
+        }
+      ],
+      "url": "https://vr.org/articles/meta-glasses-netherlands-sales-ban-dutch-store-19-styles-2026",
+      "source": {
+        "en": "VR.org, reporting the Amsterdam District Court ruling, 24 Dec 2026",
+        "zh": "VR.org（报道阿姆斯特丹地区法院裁定），2026 年 12 月 24 日"
+      },
+      "tags": [
+        "ai-glasses-camera"
+      ],
+      "cover": "assets/xr/meta-glasses-netherlands-sales-ban-2026.jpg",
+      "cover_alt": {
+        "en": "Two people wearing Meta glasses against a dark red background.",
+        "zh": "深红色背景前，两位佩戴 Meta 眼镜的人。"
+      },
+      "cover_credit": {
+        "en": "Image: Meta, via VR.org, 24 December 2026.",
+        "zh": "图片：Meta（经由 VR.org），2026 年 12 月 24 日。"
+      }
+    },
+    {
+      "id": "pico-vibe-lab-us-space-pro-ces-2026",
+      "date": "2026-12-23",
+      "date_display": {
+        "en": "23 Dec 2026",
+        "zh": "2026 年 12 月 23 日"
+      },
+      "title": {
+        "en": "PICO opens release publishing to US developers and sets a CES reveal for Space Pro",
+        "zh": "PICO 向美国开发者开放发布工具，并定于 CES 揭晓 Space Pro"
+      },
+      "summary": {
+        "en": "On 23 December 2026 VR.org reported that PICO had opened a publishing path for US developers and set a CES date for Space Pro. Version 1.0.1 of PICO CLI, released 22 December, lists “Release CLI supports the United States.” The 1.0.0 notes, dated the day Space Pro launched in China, said the tool was not available in the United States. PICO announced on 21 December that a Space Pro event is coming to CES on 6 January 2027, with a livestream on YouTube. The poster says “unveil,” although the headset has been on sale in China since 2 December. PICO’s developer homepage describes Space Pro as launching globally in 2027, while a developer FAQ still says 2026. The CES invitation does not give a sale date, country list or price. Space Pro is the 264-gram headset with the processor and battery in a 390-gram unit on a cable. The US publishing change is about who can submit apps, not about consumer availability.",
+        "zh": "2026 年 12 月 23 日，VR.org 报道 PICO 向美国开发者打开了发布通道，并为 Space Pro 定下 CES 日期。12 月 22 日发布的 PICO CLI 1.0.1 写明「Release CLI supports the United States」。1.0.0 的说明日期是 Space Pro 在中国上市当天，当时写的是该工具在美国不可用。PICO 于 12 月 21 日宣布，Space Pro 活动将于 2027 年 1 月 6 日在 CES 举行，并在 YouTube 直播。海报用了「unveil」（揭晓），尽管这款头显自 12 月 2 日起已在中国销售。PICO 开发者首页称 Space Pro 将于 2027 年全球上市，而开发者常见问题仍写 2026 年。CES 邀请没有给出销售日期、国家名单或价格。Space Pro 是 264 克的头显，处理器和电池放在用线相连的 390 克主机里。美国发布权限的变化针对的是谁能提交应用，而不是消费者能否购买。"
+      },
+      "key_points": [
+        {
+          "en": "PICO CLI 1.0.1, released 22 Dec, says release publishing now supports the United States.",
+          "zh": "12月22日的PICO CLI 1.0.1写明发布工具已支持美国。"
+        },
+        {
+          "en": "PICO set a Space Pro CES event for 6 January 2027, livestreamed on YouTube.",
+          "zh": "PICO定于2027年1月6日在CES发布Space Pro，并直播。"
+        },
+        {
+          "en": "The invitation gives no US sale date, country list or price.",
+          "zh": "邀请没有给出美国销售日期、国家名单或价格。"
+        }
+      ],
+      "url": "https://vr.org/articles/pico-opens-vibe-lab-us-developers-space-pro-ces-2026",
+      "source": {
+        "en": "VR.org, 23 Dec 2026",
+        "zh": "VR.org，2026 年 12 月 23 日"
+      },
+      "tags": [
+        "vr",
+        "platform"
+      ],
+      "cover": "assets/xr/pico-space-pro-ces-vibe-lab-2026.jpg",
+      "cover_alt": {
+        "en": "A hand holding the PICO Space Pro headset against a black background.",
+        "zh": "黑色背景前，一只手托着 PICO Space Pro 头显。"
+      },
+      "cover_credit": {
+        "en": "Image: PICO, via VR.org, 23 December 2026.",
+        "zh": "图片：PICO（经由 VR.org），2026 年 12 月 23 日。"
+      }
+    },
+    {
+      "id": "meta-glasses-app-submissions-verification-2026",
+      "date": "2026-12-21",
+      "date_display": {
+        "en": "21 Dec 2026 (Meta developer post 10 Dec 2026)",
+        "zh": "2026 年 12 月 21 日（Meta 开发者博文为 12 月 10 日）"
+      },
+      "title": {
+        "en": "Meta opens review submissions for AI-glasses apps, with identity checks for developers",
+        "zh": "Meta 开放 AI 眼镜应用送审，开发者须先完成身份核验"
+      },
+      "summary": {
+        "en": "VR.org reported on 21 December 2026 that developers can now submit Wearables Device Access Toolkit integrations and web apps for review in the Wearables Developer Center. A Meta developer-blog post dated 10 December says approved experiences can run on an owner’s glasses without Developer Mode, and that some may be featured on Explore, the surface in the Meta AI app and on Meta Ray-Ban Display where owners browse reviewed apps. Since 9 December, a developer account must pass business or identity verification before Developer Mode can be switched on or a build sent to testers. An individual is asked for a government-issued photo ID and a live selfie, and can designate one personal Meta account for testing. A business submits legal details and official documents and can designate up to ten test accounts. Review asks what data leaves the glasses, who receives it, and whether recipients can train AI with it, plus sensitive uses: identifying people, recording people nearby, sensitive places, live streaming, and content for ages 18 and over. Approval is not publication: Meta still assigns an approved version to Production, and experimental capabilities are not accepted. On the web-app side, Meta began rolling out camera and microphone access through getUserMedia() for testing, but verified Developer Mode does not grant that capture to a production release or to people who add an app by URL. Meta’s owner help page says an adult with Ray-Ban Display on software v131 or later can add a web app without Developer Mode.",
+        "zh": "VR.org 于 2026 年 12 月 21 日报道，开发者现在可以在 Wearables Developer Center 提交 Wearables Device Access Toolkit 集成和网页应用以供审核。Meta 开发者博客 12 月 10 日的文章称，获批体验可以在用户的眼镜上运行，无需打开开发者模式；部分应用可能被选入 Explore，也就是 Meta AI 应用和 Meta Ray-Ban Display 上供用户浏览已审核应用的入口。自 12 月 9 日起，开发者账号必须通过企业或身份核验，才能打开开发者模式或把版本发给测试者。个人需提供政府签发的带照片证件和实时自拍，并可指定一个个人 Meta 账号用于测试。企业需提交法律信息和官方文件，最多可指定十个测试账号。审核会询问哪些数据离开眼镜、谁会收到，以及接收方能否用这些数据训练 AI，还包括敏感用途：识别他人、拍摄附近的人、敏感场所、直播，以及面向 18 岁以上的内容。获批不等于上架：Meta 仍需把获批版本分配到正式发布通道，实验性能力也不被接受。网页应用方面，Meta 开始通过 getUserMedia() 为测试开放摄像头和麦克风，但经过核验的开发者模式并不会把这种采集权限给到正式版本，或通过网址添加应用的人。Meta 面向用户的帮助页称，软件为 v131 或更新版本的成年 Ray-Ban Display 用户，无需开发者模式即可添加网页应用。"
+      },
+      "key_points": [
+        {
+          "en": "Developers can submit glasses toolkit apps and web apps for review; approved apps can run without Developer Mode.",
+          "zh": "开发者可提交眼镜工具包应用和网页应用审核；获批后无需开发者模式即可运行。"
+        },
+        {
+          "en": "Submitting requires identity or business verification, including a photo ID and live selfie for individuals.",
+          "zh": "提交前须完成身份或企业核验，个人需证件照和实时自拍。"
+        },
+        {
+          "en": "Review asks about data leaving the glasses, recording nearby people, and other sensitive uses.",
+          "zh": "审核会询问离开眼镜的数据、拍摄周围的人等敏感用途。"
+        }
+      ],
+      "url": "https://vr.org/articles/meta-ai-glasses-app-submissions-developer-verification-camera-2026",
+      "source": {
+        "en": "VR.org, reporting Meta developer documentation, 21 Dec 2026",
+        "zh": "VR.org（引述 Meta 开发者文档），2026 年 12 月 21 日"
+      },
+      "tags": [
+        "platform",
+        "ai-glasses-display"
+      ],
+      "cover": "assets/xr/meta-glasses-app-submissions-2026.jpg",
+      "cover_alt": {
+        "en": "Meta glasses surrounded by small app screens, including music, camera and games.",
+        "zh": "Meta 眼镜周围环绕着音乐、相机和游戏等小应用画面。"
+      },
+      "cover_credit": {
+        "en": "Image: Meta for Developers, via VR.org, 21 December 2026.",
+        "zh": "图片：Meta for Developers（经由 VR.org），2026 年 12 月 21 日。"
+      }
+    },
+    {
       "id": "meta-hologram-calls-ray-ban-display-h100",
       "date": "2026-12-19",
       "date_display": {

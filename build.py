@@ -488,7 +488,9 @@ def validate_events(E):
         prev = order_key
     # 10 Dec 2026: the MSF volumetric media town hall (24 Nov 2026) has ended and was removed from
     # data/events.json; its card checks below still run only if the entry is ever put back.
-    for required in ("newimages-2027-open-calls-xr-development-market",):
+    # 30 Dec 2026: the NewImages 2027 open calls closed on 22 Dec 2026 and the card was removed.
+    # The earlier requirement that the card stay, with its curator note, no longer applies.
+    for required in ():
         hit = next((e for e in E.get("entries") or [] if e.get("id") == required), None)
         if not hit or not (hit.get("curator_notes") or {}).get("en"):
             errs.append(f"events {required}: curator_notes must be shown on this card")

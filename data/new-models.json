@@ -580,6 +580,33 @@
   }
  },
  "entries": [
+{
+   "id": "nm96-sam-venis-network-states",
+   "date": "2026-12-22",
+   "added": "2026-12-30",
+   "fmt": "nm",
+   "basis": "preview",
+   "access": "paid",
+   "url": "https://newmodels.substack.com/p/nm96-sam-venis-on-network-states",
+   "title": { "en": "NM Podcast: Sam Venis on Network States (2026)", "zh": "NM Podcast：Sam Venis 谈网络国家（2026）" },
+   "summary": {
+    "en": "Published 22 December 2026 at 00:52 UTC (08:52 UTC+8); the Substack page dates it 21 December. Paid, with a free preview of about 34 minutes. Lil Internet and Caroline Busta (Carly) talk with writer Sam Venis of Technical Personae, who is working on Pirate Kingdoms (FSG, 2028), a book on techno-libertarian network states. The notes say he gives a firsthand account of Balaji Srinivasan’s Network School in Malaysia’s Forest City and of the private charter city of Próspera on Roatán, Honduras, and that they discuss how such “start-up societies” may be changing as legacy nation-states become more dependent on private tech infrastructure. The episode was recorded in October 2026. In the preview, Venis says he went to Lübeck because network-state advocates keep citing the Hanseatic League as a model for an archipelago of such states. He traces his interest to crypto coordination in the early 2020s, including ConstitutionDAO, and to Balaji’s book The Network State, followed by experiments such as Zuzalu in Montenegro, Afropolitan proposals, Próspera, and Praxis. He describes arriving at Vitalia, a longevity gathering in Próspera in 2024, after someone asked whether he wanted to live forever. He found a place that was dusty and improvised rather than polished: a Zaha Hadid tower unfinished at the time, startup T-shirts, longevity talk, and a downstairs lab injecting chips into people’s hands. He says he was philosophically drawn to ideas of exit and alternative governance, including Paul Romer’s charter-city argument and the older “voice versus exit” framing, but that meeting the people involved showed how mixed the reality is: he describes attraction to monarchy or authoritarian politics, scams, and experiments such as head-transplant research alongside the grand ideas. He also says the ability to rewrite rules is not unique to Próspera; in small states, a well-funded business can get direct access to political leaders. He treats special economic zones, including Shenzhen, as a logic that can make sense as a pressure valve for reform, while saying the application he saw was often corrupt and driven by fantasy. Near the end of the preview he describes a grinder who moved an implant business to Próspera and wrote a local rule for it, then lost much of the seed money in crypto markets. The paid remainder, including more of the Network School account promised in the notes, was not in the preview.",
+    "zh": "2026 年 12 月 22 日世界时 00:52（北京时间 08:52）发布；Substack 页面日期为 12 月 21 日。付费节目，免费试听约 34 分钟。Lil Internet 与 Caroline Busta（Carly）对谈 Technical Personae 的作者 Sam Venis。他正在写《Pirate Kingdoms》（FSG，2028），讨论技术自由派「网络国家」的兴起与演变。节目说明写道，他会第一人称讲述巴拉吉·斯里尼瓦桑（Balaji Srinivasan）在马来西亚森林城市的 Network School，以及洪都拉斯罗阿坦岛上的私人特许城市 Próspera，并讨论当传统民族国家越来越依赖私营科技基础设施时，这类「创业社会」的前景如何变化。节目录于 2026 年 10 月。试听里，Venis 说他去了吕贝克，因为网络国家的倡导者不断把汉萨同盟当作这类国家群岛的比喻。他把自己的兴趣追溯到 2020 年代初的加密协调实验，包括 ConstitutionDAO，以及巴拉吉的《The Network State》，随后出现黑山的 Zuzalu、Afropolitan 的提议、Próspera 和 Praxis。他描述 2024 年到 Próspera 参加长寿聚会 Vitalia：有人问他想不想长生，他答应了。他看到的地方尘土飞扬、像临时搭起来的，而不是精致的乌托邦：当时尚未完工的扎哈·哈迪德塔楼、创业公司 T 恤、长寿话题，以及楼下给人往手里植入芯片的实验室。他说自己在哲学上被「退出」和另类治理的想法吸引，包括保罗·罗默的特许城市论述和更早的「发声与退出」，但见到实际参与者之后，发现现实非常混杂：他谈到对君主制或威权政治的亲近、骗局，以及断头移植之类的实验，与宏大理念并存。他还说，改写规则并不只是 Próspera 的特点；在小国，资金充足的企业可以直接接触政治领导人。他认为包括深圳在内的经济特区，作为改革的减压阀，其逻辑可以成立，但他看到的实践常常腐败，并被幻想驱动。试听接近结尾时，他讲到一位研磨者（grinder）把植入生意搬到 Próspera，并为自己写下当地规则，后来在加密市场亏掉了大部分种子资金。付费部分，包括节目说明所承诺的更多 Network School 经历，不在试听里。"
+   },
+   "key_points": [
+    { "en": "Sam Venis discusses techno-libertarian network states, drawing on Próspera and his reporting.", "zh": "Sam Venis 结合 Próspera 的经历，讨论网络国家。" },
+    { "en": "He separates the philosophical appeal of exit from the people and practices he met on the ground.", "zh": "他把「退出」理念的吸引力，与现场见到的人和做法区分开来。" },
+    { "en": "Based on the free preview of about 34 minutes; the episode is paid and was recorded in October 2026.", "zh": "依据约 34 分钟免费试听；节目为付费内容，录于 2026 年 10 月。" }
+   ],
+   "people": "Sam Venis; Lil Internet; Caroline Busta",
+   "mins": 34,
+   "links": [
+    {
+     "url": "https://newmodels.substack.com/p/nm96-sam-venis-on-network-states",
+     "label": { "en": "Episode page", "zh": "节目页" }
+    }
+   ]
+  },
   {
    "id": "zoooo-wm-social-world-models",
    "date": "2026-12-03",
