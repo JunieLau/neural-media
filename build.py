@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the self-contained site: data/neural-media.json + data/new-models.json + data/felstead-leung.json + data/xr.json + data/events.json + data/spatial-storytelling.json + src/* -> eight pages
+"""Build the self-contained site: data/neural-media.json + data/new-models.json + data/felstead-leung.json + data/xr.json + data/events.json + data/spatial-storytelling.json + src/* -> nine pages
 
 Pages: index.html (identical copy: Neural-Media.html) = hero, concept, timeline, video, reading;
        who-else.html = landscape (who else works on neural media);
@@ -8,7 +8,8 @@ Pages: index.html (identical copy: Neural-Media.html) = hero, concept, timeline,
        felstead-leung.html = Daniel Felstead & Jenn Leung: overview, ideas, K link, full archive;
        xr.html = XR (extended reality): taxonomy, latest VR / AR / MR / AI-glasses items;
        events.html = festivals, open calls, markets and talks (XR, immersive, WebXR, world models);
-       spatial-storytelling.html = company and project cards.
+       spatial-storytelling.html = company and project cards;
+       devices.html = neural media hardware and wearable interfaces.
 
 Usage:  python3 build.py            (stdlib only)
         python3 build.py --today    (also set meta.last_updated to today's date, UTC+8)
@@ -30,6 +31,7 @@ FLDATA = HERE / "data" / "felstead-leung.json"
 XRDATA = HERE / "data" / "xr.json"
 EVDATA = HERE / "data" / "events.json"
 SSDATA = HERE / "data" / "spatial-storytelling.json"
+DEVDATA = HERE / "data" / "devices.json"
 TZ = datetime.timezone(datetime.timedelta(hours=8))
 REQUIRED = ("id", "date", "types", "date_display", "title", "summary", "url", "source")
 
@@ -522,6 +524,7 @@ SUBNAV = {  # in-page section bar (sticky under the header) for each page
                  ("g-meanings", "Different meanings", "同名异义")],
     "bci": [("bci-latest", "Latest", "最新"), ("phase-lock", "Phase Lock", "《Phase Lock》专题"), ("primer", "Primer", "入门"), ("theory", "Theory", "理论"),
             ("news", "News", "新闻")],
+    "devices": [("devices-overview", "Overview", "概览"), ("devices-catalog", "Collection", "装置目录"), ("devices-signals", "Signals", "信号原理")],
     # "new-models": filled in main(): overview sections + one link per year of the archive
 }
 PAGES = {  # key -> (output files, sections in <main>, data keys kept, title)
@@ -536,6 +539,8 @@ PAGES = {  # key -> (output files, sections in <main>, data keys kept, title)
     "bci": (["bci.html"], '  <section class="wrap block page-first" id="bci"></section>\n',
             ("meta", "types", "bci"),
             "BCI × Neural Media · 脑机接口与神经媒体 | Neural Media"),
+    "devices": (["devices.html"], '  <section class="wrap block page-first" id="devices"></section>\n',
+                ("meta", "devices"), "Devices · 神经媒体装置 | Neural Media"),
     "new-models": (["new-models.html"], '  <section class="wrap block page-first" id="newmodels"></section>\n',
                    ("meta", "types", "newmodels"),
                    "New Models & Lil Internet · New Models 与 Lil Internet | Neural Media"),
@@ -737,6 +742,26 @@ def validate_spatial(data):
         sys.exit("Data errors:\n  " + "\n  ".join(errors))
 
 
+def validate_devices(board):
+    """Require primary-linked, bilingual, classified and illustrated devices."""
+    datetime.date.fromisoformat(board["checked"])
+    seen = set()
+    for e in board["entries"]:
+        if e["id"] in seen:
+            sys.exit("Duplicate device: " + e["id"])
+        seen.add(e["id"])
+        assert e["category"] in {"physiology", "neural", "speech", "control", "memory"}
+        assert e["status"] in {"commercial", "research", "preorder"}
+        for field in ("name", "reference", "signal", "wear", "summary", "limit", "relevance"):
+            assert e[field]["en"].strip() and e[field]["zh"].strip(), (e["id"], field)
+        assert (HERE / e["image"]["file"]).is_file(), e["id"]
+        assert e["image"]["credit"].strip()
+        for url in [e["url"], e["image"]["source"]] + [l["url"] for l in e["links"]]:
+            assert url.startswith("https://"), url
+        for link in e["links"]:
+            assert link["label"]["en"].strip() and link["label"]["zh"].strip()
+
+
 def main():
     d = json.loads(DATA.read_text(encoding="utf-8"))
     if "--today" in sys.argv:
@@ -753,6 +778,8 @@ def main():
     validate_xr(d["xr"])
     validate_events(d["events"])
     validate_spatial(d["spatial"])
+    d["devices"] = json.loads(DEVDATA.read_text(encoding="utf-8"))
+    validate_devices(d["devices"])
     # Slim "latest" feed for who-else (no thumbnails): recent context / cross-linked items.
     def _slim_latest(items, last_updated, days=30, min_n=6, max_n=8):
         import datetime as _dt
@@ -836,6 +863,10 @@ def main():
         sys.exit("Data errors:\n  renderer must not embed another page's latest feed on the home page")
     spatial_css = (HERE / "src" / "spatial.css").read_text(encoding="utf-8")
     spatial_js = (HERE / "src" / "spatial.js").read_text(encoding="utf-8")
+    dev_css = (HERE / "src" / "devices.css").read_text(encoding="utf-8")
+    dev_js = (HERE / "src" / "devices.js").read_text(encoding="utf-8")
+    for entry in d["devices"]["entries"]:
+        entry["image"]["file"] = data_uri(entry["image"]["file"])
     for entry in d["spatial"]["entries"]:
         entry["image"]["file"] = data_uri(entry["image"]["file"])
     report = []
@@ -849,9 +880,9 @@ def main():
                    .replace("<!--__NAV__-->", nav_html(d, key))
                    .replace("<!--__SUBNAV__-->", subnav_html(key) if SUBNAV.get(key) else "")
                    .replace("<!--__MAIN__-->", main_html.rstrip("\n"))
-                   .replace("/*__CSS__*/", css + ("\n" + spatial_css if key == "spatial-storytelling" else ""))
+                   .replace("/*__CSS__*/", css + ("\n" + spatial_css if key == "spatial-storytelling" else "\n" + dev_css if key == "devices" else ""))
                    .replace("/*__DATA__*/null", blob)
-                   .replace("/*__JS__*/", js + ("\n" + spatial_js if key == "spatial-storytelling" else "")))
+                   .replace("/*__JS__*/", js + ("\n" + spatial_js if key == "spatial-storytelling" else "\n" + dev_js if key == "devices" else "")))
         for f in files:
             (HERE / f).write_text(html, encoding="utf-8")
         report.append(f"{' = '.join(files)} ({len(html)//1024} KB)")
@@ -898,12 +929,14 @@ def main():
             sys.exit(f"Data errors:\n  home page embeds events ({needle})")
         if needle in xr_html:
             sys.exit(f"Data errors:\n  XR page embeds events ({needle})")
-    pages = ["index.html", "Neural-Media.html", "who-else.html", "bci.html", "new-models.html", "felstead-leung.html", "xr.html", "events.html", "spatial-storytelling.html"]
+    pages = ["index.html", "Neural-Media.html", "who-else.html", "bci.html", "devices.html", "new-models.html", "felstead-leung.html", "xr.html", "events.html", "spatial-storytelling.html"]
     for name in pages:
         text = (HERE / name).read_text(encoding="utf-8")
         nav = text.split('<nav class="nav"', 1)[1].split("</nav>", 1)[0]
         if not nav.endswith('<span class="t zh">空间叙事</span></a>'):
             sys.exit(f"Data errors:\n  {name} lacks the rightmost Spatial Storytelling link")
+        if name != "devices.html" and 'href="devices.html"' not in nav:
+            sys.exit(f"Data errors:\n  {name} lacks the Devices link")
         if name == "events.html":
             if 'aria-current="page"' not in text or ">Events<" not in text or ">活动<" not in text:
                 sys.exit("Data errors:\n  events.html nav is missing Events / 活动")

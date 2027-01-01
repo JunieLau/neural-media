@@ -1,0 +1,586 @@
+{
+  "checked": "2027-01-01",
+  "entries": [
+    {
+      "id": "temple",
+      "name": {
+        "en": "Temple 01",
+        "zh": "Temple 01 太阳穴贴片"
+      },
+      "org": "Temple · Deepinder Goyal",
+      "category": "physiology",
+      "status": "preorder",
+      "reference": {
+        "en": "Pre-orders opened 2026-11-01",
+        "zh": "2026-11-01 开放预订"
+      },
+      "signal": {
+        "en": "Optical PPG; voice vibrations (announced)",
+        "zh": "光学 PPG；语音振动（已公布）"
+      },
+      "wear": {
+        "en": "Adhesive, on the temple",
+        "zh": "太阳穴皮肤贴附"
+      },
+      "summary": {
+        "en": "Head-worn tracker for heart rate, recovery and blood-flow-related signals; an AI companion is planned to capture the wearer's speech through vibrations.",
+        "zh": "头部生理监测，关注心率、恢复和血流相关信号；计划通过人体振动拾取佩戴者语音，接入 AI 助手。"
+      },
+      "limit": {
+        "en": "Early 2027 shipping was announced. BrainFlow and Entropy claims require further independent validation; not a medical device or a direct thought reader.",
+        "zh": "官方称 2027 年初发货。BrainFlow 与 Entropy 的医学意义仍需独立验证；不是医疗诊断或读心设备。"
+      },
+      "relevance": {
+        "en": "A tiny, jewellery-like interface that merges into the face; everyday life and physiological data coexist.",
+        "zh": "像首饰一样融入面部的微型界面；可探索日常体验与身体数据的共存。"
+      },
+      "url": "https://www.temple.com/",
+      "image": {
+        "file": "assets/devices/temple.webp",
+        "source": "https://www.temple.com/assets/images/home/intro/portrait-desktop.webp",
+        "credit": "Temple"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Product vision",
+            "zh": "产品愿景"
+          },
+          "url": "https://www.temple.com/vision"
+        },
+        {
+          "label": {
+            "en": "Science & research",
+            "zh": "研究资料"
+          },
+          "url": "https://www.temple.com/science"
+        },
+        {
+          "label": {
+            "en": "Independent reporting",
+            "zh": "独立报道"
+          },
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/indian-billionaire-doctors-spar-over-900-brain-blood-flow-tracker-temple-2026-11-11/"
+        },
+        {
+          "label": {
+            "en": "Founder interview",
+            "zh": "创始人访谈"
+          },
+          "url": "https://www.youtube.com/watch?v=yXfQd7FExMc"
+        }
+      ]
+    },
+    {
+      "id": "invisispeech",
+      "name": {
+        "en": "InvisiSpeech",
+        "zh": "InvisiSpeech 口腔无声语音"
+      },
+      "org": "Aarhus University · ETH Zürich · Penn State",
+      "category": "speech",
+      "status": "research",
+      "reference": {
+        "en": "UIST 2026 · 2026-11",
+        "zh": "UIST 2026 · 2026年11月"
+      },
+      "signal": {
+        "en": "Tooth-coupled voice-pickup vibration sensor",
+        "zh": "牙齿耦合微振动拾音传感器"
+      },
+      "wear": {
+        "en": "Removable brace on a back molar",
+        "zh": "后槽牙可拆卸牙套"
+      },
+      "summary": {
+        "en": "Detects tiny vibrations from silently articulated words; a phone-side recogniser converts them into commands.",
+        "zh": "检测无声构词的细微振动，交给手机端识别器转换为指令。"
+      },
+      "limit": {
+        "en": "A research prototype, not on sale. In a 15-person, 50-command study, recognition was about 92% seated and 48% walking; no brain signal is read.",
+        "zh": "研究原型，未上市。15 人、50 条指令实验中，静坐识别约92%，步行约48%；不采集脑信号。"
+      },
+      "relevance": {
+        "en": "An actor could query a private AI layer without an obvious phone or headset; screen-free narrative input.",
+        "zh": "演员可低可见度地询问私人 AI 层，不必显露手机或耳机；适合无屏幕叙事输入。"
+      },
+      "url": "https://siplab.org/projects/InvisiSpeech",
+      "image": {
+        "file": "assets/devices/invisispeech.webp",
+        "source": "https://siplab.org/figures/covers/invisispeech.jpg",
+        "credit": "ETH Zürich / SIPLAB (device rendering)"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Project demonstration",
+            "zh": "项目演示"
+          },
+          "url": "https://interactivematterlab.org/invisispeech.html"
+        },
+        {
+          "label": {
+            "en": "Scientific paper",
+            "zh": "学术论文"
+          },
+          "url": "https://doi.org/10.1145/3830398.3830550"
+        },
+        {
+          "label": {
+            "en": "ETH news",
+            "zh": "ETH 官方介绍"
+          },
+          "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/11/a-gadget-straight-out-of-a-james-bond-film.html"
+        }
+      ]
+    },
+    {
+      "id": "lumia-2",
+      "name": {
+        "en": "Lumia 2",
+        "zh": "Lumia 2 智能耳饰"
+      },
+      "org": "Lumia Health",
+      "category": "physiology",
+      "status": "commercial",
+      "reference": {
+        "en": "Product page checked 2027-01-01",
+        "zh": "2027-01-01 核查产品页"
+      },
+      "signal": {
+        "en": "Infrared optical arterial signal from the ear",
+        "zh": "耳部红外光学动脉信号"
+      },
+      "wear": {
+        "en": "Smart earring back",
+        "zh": "耳饰背扣"
+      },
+      "summary": {
+        "en": "Tracks head blood-flow-related trends alongside heart rate, sleep and readiness; designed to pair with jewellery.",
+        "zh": "跟踪头部血流相关趋势、心率、睡眠和状态恢复，以耳饰形式佩戴。"
+      },
+      "limit": {
+        "en": "Head blood flow is not equivalent to cerebral blood flow. Wellness product, not diagnostic; regional shipping not verified.",
+        "zh": "头部血流不等于脑内血流。健康监测产品，并非诊断设备；地区供货未核实。"
+      },
+      "relevance": {
+        "en": "Wearable sensing becomes wardrobe and character design rather than visible medical apparatus.",
+        "zh": "传感装置成为服装和人物造型的一部分，而不是明显的医用仪器。"
+      },
+      "url": "https://lumiahealth.com/",
+      "image": {
+        "file": "assets/devices/lumia-2.webp",
+        "source": "https://lumiahealth.com/cdn/shop/files/Lumia_2_Hero_Image_Final_Compressed.webp?v=1784297696&width=1000",
+        "credit": "Lumia Health"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Lumia 2 FAQ",
+            "zh": "产品问答"
+          },
+          "url": "https://support.lumiahealth.com/en_us/lumia-2-frequently-asked-questions-faq-Hk2IqmYgWx"
+        },
+        {
+          "label": {
+            "en": "Science",
+            "zh": "原理与研究"
+          },
+          "url": "https://lumiahealth.com/pages/science"
+        }
+      ]
+    },
+    {
+      "id": "alterego",
+      "name": {
+        "en": "AlterEgo",
+        "zh": "AlterEgo 无声语音界面"
+      },
+      "org": "MIT Media Lab · AlterEgo",
+      "category": "speech",
+      "status": "research",
+      "reference": {
+        "en": "MIT research project · 2018; current developer site checked 2027-01-01",
+        "zh": "MIT 研究始于 2018；2027-01-01 核查现有项目"
+      },
+      "signal": {
+        "en": "Peripheral muscle / electrophysiological signals",
+        "zh": "外周肌肉与电生理信号"
+      },
+      "wear": {
+        "en": "Face / jaw wearable; shown: original MIT prototype",
+        "zh": "面部／下颌佩戴；图为早期 MIT 原型"
+      },
+      "summary": {
+        "en": "Recognises intentional silent articulation from the facial and vocal muscles for communication with computing systems. Current venture presents a minimal non-invasive interface.",
+        "zh": "通过面部和发声肌肉的有意无声构词信号，实现与计算系统的交流；后续团队展示了更小型的非侵入式界面愿景。"
+      },
+      "limit": {
+        "en": "Research and development; not verified as a generally shipping product. It does not decode unrestricted thoughts.",
+        "zh": "研发阶段，未核实已全面发货；并非读取任意思维。"
+      },
+      "relevance": {
+        "en": "A private spoken layer between a character and a computational world, without visibly interrupting a scene.",
+        "zh": "在角色与计算世界之间建立私人对话层，不打断现实场景。"
+      },
+      "url": "https://www.alterego.io/",
+      "image": {
+        "file": "assets/devices/alterego.webp",
+        "source": "https://dam-prod.media.mit.edu/thumb/2018/04/04/cover_alterego.png.1400x1400.png",
+        "credit": "MIT Media Lab (original prototype, 2018)"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Original MIT project",
+            "zh": "MIT 原项目"
+          },
+          "url": "https://www.media.mit.edu/projects/alterego/overview/"
+        },
+        {
+          "label": {
+            "en": "How it works",
+            "zh": "技术问答"
+          },
+          "url": "https://www.media.mit.edu/projects/alterego/frequently-asked-questions/"
+        }
+      ]
+    },
+    {
+      "id": "mouthpad",
+      "name": {
+        "en": "MouthPad",
+        "zh": "MouthPad 舌控触控板"
+      },
+      "org": "Augmental · MIT origins",
+      "category": "control",
+      "status": "commercial",
+      "reference": {
+        "en": "Public US sales announced 2026; checked 2027-01-01",
+        "zh": "2026年宣布美国公开售卖；2027-01-01 核查"
+      },
+      "signal": {
+        "en": "Pressure-sensitive touchpad, motion sensors",
+        "zh": "压力触控板、动作传感器"
+      },
+      "wear": {
+        "en": "Custom-fit upper palate mouthpiece",
+        "zh": "定制上腭口腔装置"
+      },
+      "summary": {
+        "en": "Tongue, head and sip gestures control a Bluetooth cursor, shortcuts and compatible games.",
+        "zh": "使用舌头、头部与吸气手势，控制蓝牙指针、快捷键和兼容游戏。"
+      },
+      "limit": {
+        "en": "No neural decoding or silent-language recognition in the basic pointer interface. Requires individual dental fit; US sales availability elsewhere not confirmed.",
+        "zh": "基础指针界面不解码脑信号或无声语言；需定制牙具，其他地区购买未核实。"
+      },
+      "relevance": {
+        "en": "Turns a normally invisible bodily gesture into direct control of an immersive environment.",
+        "zh": "把不易察觉的身体动作转换成沉浸世界的直接控制。"
+      },
+      "url": "https://www.augmental.tech/",
+      "image": {
+        "file": "assets/devices/mouthpad.webp",
+        "source": "https://news.mit.edu/sites/default/files/images/202406/MIT-augmental-01-press.jpg",
+        "credit": "Augmental / MIT News (2024 device render)"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Live tongue-control demo",
+            "zh": "舌控演示"
+          },
+          "url": "https://www.youtube.com/watch?v=gH-z1KnIthM"
+        },
+        {
+          "label": {
+            "en": "Public launch",
+            "zh": "正式发布"
+          },
+          "url": "https://www.augmental.tech/blog/mouthpad-and-vox-launch"
+        },
+        {
+          "label": {
+            "en": "MIT research story",
+            "zh": "MIT 介绍"
+          },
+          "url": "https://news.mit.edu/2024/mouth-based-touchpad-augmental-0605"
+        }
+      ]
+    },
+    {
+      "id": "muse-athena",
+      "name": {
+        "en": "Muse S Athena",
+        "zh": "Muse S Athena 脑电头带"
+      },
+      "org": "Muse / InteraXon",
+      "category": "neural",
+      "status": "commercial",
+      "reference": {
+        "en": "Current product page checked 2027-01-01",
+        "zh": "2027-01-01 核查在售产品页"
+      },
+      "signal": {
+        "en": "EEG + fNIRS + PPG",
+        "zh": "脑电 EEG＋近红外 fNIRS＋光学 PPG"
+      },
+      "wear": {
+        "en": "Forehead and behind-ear headband",
+        "zh": "额头与耳后头带"
+      },
+      "summary": {
+        "en": "Tracks electrical brain activity and frontal oxygenation trends with real-time feedback for focus practice and sleep.",
+        "zh": "监测脑电和前额氧合趋势，为专注练习与睡眠提供实时反馈。"
+      },
+      "limit": {
+        "en": "Brain-state estimates are not specific thoughts; not a diagnostic medical device. fNIRS measures indirect haemodynamic responses.",
+        "zh": "脑状态估计不等于具体思想；非用于诊断。fNIRS 测量间接的血氧动力学反应。"
+      },
+      "relevance": {
+        "en": "A possible biofeedback input for an artwork responding to attention, not a direct reading of emotion.",
+        "zh": "可作为艺术体验中注意力反馈的输入；不是直接读取情绪。"
+      },
+      "url": "https://choosemuse.com/products/muse-s-athena",
+      "image": {
+        "file": "assets/devices/muse-athena.webp",
+        "source": "https://choosemuse.com/cdn/shop/files/v4-ath-gal-carbon-woman-1362.webp?v=1794006090&width=1000",
+        "credit": "Muse"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Research",
+            "zh": "研究"
+          },
+          "url": "https://choosemuse.com/pages/muse-research"
+        },
+        {
+          "label": {
+            "en": "How it works",
+            "zh": "技术原理"
+          },
+          "url": "https://choosemuse.com/pages/how-it-works"
+        }
+      ]
+    },
+    {
+      "id": "neurable-one",
+      "name": {
+        "en": "Neurable One",
+        "zh": "Neurable One 脑电耳机"
+      },
+      "org": "Neurable",
+      "category": "neural",
+      "status": "commercial",
+      "reference": {
+        "en": "Current model checked 2027-01-01",
+        "zh": "2027-01-01 核查现款"
+      },
+      "signal": {
+        "en": "12 dry EEG sensors in earpads",
+        "zh": "耳罩内 12 个干式脑电传感器"
+      },
+      "wear": {
+        "en": "Noise-cancelling over-ear headphones",
+        "zh": "头戴式降噪耳机"
+      },
+      "summary": {
+        "en": "Analyses EEG-derived focus, workload and fatigue-related metrics while preserving ordinary headphone use.",
+        "zh": "在普通耳机功能之外分析脑电衍生的专注、负荷与疲劳相关指标。"
+      },
+      "limit": {
+        "en": "No decoding of specific thoughts; motion and jaw noise are confounders. Consumer wellness, not medical diagnosis.",
+        "zh": "不解码具体想法；动作与下颌肌电会干扰。属健康用途，非医疗诊断。"
+      },
+      "relevance": {
+        "en": "Shows how a neural interface can disappear into a familiar consumer object.",
+        "zh": "展示如何让神经传感融入熟悉的消费电子产品。"
+      },
+      "url": "https://www.neurable.com/products/neurable-one",
+      "image": {
+        "file": "assets/devices/neurable-one.webp",
+        "source": "https://cdn.prod.website-files.com/68236712486104f66d06ca97/6abe0dd8f8aceb5f40c04b9b_Neurable%20One%20Lifestyle%2021.jpg",
+        "credit": "Neurable"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Launch notes",
+            "zh": "新品发布"
+          },
+          "url": "https://www.neurable.com/blog-posts/neurable-one-is-here-the-headphones-ive-wanted-to-build-for-10-years"
+        },
+        {
+          "label": {
+            "en": "Technical FAQ",
+            "zh": "技术问答"
+          },
+          "url": "https://www.neurable.com/faqs"
+        }
+      ]
+    },
+    {
+      "id": "mendi",
+      "name": {
+        "en": "Mendi",
+        "zh": "Mendi 光学神经反馈头带"
+      },
+      "org": "Mendi Innovations",
+      "category": "neural",
+      "status": "commercial",
+      "reference": {
+        "en": "Current product page checked 2027-01-01",
+        "zh": "2027-01-01 核查产品页"
+      },
+      "signal": {
+        "en": "fNIRS: frontal oxygenation changes",
+        "zh": "fNIRS：前额叶血氧变化"
+      },
+      "wear": {
+        "en": "Forehead headband",
+        "zh": "前额头带"
+      },
+      "summary": {
+        "en": "Uses an optical biofeedback game to visualise changes in prefrontal oxygenation during short sessions.",
+        "zh": "通过光学神经反馈游戏，可视化短时练习中前额叶氧合变化。"
+      },
+      "limit": {
+        "en": "Measures an indirect haemodynamic correlate, not electrical brain activity. Training benefits vary; not a medical treatment.",
+        "zh": "测量间接的血氧反应，不是脑电；训练收益因人而异，不是医疗治疗。"
+      },
+      "relevance": {
+        "en": "A prototype reference for rendering invisible physiological signals as interactive visuals.",
+        "zh": "将不可见的生理信号转化为互动视觉的原型参考。"
+      },
+      "url": "https://www.mendi.io/products/mendi",
+      "image": {
+        "file": "assets/devices/mendi.webp",
+        "source": "https://www.mendi.io/cdn/shop/files/PDP_-_IMAGE.png?v=1780419021&width=1000",
+        "credit": "Mendi"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Science & evidence",
+            "zh": "研究与证据"
+          },
+          "url": "https://www.mendi.io/pages/science"
+        }
+      ]
+    },
+    {
+      "id": "meta-neural-band",
+      "name": {
+        "en": "Meta Neural Band",
+        "zh": "Meta Neural Band 肌电腕带"
+      },
+      "org": "Meta",
+      "category": "control",
+      "status": "commercial",
+      "reference": {
+        "en": "Current product page checked 2027-01-01",
+        "zh": "2027-01-01 核查产品页"
+      },
+      "signal": {
+        "en": "Surface electromyography (EMG)",
+        "zh": "表面肌电 EMG"
+      },
+      "wear": {
+        "en": "Wristband paired with Meta Ray-Ban Display",
+        "zh": "腕带，配合 Meta Ray-Ban Display"
+      },
+      "summary": {
+        "en": "Translates small hand and wrist muscle signals into navigation and selections on compatible glasses.",
+        "zh": "把细微手部与腕部肌肉信号转换为兼容眼镜的导航和选择指令。"
+      },
+      "limit": {
+        "en": "Reads peripheral muscle activity, not the brain. Official band has specific device compatibility.",
+        "zh": "读取外周肌肉活动而非脑信号；腕带有特定兼容设备。"
+      },
+      "relevance": {
+        "en": "An actor can navigate an invisible UI using understated gestures, leaving the on-screen world uncluttered.",
+        "zh": "角色可用微小动作导航不可见界面，不让画面被屏幕和按键塞满。"
+      },
+      "url": "https://www.meta.com/ai-glasses/accessories/neural-band/?variant=sand",
+      "image": {
+        "file": "assets/devices/meta-neural-band.webp",
+        "source": "https://lookaside.fbsbx.com/elementpath/media/?media_id=1079971054722886&version=1788253476&transcode_extension=webp",
+        "credit": "Meta"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Gesture interaction guide",
+            "zh": "手势交互演示资料"
+          },
+          "url": "https://www.meta.com/ai-glasses/learn/control-your-glasses-with-a-gesture/"
+        },
+        {
+          "label": {
+            "en": "Glasses & band",
+            "zh": "眼镜与腕带"
+          },
+          "url": "https://www.meta.com/ai-glasses/meta-ray-ban-display/"
+        }
+      ]
+    },
+    {
+      "id": "omi",
+      "name": {
+        "en": "Omi",
+        "zh": "Omi AI 记忆吊坠"
+      },
+      "org": "Omi",
+      "category": "memory",
+      "status": "commercial",
+      "reference": {
+        "en": "Current product page checked 2027-01-01",
+        "zh": "2027-01-01 核查现款"
+      },
+      "signal": {
+        "en": "Microphone + transcription and AI summaries",
+        "zh": "麦克风＋语音转写与 AI 摘要"
+      },
+      "wear": {
+        "en": "Pendant or wrist holder",
+        "zh": "吊坠或腕带支架"
+      },
+      "summary": {
+        "en": "An everyday AI wearable that captures spoken conversations and makes them searchable as notes, memories and tasks.",
+        "zh": "日常 AI 装置，将可听见的谈话转为可搜索的笔记、记忆与任务。"
+      },
+      "limit": {
+        "en": "Not a brain-computer interface; it records acoustic audio. Consent of others and data governance matter.",
+        "zh": "不是脑机接口；会采集声学音频，需注意他人同意和数据治理。"
+      },
+      "relevance": {
+        "en": "A real-world comparator for fictional externalised memory and an AI companion shaped by personal history.",
+        "zh": "为虚构的外置记忆、由个人历史塑造的 AI 伴侣提供现实对照。"
+      },
+      "url": "https://www.omi.me/products/omi",
+      "image": {
+        "file": "assets/devices/omi.webp",
+        "source": "https://www.omi.me/cdn/shop/t/90/assets/omi-lf-hero-white.webp?v=36404367431359975201793734931",
+        "credit": "Omi"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Developer docs",
+            "zh": "开发文档"
+          },
+          "url": "https://docs.omi.me/doc/get_started/what-is-omi"
+        },
+        {
+          "label": {
+            "en": "Privacy and FAQ",
+            "zh": "隐私与问答"
+          },
+          "url": "https://www.omi.me/pages/learn-omi-faq"
+        }
+      ]
+    }
+  ]
+}
