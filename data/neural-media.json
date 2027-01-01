@@ -6556,6 +6556,14 @@
       }
     },
     {
+      "key": "devices",
+      "file": "devices.html",
+      "label": {
+        "en": "Devices",
+        "zh": "神经媒体装置"
+      }
+    },
+    {
       "key": "new-models",
       "file": "new-models.html",
       "label": {
